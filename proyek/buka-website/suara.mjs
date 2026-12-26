@@ -7,8 +7,10 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sherpa from 'sherpa-onnx-node';
 
-const DIR = path.dirname(fileURLToPath(import.meta.url));
-const RAK = path.resolve(DIR, '../../.model');
+const DIR = process.cwd(); // folder episode; alat ini dipakai bersama oleh semua episode
+const ALAT = path.dirname(fileURLToPath(import.meta.url));
+if (!fs.existsSync(path.join(DIR, 'naskah.json'))) throw Error('Jalankan dari folder episode yang berisi naskah.json.');
+const RAK = path.resolve(ALAT, '../../.model');
 const MODEL = {
   nama: 'sherpa-onnx-supertonic-3-tts-int8-2026-05-11',
   sha256: '82fa96f91c4ef8abaae3a14a3f4153facf88bed821d1f7331cec2700f432c427',

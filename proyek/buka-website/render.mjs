@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// node render.mjs                     -> buka-website.mp4 (butuh assets/suara.wav dari suara.mjs dan musik.mjs)
+// node render.mjs                     -> <nama folder>.mp4 (butuh assets/suara.wav dari suara.mjs dan musik.mjs)
 // node render.mjs --cuplik 3,20.5,40  -> cuplikan/<detik>.jpg
 // node render.mjs --sampul            -> sampul.jpg (gambar sampul YouTube)
 import { spawn } from 'node:child_process';
@@ -11,13 +11,16 @@ import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
 import puppeteer from 'puppeteer-core';
 
-const DIR = path.dirname(fileURLToPath(import.meta.url));
+const DIR = process.cwd(); // folder episode; alat ini dipakai bersama oleh semua episode
+const ALAT = path.dirname(fileURLToPath(import.meta.url));
+if (!fs.existsSync(path.join(DIR, 'naskah.json'))) throw Error('Jalankan dari folder episode yang berisi naskah.json.');
+const HASIL = `${path.basename(DIR)}.mp4`;
 const FPS = 30;
 const arg = (n) => { const i = process.argv.indexOf(n); return i < 0 ? null : process.argv[i + 1]; };
 const chrome = process.env.CHROME ?? ['/opt/pw-browsers/chromium', '/usr/bin/google-chrome', '/usr/bin/chromium', 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'].find((f) => fs.existsSync(f));
 if (!chrome) throw Error('Chrome tidak ditemukan. Isi variabel CHROME dengan lokasinya.');
 
-const js = (await build({ entryPoints: [path.join(DIR, 'utama.js')], bundle: true, write: false, format: 'iife', minify: true })).outputFiles[0].text;
+const js = (await build({ entryPoints: [path.join(ALAT, 'utama.js')], bundle: true, alias: { 'adegan-episode': path.join(DIR, 'adegan.js') }, write: false, format: 'iife', minify: true })).outputFiles[0].text;
 const fontDir = path.join(path.dirname(createRequire(import.meta.url).resolve('@fontsource/figtree/package.json')), 'files');
 const css = [700, 800, 900].map((w) => `@font-face{font-family:Figtree;font-weight:${w};src:url(/font/figtree-latin-${w}-normal.woff2)}`).join('');
 const srv = http.createServer((q, r) => {
@@ -81,8 +84,8 @@ if (process.argv.includes('--sampul')) {
     await b.close();
   }));
   fs.writeFileSync(path.join(tmp, 'daftar.txt'), seg.map((i) => `file '${nama(i).replaceAll('\\', '/')}'`).join('\n'));
-  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', path.join(tmp, 'daftar.txt'), '-i', path.join(DIR, 'assets/suara.wav'), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', '-shortest', path.join(DIR, 'buka-website.mp4')], { stdio: 'inherit' });
+  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', path.join(tmp, 'daftar.txt'), '-i', path.join(DIR, 'assets/suara.wav'), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', '-shortest', path.join(DIR, HASIL)], { stdio: 'inherit' });
   await new Promise((r, x) => ff.on('close', (k) => (k ? x(Error(`ffmpeg ${k}`)) : r())));
-  console.log('Selesai: buka-website.mp4');
+  console.log(`Selesai: ${HASIL}`);
 }
 srv.close();
