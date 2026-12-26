@@ -1,0 +1,51 @@
+{
+  "judul": "Kenapa foto jadi buram saat dikirim lewat WhatsApp?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "WhatsApp": "wotsap", "HD": "ha de", "HP": "ha pe", "JPG": "je pe ge", "di-zoom": "di zum", "di-screenshot": "di skrinsyut", "File-nya": "Fail nya", "file-nya": "fail nya", "File": "Fail", "file": "fail",
+    "12 megapiksel": "dua belas megapiksel", "12 juta": "dua belas juta", "2 juta": "dua juta", "1600 kali 1200": "seribu enam ratus kali seribu dua ratus", "8 kali 8": "delapan kali delapan"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Foto ini tajam banget di HP-ku.",
+      "Tapi, setelah dikirim lewat WhatsApp, lalu di-zoom, kok jadi buram?",
+      "Padahal fotonya sama. Siapa yang mengubahnya?",
+      "Yuk, kita ikuti perjalanan si foto." ] },
+    { "id": "titik", "judul": "Jutaan titik", "kalimat": [
+      "Foto di HP tersusun dari titik-titik warna yang sangat kecil. Namanya piksel.",
+      "Foto 12 megapiksel berarti punya sekitar 12 juta titik.",
+      "Semakin banyak titiknya, semakin halus gambarnya. Kalau titiknya sedikit, jadinya kotak-kotak.",
+      "Tapi, makin banyak titik, file-nya juga makin berat." ] },
+    { "id": "kurir", "judul": "Harus ringan", "kalimat": [
+      "Nah, sebelum fotomu berangkat, WhatsApp mengemasnya dulu.",
+      "Bayangkan kurir motor dengan kotak kecil. Foto sebesar ini tidak muat!",
+      "Kalau fotonya ringan, kirimnya cepat, dan kuotamu hemat.",
+      "Jadi, foto itu harus dibuat ringan. Caranya ada dua langkah." ] },
+    { "id": "kecil", "judul": "Langkah 1: dikecilkan", "kalimat": [
+      "Langkah pertama, ukurannya dikecilkan. Di kualitas standar, hasilnya bisa tinggal 1600 kali 1200 titik.",
+      "Dari 12 juta titik, sisa sekitar 2 juta.",
+      "Kira-kira, enam titik digabung menjadi satu.",
+      "Di layar HP, hasilnya masih kelihatan bagus. Begitu di-zoom, baru ketahuan detailnya hilang." ] },
+    { "id": "peras", "judul": "Langkah 2: diperas", "kalimat": [
+      "Langkah kedua, fotonya diperas dengan cara JPG. Gambarnya dibagi menjadi kotak kecil, 8 kali 8 titik.",
+      "Mata kita lebih peka pada terang dan gelap daripada warna. Jadi, detail warnanya boleh dikurangi.",
+      "Lalu, detail halus yang jarang kita sadari ikut dibuang.",
+      "Kalau diperas terlalu kuat, kotaknya mulai kelihatan, dan pinggiran tulisan jadi kotor." ] },
+    { "id": "ulang", "judul": "Diperas berkali-kali", "kalimat": [
+      "Masalahnya, detail yang sudah dibuang tidak bisa kembali.",
+      "Misalnya, foto kiriman tadi di-screenshot, lalu dikirim lagi. Fotonya diperas sekali lagi.",
+      "Kalau diulang terus, hasilnya seperti fotokopi dari fotokopi. Makin lama makin rusak.",
+      "Jadi, kalau butuh yang tajam, minta file aslinya dari orang yang memotret." ] },
+    { "id": "tajam", "judul": "Cara kirim tajam", "kalimat": [
+      "Cara pertama, tekan tombol HD sebelum mengirim.",
+      "Titiknya jauh lebih banyak, walaupun fotonya tetap diperas.",
+      "Biar otomatis, buka pengaturan, penyimpanan dan data, lalu kualitas unggahan. Pilih HD.",
+      "Cara kedua, kirim sebagai dokumen. File-nya dikirim utuh, tanpa diperas.",
+      "Tapi hati-hati. File asli bisa ikut membawa lokasi tempat foto itu diambil." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, fotomu buram karena dikecilkan, lalu diperas, supaya cepat sampai.",
+      "Untuk foto biasa, itu sudah cukup. Untuk foto penting, pakai HD atau dokumen.",
+      "Kamu tim HD atau tim dokumen? Tulis di komentar.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
