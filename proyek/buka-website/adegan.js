@@ -179,7 +179,7 @@ function dns(K) {
     const girang = t > bilang + 0.9 ? Math.abs(Math.sin((t - bilang - 0.9) * 5)) * 0.5 * (1 - maju(t, bilang + 3, 1)) : 0;
     pk.position.y += girang;
     pk.userData.atur(t, { jalan: t > s5 - 0.2 && datang < 1 ? 1 : 0, lihat: t < s5 ? [-0.8, 0.5] : [0.7, 0.5], ip: pegas(maju(t, bilang + 0.8, 0.35)), cemas: t > s4 + 1.4 && t < s5 ? 1 : 0 });
-    const kp = lompat([2, 3.0, 0.9], [-1.75, 0.95, 1.6], 1.3, halus(terima));
+    const kp = lompat([2, 1.75, 1.35], [-1.75, 0.95, 1.6], 1.3, halus(terima));
     taruh(kartu, kp, t > s6 && terima < 1 ? hadir(t, s6 + 0.2) * (1 - terima * 0.45) : 0);
     kam(c, kunci(t, [[K.mulai, [0, 3.2, 13]], [s2, [0, 3.1, 11.6]], [s3 - 0.2, [0, 3.1, 11.4]], [s3 + 0.5, [0, 3, 11]], [s4 - 0.1, [0.4, 3, 10.2]], [s4 + 0.4, [-0.1, 2.8, 11]], [s5, [-0.1, 2.8, 10.6]], [s5 + 0.8, [0, 2.9, 11.4]], [bilang, [0, 2.8, 10.8]], [bilang + 1.4, [-0.9, 2.3, 8.6]], [K.selesai, [-1, 2.2, 8.3]]]),
       kunci(t, [[K.mulai, [0, 2.5, 0]], [s5, [0, 2.35, 0]], [bilang, [0, 2.2, 0]], [bilang + 1.4, [-0.9, 1.55, 0]]]));
@@ -267,7 +267,7 @@ function jalan(K) {
     const lm = scene.userData.utama; lm.position.set(X - 5, 9, 8); lm.target.position.set(X, dalam > 0.5 ? -3 : 0, 0);
     O.titik('Router', [-2.2, 2.15, -1.6], hadir(t, K.W(1, 'router'), s2 + 0.2));
     O.lencana('Kabel serat optik di dasar laut', 960, 290, hadir(t, K.W(3, 'kabel'), s4 - 0.1));
-    O.lencana('± 99% data internasional lewat kabel laut', 570, 250, hadir(t, s4 + 0.7, K.E(4) + 0.1), 'Sumber: ITU');
+    O.lencana('± 99% data internasional lewat kabel laut', 570, 188, hadir(t, s4 + 0.7, K.E(4) + 0.1), 'Sumber: ITU');
   } };
 }
 
