@@ -1,0 +1,26 @@
+JUDUL
+Apakah Mode Incognito Benar-Benar Rahasia?
+
+DESKRIPSI
+Layarnya gelap, rasanya seperti agen rahasia. Tapi siapa sebenarnya yang masih bisa tahu? Video ini menjelaskan apa yang dihapus mode incognito, apa yang tetap tertinggal di laptop, siapa yang masih bisa melihat dari luar, kenapa login mengubah segalanya, dan kapan mode ini memang berguna.
+
+0:00 Benar-benar rahasia?
+0:15 1. Browser suka mencatat
+0:34 2. Yang dihapus
+0:55 3. Yang tertinggal
+1:11 4. Siapa yang masih tahu?
+1:41 5. Begitu kamu login
+2:09 6. Kapan berguna?
+2:33 Ringkasan
+
+Kamu biasanya pakai incognito buat apa? Jawab yang jujur di komentar, ya.
+
+Catatan: penjelasan ini mengikuti mode incognito di Chrome; browser lain punya mode serupa dengan nama dan detail yang bisa berbeda. Jejak kaki, sapu, dan mata pengintip hanyalah gambaran. Alamat website, alamat IP, dan KTP di video hanya contoh. Narasi dibuat dengan suara AI.
+Sumber: apa yang disimpan, dihapus, dan siapa yang masih bisa melihat (Bantuan Google Chrome) https://support.google.com/chrome/answer/9845881?hl=en
+Penelitian salah paham soal mode privat, 460 peserta, 2018 (University of Chicago) https://news.uchicago.edu/story/private-internet-browsing-not-secure-most-think-researchers-find
+Yang terlihat saat memakai HTTPS (How-To Geek) https://www.howtogeek.com/141599/can-third-parties-read-the-full-url-when-browsing-via-https/
+Penyedia internet dan mode incognito (TechRadar) https://techradar.com/vpn/vpn-privacy-security/google-chromes-incognito-mode-doesnt-hide-your-browsing-data-from-your-isp-heres-what-actually-does
+
+Dibuat oleh Pangestu Rahmat N
+
+#incognito #privasi #belajarIT

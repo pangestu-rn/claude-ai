@@ -1,0 +1,53 @@
+{
+  "judul": "Apakah mode incognito benar-benar rahasia?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "incognito": "inkognito", "browser": "brauser", "Website": "Websait", "website": "websait", "Cookie": "Kuki", "cookie-nya": "kuki nya", "cookie": "kuki", "File": "Fail", "laptopmu": "leptopmu", "laptop": "leptop",
+    "WiFi": "wai fai", "HTTPS": "ha te te pe es", "IP-mu": "ai pi mu", "login": "log in", "KTP": "ka te pe", "Bookmark": "Bukmark", "Google": "Gugel", "VPN": "vi pi en"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Kamu buka mode incognito. Layarnya langsung jadi gelap.",
+      "Rasanya seperti jadi agen rahasia. Tidak ada yang bisa melihat.",
+      "Tapi, apa benar begitu?",
+      "Yuk, kita bongkar rahasianya." ] },
+    { "id": "catatan", "judul": "Browser suka mencatat", "kalimat": [
+      "Biasanya, browser itu rajin mencatat.",
+      "Website yang kamu buka masuk ke riwayat. Isian formulir juga bisa ikut disimpan.",
+      "Ada juga cookie, catatan kecil supaya website mengenali kamu.",
+      "Makanya, orang yang meminjam laptopmu bisa tahu kamu habis membuka apa." ] },
+    { "id": "hapus", "judul": "Yang dihapus", "kalimat": [
+      "Nah, mode incognito memakai buku catatan sementara.",
+      "Begitu semua jendela incognito ditutup, bukunya langsung dibuang.",
+      "Riwayatnya hilang, cookie-nya hilang, dan akunmu ikut keluar.",
+      "Ibaratnya, kamu menyapu jejak kaki di rumah sendiri. Orang serumah tidak tahu kamu habis dari mana." ] },
+    { "id": "sisa", "judul": "Yang tertinggal", "kalimat": [
+      "Tapi, tidak semuanya ikut hilang.",
+      "File yang kamu unduh tetap ada di folder unduhan.",
+      "Bookmark yang kamu simpan juga tetap ada.",
+      "Jadi, percuma mencari kado diam-diam, kalau gambar kadonya masih tersimpan di laptop." ] },
+    { "id": "luar", "judul": "Siapa yang masih tahu?", "kalimat": [
+      "Sekarang, kita keluar rumah. Jejakmu di jalan tidak ikut disapu.",
+      "Pertama, penyedia internet. Umumnya, mereka masih bisa tahu website apa yang kamu tuju.",
+      "Kedua, pengelola WiFi di kantor atau sekolah. Mereka juga bisa memantau jaringannya.",
+      "Untungnya, kalau websitenya memakai HTTPS, isi halamannya terkunci. Yang kelihatan cuma alamat websitenya.",
+      "Ketiga, website yang kamu buka. Alamat IP-mu tetap terlihat di sana." ] },
+    { "id": "masuk", "judul": "Begitu kamu login", "kalimat": [
+      "Lalu, bagaimana kalau kamu login di mode incognito?",
+      "Ya, website itu langsung tahu siapa kamu.",
+      "Ibaratnya, kamu sudah menyamar, tapi malah menunjukkan KTP.",
+      "Aktivitasmu bisa tercatat di akun itu, walaupun riwayat di laptop sudah hilang.",
+      "Banyak yang salah paham soal ini. Dalam sebuah penelitian, lebih dari separuh peserta mengira Google tidak mencatat pencarian mereka, padahal sedang login." ] },
+    { "id": "guna", "judul": "Kapan berguna?", "kalimat": [
+      "Terus, apa gunanya? Banyak, asal dipakai untuk hal yang pas.",
+      "Satu, saat meminjam laptop teman. Tutup semua jendelanya, dan akunmu tidak tertinggal di sana.",
+      "Dua, mencari kado tanpa ketahuan orang serumah.",
+      "Tiga, membuka dua akun sekaligus di satu browser.",
+      "Tapi ingat, incognito bukan antivirus, dan bukan VPN." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, mode incognito itu rahasia dari orang serumah, bukan dari seluruh internet.",
+      "Yang disapu hanya jejak di perangkatmu, bukan jejak di luar sana.",
+      "Kamu biasanya pakai incognito buat apa? Jawab yang jujur di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
