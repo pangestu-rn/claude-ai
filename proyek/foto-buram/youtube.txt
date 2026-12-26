@@ -1,0 +1,28 @@
+JUDUL
+Kenapa Foto Jadi Buram Saat Dikirim Lewat WhatsApp?
+
+DESKRIPSI
+Foto tajam di HP, tapi begitu dikirim lewat WhatsApp dan di-zoom, kok jadi buram? Video ini mengikuti perjalanan satu foto: apa itu piksel, kenapa foto dikecilkan lalu diperas sebelum dikirim, kenapa makin sering dikirim ulang makin rusak, dan dua cara mengirim foto supaya tetap tajam.
+
+0:00 Foto kok jadi buram?
+0:15 1. Jutaan titik
+0:37 2. Harus ringan
+0:55 3. Langkah 1: dikecilkan
+1:19 4. Langkah 2: diperas
+1:46 5. Diperas berkali-kali
+2:09 6. Cara kirim tajam
+2:35 Ringkasan
+
+Kamu tim HD atau tim dokumen? Tulis di komentar.
+
+Catatan: kurir motor dan mesin peras hanyalah gambaran, dan foto di video dibuat lebih buram supaya mudah dilihat. Ukuran 1600 x 1200 berasal dari pengujian media, bukan angka resmi WhatsApp, dan bisa berbeda menurut foto, HP, dan versi aplikasi. Nama menu juga bisa sedikit berbeda. Narasi dibuat dengan suara AI.
+Sumber: ukuran foto standar dan HD (iDownloadBlog) https://www.idownloadblog.com/2023/08/18/send-hd-photos-whatsapp-tutorial/
+Kualitas standar sebagai bawaan (TechCrunch) https://techcrunch.com/2023/08/17/whatsapp-adds-support-for-hd-photos-says-hd-video-coming-soon
+Pengaturan kualitas unggahan (TechRadar) https://www.techradar.com/phones/this-whatsapp-setting-will-upgrade-your-photos-and-videos-heres-how-to-use-it
+Kirim foto sebagai dokumen (iDownloadBlog) https://www.idownloadblog.com/2023/12/04/whatsapp-iphone-share-photo-video-full-resolution-tutorial/
+Cara kerja JPEG (web.dev) https://web.dev/learn/images/jpeg
+Info lokasi di dalam foto (Fast.io) https://www.fast.io/resources/whatsapp-telegram-signal-photo-metadata-preservation/
+
+Dibuat oleh Pangestu Rahmat N
+
+#whatsapp #fotoburam #belajarIT
