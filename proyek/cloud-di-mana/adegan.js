@@ -322,7 +322,7 @@ function hati(K) {
     // salinan kedua di rumah
     const r = hadir(t, s5 - 0.05), hd = K.W(5, 'hard'); taruh(aw2, [-0.7, 3.6 + goyang(t, 0, 0.08), 0], 0.8 * r); taruh(f2, [-0.7, 1.35 + goyang(t, 0, 0.08), 0.6], 0.95 * r); f2.userData.atur(t); taruh(lc, [-0.7, 0.9, 0.7], r);
     taruh(rumah, [3.3, 0, -0.7], hadir(t, K.W(5, 'tempat') - 0.2)); taruh(dk, [2.65, 1.55, 0.4], 0.9 * hadir(t, hd - 0.15)); dk.userData.atur(t);
-    const kk = halus(maju(t, hd, 0.8)); taruh(pf, lompat([-0.4, 1.4, 0.9], [4.2, 0.75, 0.6], 1.0, kk), 0.95 * hadir(t, hd - 0.1)); pf.userData.atur(t); taruh(ld, [3.4, 0.25, 0.9], hadir(t, hd)); taruh(ya, [4.75, 3.0, 0.8], 0.8 * hadir(t, K.W(5, 'rumah')));
+    const kk = halus(maju(t, hd, 0.8)); taruh(pf, lompat([-0.4, 1.4, 1.5], [4.1, 0.75, 1.5], 0.7, kk), 0.95 * hadir(t, hd - 0.1)); pf.userData.atur(t); taruh(ld, [3.4, 0.25, 0.9], hadir(t, hd)); taruh(ya, [4.75, 3.0, 0.8], 0.8 * hadir(t, K.W(5, 'rumah')));
     kam(c, kunci(t, [[K.mulai, [0, 3.1, 13]], [s1, [0, 3, 12]], [s2, [0, 3, 11.7]], [s3, [0, 3, 12]], [s4, [0, 3, 11.8]], [s5, [0, 3, 11.8]], [s5 + 0.5, [0, 3, 12.5]], [K.selesai, [0, 3, 12]]]), [0, 2.45, 0]);
     O.lencana('Di cloud ikut terhapus', 1480, 190, hadir(t, ikut - 0.1, s2 - 0.1)); O.lencana('Akun dicuri, semua terlihat', 1000, 170, hadir(t, K.W(2, 'pencurinya'), s3 - 0.1));
     O.lencana('1. Verifikasi dua langkah', 1510, 190, hadir(t, s4 + 0.1, s5 - 0.1)); O.lencana('2. Simpan juga di tempat lain', 1130, 170, hadir(t, s5 + 0.15));
