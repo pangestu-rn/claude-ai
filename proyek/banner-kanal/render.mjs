@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// node render.mjs -> banner.jpg (2560 x 1440, siap unggah ke YouTube)
+// node render.mjs          -> banner.jpg (2560 x 1440, siap unggah ke YouTube)
+// node render.mjs --profil -> profil.png (1024 x 1024)
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
@@ -19,5 +20,6 @@ try {
   p.on('pageerror', (e) => console.error('halaman:', e.message));
   await p.setContent(`<!doctype html><meta charset=utf8><style>${css}</style><body>`);
   await p.addScriptTag({ content: js });
-  fs.writeFileSync(path.join(DIR, 'banner.jpg'), Buffer.from((await p.evaluate(() => window.banner())).split(',')[1], 'base64'));
+  const jenis = process.argv.includes('--profil') ? 'profil' : 'banner';
+  fs.writeFileSync(path.join(DIR, jenis === 'profil' ? 'profil.png' : 'banner.jpg'), Buffer.from((await p.evaluate((j) => window[j](), jenis)).split(',')[1], 'base64'));
 } finally { await b.close(); }

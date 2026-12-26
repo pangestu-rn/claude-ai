@@ -82,6 +82,29 @@ function judul(x) {
   tulis(x, teks, cx, 829, 66, '#ffffff');
 }
 
+/** Foto profil: wajah dari dekat, aman dipotong lingkaran. */
+window.profil = async () => {
+  const U = 1024, s = panggung({ atas: '#8fc7ff', bawah: '#8fc7ff', tirai: '#8fc7ff', lantai: '#ffe9d8', ruang: false });
+  s.fog = null;
+  const orang = tokoh();
+  orang.userData.atur(0.9, { senyum: true, lihat: [0, 0], toleh: -0.16, kejut: -0.3 });
+  s.add(orang);
+  const ren = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+  ren.setSize(U * 2, U * 2, false);
+  ren.shadowMap.enabled = true;
+  ren.shadowMap.type = THREE.PCFShadowMap;
+  const kamera = new THREE.PerspectiveCamera(20, 1, 1, 100);
+  kamera.position.set(0, 3.25, 10.2);
+  kamera.lookAt(0, 3.02, 0);
+  ren.render(s, kamera);
+  const c = document.createElement('canvas');
+  c.width = c.height = U;
+  const x = c.getContext('2d');
+  x.imageSmoothingQuality = 'high';
+  x.drawImage(ren.domElement, 0, 0, U, U);
+  return c.toDataURL('image/png');
+};
+
 window.banner = async () => {
   await Promise.all([800, 900].map((w) => document.fonts.load(`${w} 40px ${FONT}`)));
   const ren = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
