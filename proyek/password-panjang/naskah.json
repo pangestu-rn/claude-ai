@@ -1,0 +1,58 @@
+{
+  "judul": "Kenapa password panjang lebih kuat dari password rumit?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "P@ssw0rd": "pasword", "password": "pasword", "Password": "Pasword", "website-nya": "websait nya", "website": "websait", "NordPass": "nord pas", "NIST": "nis",
+    "132 tahun": "seratus tiga puluh dua tahun", "123": "satu dua tiga", "67 ribu": "enam puluh tujuh ribu"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Password ini punya huruf besar, angka, dan simbol. Kelihatannya kuat, ya?",
+      "Padahal, ini salah satu password paling pasaran di Indonesia.",
+      "Sementara yang ini cuma huruf kecil, tapi jauh lebih sulit ditebak.",
+      "Kok bisa? Yuk, kita bongkar gemboknya." ] },
+    { "id": "mesin", "judul": "Mesin penebak", "kalimat": [
+      "Yang menebak password biasanya bukan orang, tapi komputer.",
+      "Saat data sebuah website bocor, password di dalamnya biasanya masih tersamar.",
+      "Jadi, pencuri membawa data itu pulang, lalu menebaknya di komputer sendiri.",
+      "Di sana tidak ada batas salah tiga kali. Tebakannya bisa lebih dari seratus ribu per detik." ] },
+    { "id": "roda", "judul": "Tambah roda", "kalimat": [
+      "Sekarang, bayangkan password itu gembok angka. Satu roda, ada sepuluh pilihan.",
+      "Dua roda, seratus. Tiga roda, seribu.",
+      "Setiap roda baru mengalikan semuanya dengan sepuluh.",
+      "Kalau isinya huruf kecil, setiap roda baru mengalikan dengan dua puluh enam." ] },
+    { "id": "adu", "judul": "Rumit lawan panjang", "kalimat": [
+      "Ayo kita adu, dengan kecepatan komputer tadi. Semua isinya dipilih acak.",
+      "Delapan huruf kecil habis dicoba dalam sekitar dua minggu.",
+      "Delapan karakter campur simbol, sekitar 132 tahun. Jadi, rumit memang membantu.",
+      "Tapi enam belas huruf kecil, sekitar sepuluh miliar tahun!",
+      "Simbol menambah pilihan di tiap roda. Panjang menambah jumlah rodanya." ] },
+    { "id": "pola", "judul": "Trik yang ketahuan", "kalimat": [
+      "Masalahnya, manusia jarang memilih secara acak.",
+      "Huruf a diganti simbol, huruf o diganti nol, lalu ditambah 123 di belakang.",
+      "Program penebak sudah hafal trik ini, jadi itulah yang dicoba duluan.",
+      "Di daftar NordPass untuk Indonesia, P@ssw0rd tercatat lebih dari 67 ribu kali." ] },
+    { "id": "belum", "judul": "Panjang saja belum cukup", "kalimat": [
+      "Tapi hati-hati, panjang saja juga belum cukup.",
+      "Enam belas huruf a memang panjang, tapi polanya gampang.",
+      "Yang ini delapan belas huruf, tapi masuk daftar pasaran yang sama.",
+      "Lirik lagu, nama anak, dan tanggal lahir juga mudah ditebak.",
+      "Jadi, resepnya tiga: panjang, acak, dan beda di tiap akun." ] },
+    { "id": "aturan", "judul": "Aturan baru", "kalimat": [
+      "Pedoman resminya pun sudah berubah.",
+      "NIST, lembaga standar Amerika, meminta minimal lima belas karakter, kalau password jadi satu-satunya kunci.",
+      "Kewajiban mencampur simbol justru dihapus. Begitu juga kewajiban ganti password secara berkala.",
+      "Kalau website-nya masih minta simbol, tambahkan saja. Panjangnya tetap yang utama." ] },
+    { "id": "buat", "judul": "Cara membuatnya", "kalimat": [
+      "Untuk password yang harus kamu hafal, pakai enam kata acak.",
+      "Misalnya: kucing, payung, roket, bakso, sepeda, awan.",
+      "Gampang dibayangkan, susah ditebak. Tapi jangan pakai contoh ini, ya.",
+      "Supaya benar-benar acak, jangan pilih sendiri. Pakai dadu dan daftar kata.",
+      "Untuk akun lainnya, biarkan pengelola password yang membuat dan mengingatnya." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, password pendek yang rumit itu gembok kecil yang penuh hiasan.",
+      "Password panjang dan acak itu gembok dengan banyak roda.",
+      "Tetap nyalakan verifikasi dua langkah, karena password kuat pun bisa dicuri.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}

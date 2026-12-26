@@ -1,0 +1,27 @@
+JUDUL
+Kenapa Password Panjang Lebih Kuat dari Password Rumit?
+
+DESKRIPSI
+P@ssw0rd punya huruf besar, angka, dan simbol, tapi termasuk password paling pasaran di Indonesia. Video ini membongkar alasannya lewat gembok beroda: cara komputer menebak password, kenapa menambah panjang lebih ampuh daripada menambah simbol, dan cara membuat password yang kuat tapi gampang diingat.
+
+0:00 Rumit, tapi pasaran
+0:19 1. Mesin penebak
+0:42 2. Tambah roda
+1:01 3. Rumit lawan panjang
+1:27 4. Trik yang ketahuan
+1:50 5. Panjang saja belum cukup
+2:12 6. Aturan baru
+2:36 7. Cara membuatnya
+3:01 Ringkasan
+
+Password kamu lebih mirip gembok kecil berhias atau gembok beroda banyak? Tulis di komentar, tapi jangan tulis password-nya, ya.
+
+Catatan: lama menebak dihitung untuk password yang benar-benar acak, dengan kecepatan uji Hive Systems 2026 (16 kartu grafis, bcrypt). Angka 16 huruf adalah hitungan sendiri dari kecepatan itu. Di sistem lain hasilnya bisa jauh lebih cepat atau lebih lambat, dan password yang pernah bocor bisa tertebak seketika. Nama, data, dan contoh password di layar jangan dipakai. Narasi dibuat dengan suara AI.
+Sumber: kecepatan menebak password (Hive Systems) https://www.hivesystems.com/password
+Password paling banyak dipakai di Indonesia (NordPass, lewat detikInet) https://inet.detik.com/security/d-8270135/20-password-paling-banyak-digunakan-di-indonesia-jutaan-orang-memakainya
+Pedoman password (NIST SP 800-63B-4) https://pages.nist.gov/800-63-4/sp800-63b/authenticators
+Enam kata acak dengan dadu (EFF) https://www.eff.org/dice
+
+Dibuat oleh Pangestu Rahmat N
+
+#password #keamanansiber #belajarIT
