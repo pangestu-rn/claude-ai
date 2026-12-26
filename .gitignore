@@ -1,2 +1,7 @@
-# Contoh suara pribadi: jangan diunggah ke repo publik
+# Suara pribadi dan hasil render: jangan diunggah ke repo publik
 contoh-suara/
+node_modules/
+video/**/*.mp3
+video/**/*.mp4
+video/**/waktu.json
+video/**/frames/
