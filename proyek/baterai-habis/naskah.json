@@ -1,0 +1,60 @@
+{
+  "judul": "Kenapa baterai HP cepat habis?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "HP-mu": "ha pe mu", "HP-nya": "ha pe nya", "HP": "ha pe", "WiFi": "waifai", "OLED": "oled", "3G": "tri ji", "iPhone 15": "aifon lima belas",
+    "100 persen": "seratus persen", "20 persen": "dua puluh persen", "30 sampai 50 persen": "tiga puluh sampai lima puluh persen", "3 sampai 9 persen": "tiga sampai sembilan persen", "39 sampai 47 persen": "tiga puluh sembilan sampai empat puluh tujuh persen",
+    "52 persen": "lima puluh dua persen", "80 persen": "delapan puluh persen", "1.000": "seribu", "35 derajat": "tiga puluh lima derajat"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Tadi pagi baterainya 100 persen. Baru siang, sudah tinggal 20 persen.",
+      "Padahal, rasanya HP-nya jarang dipakai.",
+      "Jadi, siapa yang menghabiskannya?",
+      "Yuk, kita cari pelakunya di dalam HP." ] },
+    { "id": "galon", "judul": "Galon di dalam HP", "kalimat": [
+      "Bayangkan baterai itu galon air. Semua bagian HP minum dari galon yang sama.",
+      "Ada layar, ada antena, ada aplikasi. Masing-masing punya sedotan.",
+      "Makin kuat sedotannya, makin cepat galonnya kosong.",
+      "Jadi, kita cari siapa yang paling haus." ] },
+    { "id": "layar", "judul": "Layar yang haus", "kalimat": [
+      "Tersangka pertama, layar. Makin terang, makin banyak ia minum.",
+      "Kalau begitu, mode gelap pasti hemat? Belum tentu.",
+      "Di layar OLED, titik yang hitam memang padam, jadi hampir tidak minum.",
+      "Tapi, menurut sebuah penelitian, pada kecerahan 30 sampai 50 persen, mode gelap cuma menghemat 3 sampai 9 persen.",
+      "Pada kecerahan penuh, barulah hematnya 39 sampai 47 persen.",
+      "Jadi, yang lebih penting, turunkan dulu kecerahannya." ] },
+    { "id": "sinyal", "judul": "Sinyal lemah", "kalimat": [
+      "Tersangka kedua jarang dicurigai, yaitu sinyal lemah.",
+      "Bayangkan kamu mengobrol dengan teman. Kalau dekat, cukup berbisik.",
+      "Kalau jauh, kamu harus berteriak. Antena HP juga begitu.",
+      "Dalam sebuah pengukuran di jaringan 3G, mengunduh data yang sama butuh energi 52 persen lebih banyak saat sinyalnya lemah.",
+      "Makanya, di daerah susah sinyal, baterai bisa cepat turun walau HP-nya di dalam tas.",
+      "Kalau memang tidak ada sinyal, nyalakan saja mode pesawat." ] },
+    { "id": "latar", "judul": "Minum diam-diam", "kalimat": [
+      "Tersangka ketiga, aplikasi yang tetap bekerja saat tidak kamu lihat.",
+      "Ada yang melacak lokasi, ada yang memutar suara, ada yang mengambil data baru.",
+      "Notifikasi juga ikut minum. Setiap kali masuk, HP-mu bisa terbangun.",
+      "Untungnya, HP mencatat siapa saja yang minum. Buka pengaturan, lalu pilih baterai.",
+      "Di situ kelihatan aplikasi mana yang paling boros." ] },
+    { "id": "kecil", "judul": "Galonnya mengecil", "kalimat": [
+      "Kadang peminumnya tidak bertambah. Galonnya yang mengecil.",
+      "Makin sering diisi dan dipakai, daya tampung baterai makin berkurang.",
+      "Contohnya, baterai iPhone 15 dirancang masih menampung 80 persen setelah 1.000 siklus, dalam kondisi ideal.",
+      "Satu siklus itu pemakaian yang totalnya 100 persen, bukan sekali colok.",
+      "Musuhnya adalah panas. Kata Apple, suhu di atas 35 derajat bisa merusak daya tampungnya secara permanen.",
+      "Jadi, jangan tinggalkan HP di mobil yang terjemur." ] },
+    { "id": "hemat", "judul": "Cara menghemat", "kalimat": [
+      "Sekarang, ini lima cara yang benar-benar membantu.",
+      "Satu, turunkan kecerahan, atau pakai kecerahan otomatis.",
+      "Dua, buat layar lebih cepat mati sendiri.",
+      "Tiga, pakai WiFi kalau ada. Biasanya lebih hemat daripada data seluler.",
+      "Empat, batasi aplikasi yang boros, dan matikan notifikasi yang tidak penting.",
+      "Lima, kalau baterai sudah menipis, nyalakan mode hemat daya." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, baterai cepat habis karena peminumnya terlalu haus, atau galonnya sudah mengecil.",
+      "Coba buka catatan baterai di HP-mu sekarang.",
+      "Aplikasi apa yang paling haus? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}

@@ -1,0 +1,28 @@
+JUDUL
+Kenapa Baterai HP Cepat Habis? Ini yang Minum Diam-diam
+
+DESKRIPSI
+Pagi 100 persen, siang tinggal 20 persen, padahal HP rasanya jarang dipakai. Siapa yang menghabiskannya? Video ini membayangkan baterai sebagai galon air dan mencari siapa yang paling haus: layar, sinyal lemah, atau aplikasi yang bekerja diam-diam. Ada juga alasan daya tampung baterai mengecil dan lima cara menghemat yang benar-benar membantu.
+
+0:00 Siapa pelakunya?
+0:17 1. Galon di dalam HP
+0:35 2. Layar yang haus
+1:08 3. Sinyal lemah
+1:41 4. Minum diam-diam
+2:07 5. Galonnya mengecil
+2:43 6. Cara menghemat
+3:10 Ringkasan
+
+Buka catatan baterai di HP-mu. Aplikasi apa yang paling haus? Tulis di komentar.
+
+Catatan: galon hanyalah gambaran, dan persentase di layar HP dalam video hanya contoh. Angka mode gelap adalah rata-rata dari beberapa HP OLED dan enam aplikasi. Angka 52 persen berasal dari pengukuran jaringan 3G tahun 2013 untuk unduhan 100 KB, jadi hasil di 4G dan 5G bisa berbeda. Angka 1.000 siklus adalah rancangan Apple untuk iPhone 15 dalam kondisi ideal; HP lain bisa berbeda. Narasi dibuat dengan suara AI.
+Sumber: mode gelap dan kecerahan (Purdue University) https://www.purdue.edu/newsroom/releases/2021/Q3/dark-mode-may-not-save-your-phones-battery-life-as-much-as-you-think,-but-there-are-a-few-silver-linings.html
+Sinyal lemah dan energi (Ding dkk., SIGMETRICS 2013) https://www.cl.cam.ac.uk/~acr31/pubs/ding-signalstrength.pdf
+Baterai iPhone cepat habis (Apple) https://support.apple.com/120745
+Suhu, WiFi, dan kecerahan (Apple) https://www.apple.com/ph/batteries/maximizing-performance/
+Siklus baterai (Apple) https://www.apple.com/batteries/service-and-recycling/
+Menghemat baterai Android (Google) https://support.google.com/android/answer/7664692
+
+Dibuat oleh Pangestu Rahmat N
+
+#bateraihp #tipshp #belajarIT
