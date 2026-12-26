@@ -1,0 +1,29 @@
+JUDUL
+Kenapa File yang Sudah Dihapus Masih Bisa Kembali?
+
+DESKRIPSI
+File sudah dihapus, tempat sampah sudah dikosongkan, tapi file-nya bisa muncul lagi. Kok bisa? Video ini masuk ke dalam penyimpanan lewat gambaran perpustakaan: apa yang sebenarnya terjadi saat file dihapus, cara software pemulih menemukannya, kenapa SSD dan HP berbeda, dan apa yang harus dilakukan sebelum menjual perangkat bekas.
+
+0:00 Sudah dihapus, kok kembali?
+0:17 1. Tempat sampah
+0:38 2. Daftar isi
+1:06 3. Cara file kembali
+1:30 4. Musuhnya: file baru
+1:58 5. SSD dan HP beda
+2:26 6. Sebelum dijual
+2:57 Ringkasan
+
+Pernah kehilangan file penting? Ceritakan di komentar, berhasil kembali atau tidak.
+
+Catatan: perpustakaan dan rak hanyalah gambaran. Cara menghapus berbeda di tiap sistem, dan tidak ada jaminan file bisa kembali. Penelitian 159 penyimpanan bekas dilakukan di Amerika Serikat, Inggris, Jerman, dan Finlandia, bukan di Indonesia. Pembersihan data bawaan Windows ditujukan untuk pengguna biasa, bukan standar pemerintah atau industri. Narasi dibuat dengan suara AI.
+Sumber: file terhapus dan ruang kosong (Microsoft) https://support.microsoft.com/en-us/windows/experience/backup-recovery/windows-file-recovery
+Reset PC dan pembersihan data (Microsoft) https://support.microsoft.com/windows/0ef73740-b927-549b-b7c9-e6f2b48d275e
+Album Baru Dihapus di iPhone (Apple) https://support.apple.com/104967
+Sampah Google Foto (Google) https://support.google.com/photos/answer/9343482
+TRIM dan pembersihan SSD (Kingston) https://www.kingston.com/en/blog/pc-performance/ssd-garbage-collection-trim-explained
+Enkripsi di Android https://source.android.com/security/encryption/file-based.html
+Penelitian penyimpanan bekas (Blancco dan Ontrack) https://www.helpnetsecurity.com/2019/04/29/used-drives-holding-sensitive-data/
+
+Dibuat oleh Pangestu Rahmat N
+
+#filehilang #recovery #belajarIT

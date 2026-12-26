@@ -1,0 +1,56 @@
+{
+  "judul": "Kenapa file yang sudah dihapus masih bisa kembali?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "file-file": "fail fail", "file-nya": "fail nya", "file": "fail", "File": "Fail", "Recycle Bin": "risaikel bin", "harddisk": "hardis", "Harddisk": "Hardis", "SSD": "es es de", "HP": "ha pe", "TRIM": "trim",
+    "iPhone": "aifon", "Google Foto": "Gugel Foto", "Windows": "windos", "software": "sofwer", "reset": "riset", "online": "onlain", "laptop": "leptop",
+    "159": "seratus lima puluh sembilan", "42 persen": "empat puluh dua persen", "30 hari": "tiga puluh hari"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "File ini sudah dihapus. Tempat sampahnya juga sudah dikosongkan.",
+      "Tapi, dengan software pemulih, file-nya bisa muncul lagi!",
+      "Lho, kok bisa? Bukannya sudah hilang?",
+      "Yuk, kita masuk ke dalam penyimpanannya." ] },
+    { "id": "sampah", "judul": "Tempat sampah", "kalimat": [
+      "Saat kamu menghapus file di komputer, biasanya file itu cuma pindah ke tempat sampah.",
+      "Isinya masih utuh, jadi tinggal dikembalikan.",
+      "Di HP juga mirip. Foto yang dihapus di iPhone dan Google Foto disimpan dulu selama 30 hari.",
+      "Tapi, bagaimana kalau tempat sampahnya dikosongkan?" ] },
+    { "id": "daftar", "judul": "Daftar isi", "kalimat": [
+      "Bayangkan penyimpananmu itu perpustakaan. File-nya adalah buku di rak.",
+      "Supaya cepat ketemu, ada kartu katalog. Isinya nama file dan nomor raknya.",
+      "Saat file dihapus permanen, komputer biasanya tidak membakar bukunya.",
+      "Yang dicoret cuma kartunya. Lalu, raknya diberi tanda: boleh dipakai lagi.",
+      "Bukunya masih di sana, cuma tidak terdaftar.",
+      "Makanya, menghapus file besar bisa secepat kilat." ] },
+    { "id": "pulih", "judul": "Cara file kembali", "kalimat": [
+      "Nah, software pemulih bekerja seperti detektif.",
+      "Dia bisa mencari sisa catatan di katalog, atau memeriksa raknya satu per satu.",
+      "Banyak jenis file punya ciri khas di bagian awalnya. Foto JPG, misalnya, selalu dibuka dengan kode yang sama.",
+      "Begitu cirinya cocok, isinya disalin ke tempat lain. File-nya kembali!" ] },
+    { "id": "timpa", "judul": "Musuhnya: file baru", "kalimat": [
+      "Tapi, detektif ini berpacu dengan waktu.",
+      "Rak tadi sudah ditandai kosong. Jadi, file baru boleh ditaruh di sana.",
+      "Kalau sudah tertimpa, isi lamanya hilang. Kalau baru sebagian, file-nya bisa rusak.",
+      "Karena itu, kalau ada file penting terhapus, langsung berhenti memakai perangkatnya.",
+      "Jangan pasang software pemulih di tempat yang sama. Nanti malah menimpa file-nya sendiri." ] },
+    { "id": "ssd", "judul": "SSD dan HP beda", "kalimat": [
+      "Cerita tadi paling cocok untuk harddisk. SSD punya petugas kebersihan.",
+      "Saat file dihapus, komputer memberi tahu SSD lewat perintah bernama TRIM.",
+      "Lalu, saat sedang santai, SSD membersihkan rak itu sungguhan.",
+      "Jadi di SSD, peluang file kembali jauh lebih kecil.",
+      "HP zaman sekarang juga mengunci isinya dengan enkripsi. Tanpa kuncinya, sisa file cuma terlihat acak." ] },
+    { "id": "jual", "judul": "Sebelum dijual", "kalimat": [
+      "Ini penting kalau kamu mau menjual laptop atau harddisk bekas.",
+      "Sebuah penelitian membeli 159 penyimpanan bekas secara online.",
+      "Hasilnya, 42 persen masih menyimpan data sensitif. Padahal penjualnya merasa sudah menghapus semuanya.",
+      "Jadi, jangan cuma dihapus. Di Windows, pilih reset, hapus semuanya, lalu aktifkan pembersihan data.",
+      "Di HP, cadangkan dulu, keluar dari akun, lalu reset ke setelan pabrik." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, menghapus itu sering kali cuma mencoret daftar isi.",
+      "File-nya baru hilang kalau raknya ditimpa atau dibersihkan.",
+      "Dan jangan mengandalkan keberuntungan. Simpan cadangan file pentingmu di tempat lain.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
