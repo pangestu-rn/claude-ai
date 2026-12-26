@@ -1,0 +1,25 @@
+JUDUL
+Kenapa AI Bisa Salah tapi Terdengar Yakin? (dan Cara Mengeceknya)
+
+DESKRIPSI
+AI bisa menjawab dengan rapi dan percaya diri, padahal isinya karangan. Video ini menjelaskan kenapa halusinasi AI terjadi dengan bahasa sederhana, jenis jawaban yang perlu dicurigai, dan empat cara mengeceknya.
+
+0:00 AI yakin, tapi salah
+0:16 1. Kasus nyata: pengacara dan ChatGPT
+0:46 2. AI menebak kata berikutnya
+1:11 3. Kenapa dia tetap yakin?
+1:44 4. Kapan harus curiga?
+2:07 5. Empat cara mengecek
+2:44 Ringkasan: AI teman pintar yang kadang sok tahu
+
+Pernah dapat jawaban AI yang ngawur? Ceritakan di komentar.
+
+SUMBER
+Putusan Mata v. Avianca, pengadilan federal New York, 22 Juni 2023 (enam putusan karangan, denda US$5.000 yang ditanggung bersama): https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2022cv01461/575368/54
+OpenAI, "Why Language Models Hallucinate", 2025: https://openai.com/index/why-language-models-hallucinate/
+
+Catatan: "Prof. Tempo Lawas", "Jurnal Waktu", jam tutup museum, dan persentase tebakan kata hanya contoh. Narasi dibuat dengan suara AI.
+
+Dibuat oleh Pangestu Rahmat N
+
+#AI #ChatGPT #belajarIT

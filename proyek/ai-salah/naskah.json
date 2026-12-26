@@ -1,0 +1,61 @@
+{
+  "judul": "Kenapa AI bisa salah tapi terdengar yakin?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "ChatGPT": "chet ji pi ti", "OpenAI": "open ei ai", "AI": "ei ai", "2023": "dua ribu dua puluh tiga",
+    "link-nya": "linknya"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "AI menjawab cepat, rapi, dan sangat yakin.",
+      "Masalahnya, jawaban itu bisa salah total.",
+      "Bahkan, dia bisa mengarang sumber yang tidak pernah ada.",
+      "Kenapa bisa begitu, dan bagaimana cara mengeceknya?" ] },
+    { "id": "kasus", "judul": "Kasus nyata", "kalimat": [
+      "Ini pernah terjadi di Amerika, tahun 2023.",
+      "Seorang pengacara mencari contoh kasus lewat ChatGPT.",
+      "Jawabannya meyakinkan, lengkap dengan nama kasus dan kutipannya.",
+      "Waktu ditanya, apakah kasus ini asli, AI menjawab: asli.",
+      "Ternyata, enam putusan di dalamnya tidak pernah ada.",
+      "Pengacara itu, rekannya, dan kantornya didenda lima ribu dolar.",
+      "Kesalahan seperti ini disebut halusinasi AI." ] },
+    { "id": "tebak", "judul": "Menebak kata", "kalimat": [
+      "Untuk paham sebabnya, kita intip cara kerjanya.",
+      "AI seperti ChatGPT belajar dari teks yang sangat banyak.",
+      "Dari situ, dia belajar menebak kata berikutnya.",
+      "Misalnya: matahari terbit dari sebelah... timur.",
+      "Pola ini sering muncul, jadi tebakannya hampir selalu benar.",
+      "Tapi yang dia pilih adalah kata yang paling mungkin, bukan fakta yang sudah dicek." ] },
+    { "id": "yakin", "judul": "Kenapa dia yakin?", "kalimat": [
+      "Sekarang, coba tanya hal yang jarang ditulis orang.",
+      "Misalnya, tanggal lahir kucing tetangga.",
+      "Polanya tidak ada, tapi AI tetap bisa menjawab dengan lancar.",
+      "Salah satu sebabnya mirip ujian pilihan ganda.",
+      "Jawaban kosong pasti nol, sedangkan menebak masih mungkin benar.",
+      "Menurut penelitian OpenAI, banyak tes AI menilai dengan cara seperti itu.",
+      "Akibatnya, AI terbiasa menebak daripada mengaku tidak tahu.",
+      "Jadi, nada yang yakin bukan bukti bahwa jawabannya benar." ] },
+    { "id": "curiga", "judul": "Kapan harus curiga?", "kalimat": [
+      "Ada empat jenis jawaban yang paling perlu dicurigai.",
+      "Pertama, angka dan tanggal yang sangat spesifik.",
+      "Kedua, kutipan, judul buku, dan link sumber.",
+      "Ketiga, berita terbaru, karena pengetahuan AI bisa ketinggalan.",
+      "Keempat, urusan kesehatan, hukum, dan uang, karena salah sedikit bisa merugikan." ] },
+    { "id": "cek", "judul": "Cara mengecek", "kalimat": [
+      "Kabar baiknya, mengeceknya tidak sulit.",
+      "Satu, minta sumbernya, lalu buka sendiri link-nya.",
+      "Kalau halamannya tidak ada, atau isinya berbeda, jangan dipakai.",
+      "Dua, cocokkan dengan sumber lain yang tepercaya, misalnya situs resmi.",
+      "Jangan cuma bertanya ke AI: kamu yakin? Dia bisa saja menjawab yakin lagi.",
+      "Tiga, beri dia bahan. Tempelkan dokumennya, lalu minta jawaban dari situ saja.",
+      "Empat, izinkan dia mengaku. Tulis saja: kalau tidak yakin, bilang tidak tahu.",
+      "Cara ini mengurangi kesalahan, tapi tidak menghilangkannya." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, apakah AI masih berguna? Tentu.",
+      "Pakai dia untuk mencari ide, merangkum, dan membuat draf pertama.",
+      "Tapi untuk fakta penting, tetap kamu yang memeriksa.",
+      "Anggap saja AI itu teman yang pintar, tapi kadang sok tahu.",
+      "Pernah dapat jawaban AI yang ngawur? Ceritakan di komentar.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
