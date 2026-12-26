@@ -1,0 +1,27 @@
+{
+  "judul": "Kenapa tabungan selalu habis",
+  "format": "9:16",
+  "tema": "gunting",
+  "suara": { "mesin": "lokal", "kecepatan": 1 },
+  "adegan": [
+    { "jenis": "judul", "teks": ["Gajian", "langsung", "habis?"], "sorot": "habis", "pose": "pusing", "sedih": true,
+      "ucapan": "Gajian baru lewat dua minggu, tapi saldo sudah habis lagi?" },
+    { "jenis": "judul", "teks": ["Kamu nabung", "dari sisa"], "sorot": "sisa", "pose": "jelas",
+      "ucapan": "Sering kali masalahnya bukan boros. Kamu menabung dari sisa, dan sisanya tidak pernah ada." },
+    { "jenis": "angka", "nilai": 10, "akhiran": "%", "label": "sisihkan di awal", "saat": "sepuluh persen",
+      "ucapan": "Sekarang coba dibalik. Sisihkan sepuluh persen begitu gajian masuk, sebelum dipakai apa pun." },
+    { "jenis": "banding", "judul": "Contoh gaji Rp5 juta",
+      "kiri": { "judul": "Dipakai", "nilai": 4.5, "tampil": "Rp4,5 jt", "saat": "empat setengah juta" },
+      "kanan": { "judul": "Ditabung", "nilai": 0.5, "tampil": "Rp500 rb", "saat": "lima ratus ribu" },
+      "ucapan": "Dari gaji lima juta, empat setengah juta tetap bisa kamu pakai, dan lima ratus ribu langsung aman." },
+    { "jenis": "daftar", "judul": "Biar jalan sendiri",
+      "butir": [
+        { "teks": "Buka rekening terpisah", "saat": "Buka rekening" },
+        { "teks": "Pasang transfer otomatis", "saat": "Pasang transfer" },
+        { "teks": "Tanggalnya = hari gajian", "saat": "Samakan tanggalnya" }
+      ],
+      "ucapan": "Biar jalan sendiri, ada tiga langkah. Buka rekening terpisah. Pasang transfer otomatis. Samakan tanggalnya dengan hari gajian." },
+    { "jenis": "tutup", "teks": ["Sisihkan dulu,", "baru pakai"], "sorot": "sisihkan", "ajakan": "Mulai dari gajian berikutnya.",
+      "ucapan": "Sisihkan dulu, baru pakai. Mulai dari gajian berikutnya." }
+  ]
+}
