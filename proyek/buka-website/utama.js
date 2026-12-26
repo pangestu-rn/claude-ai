@@ -1,5 +1,5 @@
 // Menggabungkan panggung 3D dengan tulisan 2D. window.gambar(detik) selalu menghasilkan gambar yang sama.
-import { FONT, THREE, TINTA, halus, hadir, jepit, keluar, kotakBulat, maju, pegas, tulis } from './panggung.js';
+import { FONT, THREE, TINTA, halus, hadir, jepit, keluar, kotakBulat, labelNama, maju, pegas, tulis } from './panggung.js';
 import { BAB, WARNA_BAB, sampul } from './adegan.js';
 
 const L = 1920, T = 1080;
@@ -161,10 +161,10 @@ window.gambar = (t) => {
   tunda.forEach(([k, a]) => alat[k](...a));
   kartuBab(t, b); peta(t, b); takarir(t, b);
   // sapuan lingkaran di awal bab
-  const sejak = t - b.mulai, i = waktu.bab.indexOf(b);
+  const i = waktu.bab.indexOf(b);
   const sisa = b.selesai - t, lanjut = waktu.bab[i + 1];
   if (lanjut && sisa < 0.4) { x.beginPath(); x.arc(L / 2, T / 2, 1130 * halus(1 - sisa / 0.4), 0, 7); x.fillStyle = WARNA_BAB[lanjut.id][0]; x.fill(); }
-  if (i === 0 && sejak < 0.01) return;
+  labelNama(x, L);
   if (!lanjut && sisa < 0.8) { x.fillStyle = `rgba(255,238,243,${1 - sisa / 0.8})`; x.fillRect(0, 0, L, T); }
 };
 window.jpeg = (t, q) => { window.gambar(t); return window.kanvas.toDataURL('image/jpeg', q); };
