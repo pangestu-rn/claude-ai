@@ -1,0 +1,23 @@
+JUDUL
+Cloud Itu Sebenarnya di Mana? Ini Rumah Asli Fotomu
+
+DESKRIPSI
+Foto yang kamu simpan di cloud tidak melayang di awan. Video ini mengikuti perjalanan satu foto dari HP, lewat kabel bawah laut, sampai ke data center: gedung berisi ribuan komputer yang dijaga siang dan malam. Di akhir ada dua cara menjaga fotomu tetap aman.
+
+0:00 Fotomu melayang di awan?
+0:14 1. Berangkat
+0:36 2. Data center
+1:08 3. Dijaga ketat
+1:37 4. Kalau rusak?
+1:59 5. Tetap hati-hati
+2:22 Ringkasan: cloud itu komputer di gedung sungguhan
+
+Kamu simpan foto di mana, cloud, hard disk, atau dua-duanya? Tulis di komentar, ya.
+
+Catatan: cara kerja hapus dan salinan bisa berbeda di tiap layanan. Narasi dibuat dengan suara AI.
+Sumber: kabel bawah laut (ITU) https://www.itu.int/en/mediacentre/backgrounders/Pages/submarine-cable-resilience.aspx
+Listrik data center 1,5 persen, tahun 2024 (IEA) https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai
+
+Dibuat oleh Pangestu Rahmat N
+
+#cloud #datacenter #belajarIT
