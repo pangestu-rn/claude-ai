@@ -1,0 +1,26 @@
+JUDUL
+HP Kamu Nguping? Ini Cara Iklan Tahu yang Kamu Cari
+
+DESKRIPSI
+Baru cari sepatu sekali, iklannya muncul di mana-mana. Apa HP diam-diam menguping? Video ini mengikuti jejaknya: dari hasil pengujian peneliti, kode pelacak di website dan aplikasi, sampai lelang kilat yang menentukan iklan di layarmu. Ada juga empat cara membatasinya.
+
+0:00 Iklan yang mengikuti
+0:16 1. HP menguping?
+0:43 2. Jejak digital
+1:04 3. Si pelacak
+1:31 4. Lelang kilat
+1:50 5. Kok bisa pas?
+2:09 6. Cara membatasinya
+2:41 Ringkasan
+
+Pernah dapat iklan yang pas banget sama obrolanmu? Ceritakan di komentar, ya.
+
+Catatan: nama dan letak menu bisa berbeda di tiap HP dan versi aplikasi. Pengaturan "Aktivitas dari bisnis lain" di Instagram dan Facebook dirilis bertahap per negara; di sebagian akun namanya masih "Informasi aktivitas dari mitra iklan". Narasi dibuat dengan suara AI.
+Sumber: Pengujian lebih dari 17.000 aplikasi Android (Northeastern University, 2018) https://news.northeastern.edu/?p=84687
+Pusat Iklan (Google) https://support.google.com/My-Ad-Center-Help/answer/12155656?hl=id
+Lelang iklan (Google) https://support.google.com/google-ads/answer/6366577
+ID iklan di Android dan iPhone (EFF) https://eff.org/deeplinks/2022/05/how-disable-ad-id-tracking-ios-and-android-and-why-you-should-do-it-now
+
+Dibuat oleh Pangestu Rahmat N
+
+#iklan #privasi #belajarIT

@@ -1,0 +1,54 @@
+{
+  "judul": "Kenapa iklan bisa tahu yang kamu cari?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "HP-mu": "ha pe mu", "HP": "ha pe", "iPhone": "aifon", "Google": "Gugel", "17 ribu": "tujuh belas ribu", "2018": "dua ribu delapan belas", "website": "websait", "cookie": "kuki", "ID iklan": "ai di iklan", "Facebook": "Fesbuk"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Kemarin, kamu mencari sepatu di internet.",
+      "Hari ini, iklan sepatu muncul di mana-mana. Di media sosial, di berita, bahkan di dalam game.",
+      "Apa HP-mu diam-diam menguping?",
+      "Yuk, kita ikuti jejaknya." ] },
+    { "id": "nguping", "judul": "HP menguping?", "kalimat": [
+      "Banyak orang curiga, HP mendengarkan obrolan kita lewat mikrofon.",
+      "Peneliti di Amerika pernah mengujinya pada lebih dari 17 ribu aplikasi Android.",
+      "Hasilnya, tidak ada satu pun yang ketahuan menyalakan mikrofon diam-diam.",
+      "Memang, itu belum membuktikan semua aplikasi pasti aman.",
+      "Tapi, sistem iklan punya cara yang lebih gampang, yaitu membaca jejakmu." ] },
+    { "id": "jejak", "judul": "Jejak digital", "kalimat": [
+      "Setiap kali memakai internet, kamu meninggalkan jejak.",
+      "Ada kata yang kamu cari, video yang kamu tonton, dan barang yang kamu klik.",
+      "Umur dan perkiraan lokasimu juga bisa dipakai.",
+      "Semua jejak itu dikumpulkan, lalu sistem menebak minatmu.",
+      "Misalnya, orang ini suka lari, dan mungkin butuh sepatu baru." ] },
+    { "id": "pelacak", "judul": "Si pelacak", "kalimat": [
+      "Lalu, kenapa iklannya bisa mengikuti sampai ke aplikasi lain?",
+      "Karena banyak website dan aplikasi memasang kode pelacak dari perusahaan iklan.",
+      "Waktu kamu melihat sepatu di toko online, kode itu melapor.",
+      "Laporannya dicocokkan lewat akunmu, lewat cookie, atau lewat nomor khusus di HP, namanya ID iklan.",
+      "Jadi, waktu kamu pindah aplikasi, kamu tetap dikenali." ] },
+    { "id": "lelang", "judul": "Lelang kilat", "kalimat": [
+      "Begitu kamu membuka halaman yang ada iklannya, terjadilah lelang kilat.",
+      "Para pengiklan berebut tempat di layarmu.",
+      "Yang menang belum tentu yang bayarnya paling mahal. Iklan yang dianggap cocok buatmu juga diutamakan.",
+      "Semuanya selesai dalam sekejap, dan kamu tidak merasakannya." ] },
+    { "id": "pas", "judul": "Kok bisa pas?", "kalimat": [
+      "Terus, kenapa iklannya bisa pas dengan obrolan kita?",
+      "Bisa jadi, kamu pernah mencarinya, tapi lupa.",
+      "Bisa jadi juga, minat dan lokasimu mirip dengan temanmu.",
+      "Dan ingat, iklan yang tidak cocok jauh lebih banyak. Kita saja yang tidak memperhatikannya." ] },
+    { "id": "solusi", "judul": "Cara membatasinya", "kalimat": [
+      "Kabar baiknya, semua ini bisa dibatasi.",
+      "Satu, buka Pusat Iklan di akun Google, lalu matikan personalisasi iklan.",
+      "Dua, di Android, hapus ID iklan lewat pengaturan privasi. Di iPhone, larang aplikasi meminta izin melacak.",
+      "Tiga, di Instagram dan Facebook, matikan aktivitas dari bisnis lain.",
+      "Empat, cabut izin mikrofon dan lokasi dari aplikasi yang tidak membutuhkannya.",
+      "Iklannya tetap ada, ya. Tapi tidak lagi terlalu mengikuti kamu." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, HP-mu kemungkinan besar tidak menguping.",
+      "Iklan cukup membaca jejak yang kamu tinggalkan.",
+      "Sekarang, kamu sudah tahu cara mengurangi jejaknya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
