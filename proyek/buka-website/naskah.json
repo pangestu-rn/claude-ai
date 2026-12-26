@@ -1,0 +1,67 @@
+{
+  "judul": "Apa yang terjadi saat kamu membuka website?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "HTTPS": "ha te te pe es", "HTML": "ha te em el", "CSS": "se es es", "JavaScript": "java skrip",
+    "DNS": "de en es", "WiFi": "wai fai", "HP-mu": "ha pe mu", "HP": "ha pe", "IP": "ai pi", "KTP": "ka te pe", "website": "websait",
+    "Website": "Websait", "browser": "brauser", "Browser": "Brauser", "router": "ruter", "WiFi-mu": "wai fai mu",
+    "tokobuku.contoh": "toko buku titik contoh", "203.0.113.10": "dua nol tiga, titik nol, titik satu satu tiga, titik sepuluh"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Kamu ketuk satu link, dan halamannya langsung muncul.",
+      "Rasanya instan.",
+      "Padahal dalam sekejap itu, ketukanmu bisa menempuh ribuan kilometer.",
+      "Lewat mana saja? Ayo kita ikuti." ] },
+    { "id": "ketuk", "judul": "Ketuk", "kalimat": [
+      "Semuanya mulai dari sini.",
+      "Misalnya kamu mau buka toko buku online, alamatnya tokobuku.contoh.",
+      "Begitu diketuk, browser membuat sebuah permintaan: tolong ambilkan halaman ini.",
+      "Bayangkan permintaan itu sebagai paket kecil.",
+      "Masalahnya, paket ini belum tahu harus pergi ke mana." ] },
+    { "id": "dns", "judul": "Tanya DNS", "kalimat": [
+      "Nama website dibuat supaya gampang diingat manusia.",
+      "Tapi komputer butuh alamat berupa angka, namanya alamat IP.",
+      "Nah, yang mencarikan angkanya adalah DNS.",
+      "Mirip daftar kontak di HP-mu: kamu cari namanya, yang keluar nomornya.",
+      "HP mengecek catatannya sendiri dulu.",
+      "Kalau tidak ada, dia bertanya ke server DNS.",
+      "Dan ini jawabannya: 203.0.113.10." ] },
+    { "id": "jalan", "judul": "Berangkat", "kalimat": [
+      "Alamat sudah di tangan, paket pun berangkat.",
+      "Dari HP, dia melompat lewat WiFi ke router di rumah.",
+      "Lalu masuk ke jaringan penyedia internet.",
+      "Kalau servernya di luar negeri, paket ini biasanya melaju lewat kabel serat optik di dasar laut.",
+      "Jadi bukan lewat satelit, seperti yang sering dikira orang." ] },
+    { "id": "https", "judul": "Kunci jalur", "kalimat": [
+      "Sampai di tujuan, permintaanmu tidak langsung diproses.",
+      "HP dan server berkenalan dulu.",
+      "Server menunjukkan sertifikat, semacam KTP digital.",
+      "Lalu keduanya menyepakati kunci rahasia.",
+      "Inilah arti huruf S di HTTPS: isi paketmu terkunci, jadi orang yang mengintip di jalan tidak bisa membacanya.",
+      "Tapi ingat, HTTPS cuma berarti jalurnya aman.",
+      "Website penipu pun bisa memakainya." ] },
+    { "id": "server", "judul": "Server bekerja", "kalimat": [
+      "Sekarang giliran server bekerja.",
+      "Server itu komputer juga, bedanya dia menyala terus untuk melayani banyak orang.",
+      "Dia membaca permintaanmu, mengambil data buku dan harganya dari database, lalu menyusun jawaban.",
+      "Kalau terlalu banyak yang datang bersamaan, antreannya menumpuk.",
+      "Di sinilah website bisa jadi lemot, bahkan down." ] },
+    { "id": "rakit", "judul": "Rakit halaman", "kalimat": [
+      "Jawabannya dipecah jadi banyak potongan kecil, lalu dikirim balik ke HP-mu.",
+      "Di jalan urutannya boleh acak, nanti dirapikan lagi.",
+      "Isinya tiga bahan utama.",
+      "HTML adalah kerangkanya.",
+      "CSS mengatur warna dan tampilannya.",
+      "JavaScript membuatnya bisa merespons sentuhanmu.",
+      "Browser merakit semuanya seperti menyusun balok, dan halaman pun muncul." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi urutannya begini.",
+      "Ketuk, tanya DNS, berangkat, kunci jalur, server bekerja, lalu rakit di layar.",
+      "Semua itu sering selesai dalam hitungan detik saja.",
+      "Jadi kalau website terasa lambat, belum tentu WiFi-mu yang salah.",
+      "Bisa jadi servernya kewalahan, atau halamannya terlalu berat.",
+      "Menurutmu, bagian mana yang paling bikin kaget? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
