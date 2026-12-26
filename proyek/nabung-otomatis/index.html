@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>Kenapa tabungan selalu habis</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Archivo Black";src:url("assets/fonts/archivo-black.woff2") format("woff2")}
+@font-face{font-family:"Archivo Var";src:url("assets/fonts/archivo.woff2") format("woff2");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#16324f}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Archivo Var";color:#13202e}
+.adegan,.lembar,.penuh{position:absolute;inset:0;width:100%;height:100%}
+.penuh{object-fit:cover}
+.tepi-atas{position:absolute;left:0;top:-58px;display:block}
+.lantai{position:absolute;left:0;right:0;bottom:0;height:560px}
+.isi{position:absolute;left:130px;width:750px;top:300px;height:720px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px}
+.potong{font-family:"Archivo Black";line-height:1;text-transform:uppercase;white-space:nowrap;padding:.2em .32em;background:#fbf3e0;color:#13202e;box-shadow:5px 9px 0 rgba(0,0,0,.22)}
+.potong.sorot{background:#ffc93c}
+.angka{font-family:"Archivo Black";line-height:1;white-space:nowrap;letter-spacing:-.03em;font-variant-numeric:tabular-nums;transform-origin:0 50%}
+.ket{font-size:48px;font-weight:700;line-height:1.2;margin-top:24px}
+h2{font-family:"Archivo Black";font-weight:400;font-size:62px;line-height:1.05;margin-bottom:22px;text-wrap:balance}
+.butir{display:flex;align-items:center;gap:24px;background:#fbf3e0;padding:18px 30px 18px 18px;width:100%;box-shadow:5px 9px 0 rgba(0,0,0,.22)}
+.butir b{flex:none;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font:400 38px "Archivo Black"}
+.butir span{font-size:42px;font-weight:750;line-height:1.12}
+.baris-tiang{display:flex;align-items:flex-end;gap:50px;width:640px}
+.tiang{flex:1;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.tiang i{display:block;width:100%;transform-origin:50% 100%;box-shadow:5px 9px 0 rgba(0,0,0,.22)}
+.tiang b{font:400 60px/1 "Archivo Black"}
+.tiang span{font-size:38px;font-weight:750;line-height:1.1;min-height:2.2em}
+#tokoh{position:absolute;inset:0;z-index:50}
+.takarir{position:absolute;z-index:60;left:130px;width:640px;top:1070px;height:170px;display:flex;align-items:center}
+.takarir p{white-space:nowrap;font-size:46px;font-weight:800;line-height:1.35;background:#fbf3e0;color:#13202e;padding:12px 20px}
+.takarir span{padding:2px 6px}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="41.836" data-width="1080" data-height="1920" data-fps="30">
+<section class="clip adegan" id="s1" data-start="0" data-duration="5.121" data-track-index="0" style="z-index:1"><div class="lembar" id="s1-lembar" style="background:#16324f"><div class="lantai" style="background:#1f9e8f"><svg class="tepi-atas" width="1080" height="60" viewBox="0 0 1080 60" aria-hidden="true" data-layout-allow-overflow><path d="M0 60L0 22L54 28L108 22L162 20L216 15L270 31L324 21L378 26L432 10L486 31L540 18L594 33L648 6L702 31L756 14L810 38L864 6L918 31L972 10L1026 42L1080 7L1080 60Z" fill="#fff"/><path transform="translate(0 17)" d="M0 43L0 22L54 28L108 22L162 20L216 15L270 31L324 21L378 26L432 10L486 31L540 18L594 33L648 6L702 31L756 14L810 38L864 6L918 31L972 10L1026 42L1080 7L1080 43Z" fill="#1f9e8f"/></svg></div><div class="isi judul"><div class="potong" id="s1-b0" style="font-size:106px;margin-left:0px">Gajian</div><div class="potong" id="s1-b1" style="font-size:106px;margin-left:26px">langsung</div><div class="potong sorot" id="s1-b2" style="font-size:106px;margin-left:0px">habis?</div></div></div></section>
+<section class="clip adegan" id="s2" data-start="4.621" data-duration="7.277" data-track-index="1" style="z-index:2"><div class="lembar" id="s2-lembar" style="background:#1f9e8f"><svg class="tepi-atas" width="1080" height="60" viewBox="0 0 1080 60" aria-hidden="true" data-layout-allow-overflow><path d="M0 60L0 22L54 42L108 11L162 13L216 35L270 16L324 19L378 35L432 11L486 12L540 42L594 21L648 4L702 33L756 28L810 10L864 30L918 23L972 8L1026 35L1080 31L1080 60Z" fill="#fff"/><path transform="translate(0 17)" d="M0 43L0 22L54 42L108 11L162 13L216 35L270 16L324 19L378 35L432 11L486 12L540 42L594 21L648 4L702 33L756 28L810 10L864 30L918 23L972 8L1026 35L1080 31L1080 43Z" fill="#1f9e8f"/></svg><div class="lantai" style="background:#16324f"><svg class="tepi-atas" width="1080" height="60" viewBox="0 0 1080 60" aria-hidden="true" data-layout-allow-overflow><path d="M0 60L0 22L54 12L108 30L162 30L216 7L270 18L324 41L378 21L432 1L486 28L540 41L594 12L648 8L702 35L756 29L810 10L864 23L918 31L972 14L1026 17L1080 36L1080 60Z" fill="#fff"/><path transform="translate(0 17)" d="M0 43L0 22L54 12L108 30L162 30L216 7L270 18L324 41L378 21L432 1L486 28L540 41L594 12L648 8L702 35L756 29L810 10L864 23L918 31L972 14L1026 17L1080 36L1080 43Z" fill="#16324f"/></svg></div><div class="isi judul"><div class="potong" id="s2-b0" style="font-size:81px;margin-left:0px">Kamu nabung</div><div class="potong sorot" id="s2-b1" style="font-size:81px;margin-left:26px">dari sisa</div></div></div></section>
+<section class="clip adegan" id="s3" data-start="11.398" data-duration="7.463" data-track-index="0" style="z-index:3"><div class="lembar" id="s3-lembar" style="background:#f4862f"><svg class="tepi-atas" width="1080" height="60" viewBox="0 0 1080 60" aria-hidden="true" data-layout-allow-overflow><path d="M0 60L0 22L54 19L108 38L162 1L216 32L270 19L324 24L378 29L432 2L486 38L540 16L594 27L648 21L702 8L756 42L810 11L864 29L918 15L972 18L1026 40L1080 6L1080 60Z" fill="#fff"/><path transform="translate(0 17)" d="M0 43L0 22L54 19L108 38L162 1L216 32L270 19L324 24L378 29L432 2L486 38L540 16L594 27L648 21L702 8L756 42L810 11L864 29L918 15L972 18L1026 40L1080 6L1080 43Z" fill="#f4862f"/></svg><div class="lantai" style="background:#16324f"><svg class="tepi-atas" width="1080" height="60" viewBox="0 0 1080 60" aria-hidden="true" data-layout-allow-overflow><path d="M0 60L0 22L54 22L108 13L162 3L216 3L270 10L324 13L378 11L432 14L486 25L540 35L594 35L648 32L702 36L756 41L810 37L864 26L918 19L972 19L1026 18L1080 8L1080 60Z" fill="#fff"/><path transform="translate(0 17)" d="M0 43L0 22L54 22L108 13L162 3L216 3L270 10L324 13L378 11L432 14L486 25L540 35L594 35L648 32L702 36L756 41L810 37L864 26L918 19L972 19L1026 18L1080 8L1080 43Z" fill="#16324f"/></svg></div><div class="isi angka"><div class="angka" id="s3-angka" style="font-size:224px;color:#13202e">10%</div><div class="potong kecil sorot" id="s3-label" style="font-size:64px">sisihkan di awal</div></div></div></section>
+<section class="clip adegan" id="s4" data-start="18.361" data-duration="7.384" data-track-index="1" style="z-index:4"><div class="lembar" id="s4-lembar" style="background:#f0dfb8"><svg class="tepi-atas" width="1080" height="60" viewBox="0 0 1080 60" aria-hidden="true" data-layout-allow-overflow><path d="M0 60L0 22L54 15L108 8L162 11L216 27L270 42L324 37L378 17L432 3L486 8L540 24L594 33L648 33L702 29L756 22L810 11L864 5L918 16L972 36L1026 43L1080 29L1080 60Z" fill="#fff"/><path transform="translate(0 17)" d="M0 43L0 22L54 15L108 8L162 11L216 27L270 42L324 37L378 17L432 3L486 8L540 24L594 33L648 33L702 29L756 22L810 11L864 5L918 16L972 36L1026 43L1080 29L1080 43Z" fill="#f0dfb8"/></svg><div class="lantai" style="background:#f4862f"><svg class="tepi-atas" width="1080" height="60" viewBox="0 0 1080 60" aria-hidden="true" data-layout-allow-overflow><path d="M0 60L0 22L54 41L108 37L162 17L216 5L270 12L324 27L378 34L432 30L486 22L540 13L594 10L648 18L702 34L756 39L810 24L864 4L918 5L972 26L1026 42L1080 34L1080 60Z" fill="#fff"/><path transform="translate(0 17)" d="M0 43L0 22L54 41L108 37L162 17L216 5L270 12L324 27L378 34L432 30L486 22L540 13L594 10L648 18L702 34L756 39L810 24L864 4L918 5L972 26L1026 42L1080 34L1080 43Z" fill="#f4862f"/></svg></div><div class="isi banding"><h2 id="s4-judul" style="color:#13202e">Contoh gaji Rp5 juta</h2><div class="baris-tiang"><div class="tiang"><b id="s4-kiri-n" style="color:#13202e">Rp4,5 jt</b><i id="s4-kiri" style="height:400px;background:#16324f"></i><span style="color:#13202e">Dipakai</span></div><div class="tiang"><b id="s4-kanan-n" style="color:#13202e">Rp500 rb</b><i id="s4-kanan" style="height:44px;background:#ffc93c"></i><span style="color:#13202e">Ditabung</span></div></div></div></div></section>
+<section class="clip adegan" id="s5" data-start="25.245" data-duration="10.537" data-track-index="0" style="z-index:5"><div class="lembar" id="s5-lembar" style="background:#16324f"><svg class="tepi-atas" width="1080" height="60" viewBox="0 0 1080 60" aria-hidden="true" data-layout-allow-overflow><path d="M0 60L0 22L54 38L108 39L162 29L216 21L270 16L324 11L378 6L432 14L486 31L540 43L594 37L648 22L702 13L756 12L810 11L864 12L918 23L972 38L1026 42L1080 30L1080 60Z" fill="#fff"/><path transform="translate(0 17)" d="M0 43L0 22L54 38L108 39L162 29L216 21L270 16L324 11L378 6L432 14L486 31L540 43L594 37L648 22L702 13L756 12L810 11L864 12L918 23L972 38L1026 42L1080 30L1080 43Z" fill="#16324f"/></svg><div class="lantai" style="background:#1f9e8f"><svg class="tepi-atas" width="1080" height="60" viewBox="0 0 1080 60" aria-hidden="true" data-layout-allow-overflow><path d="M0 60L0 22L54 37L108 8L162 32L216 12L270 23L324 38L378 4L432 30L486 19L540 21L594 37L648 1L702 30L756 25L810 17L864 34L918 3L972 32L1026 29L1080 10L1080 60Z" fill="#fff"/><path transform="translate(0 17)" d="M0 43L0 22L54 37L108 8L162 32L216 12L270 23L324 38L378 4L432 30L486 19L540 21L594 37L648 1L702 30L756 25L810 17L864 34L918 3L972 32L1026 29L1080 10L1080 43Z" fill="#1f9e8f"/></svg></div><div class="isi daftar"><h2 id="s5-judul" style="color:#fbf3e0">Biar jalan sendiri</h2><div class="butir" id="s5-i0"><b style="background:#ffc93c">1</b><span>Buka rekening terpisah</span></div><div class="butir" id="s5-i1"><b style="background:#ffc93c">2</b><span>Pasang transfer otomatis</span></div><div class="butir" id="s5-i2"><b style="background:#ffc93c">3</b><span>Tanggalnya = hari gajian</span></div></div></div></section>
+<section class="clip adegan" id="s6" data-start="35.282" data-duration="6.554" data-track-index="1" style="z-index:6"><div class="lembar" id="s6-lembar" style="background:#1f9e8f"><svg class="tepi-atas" width="1080" height="60" viewBox="0 0 1080 60" aria-hidden="true" data-layout-allow-overflow><path d="M0 60L0 22L54 37L108 8L162 31L216 14L270 20L324 40L378 4L432 26L486 24L540 16L594 38L648 4L702 24L756 33L810 11L864 34L918 9L972 22L1026 39L1080 6L1080 60Z" fill="#fff"/><path transform="translate(0 17)" d="M0 43L0 22L54 37L108 8L162 31L216 14L270 20L324 40L378 4L432 26L486 24L540 16L594 38L648 4L702 24L756 33L810 11L864 34L918 9L972 22L1026 39L1080 6L1080 43Z" fill="#1f9e8f"/></svg><div class="lantai" style="background:#16324f"><svg class="tepi-atas" width="1080" height="60" viewBox="0 0 1080 60" aria-hidden="true" data-layout-allow-overflow><path d="M0 60L0 22L54 16L108 39L162 5L216 21L270 35L324 11L378 33L432 13L486 16L540 42L594 8L648 23L702 25L756 12L810 41L864 10L918 14L972 37L1026 11L1080 32L1080 60Z" fill="#fff"/><path transform="translate(0 17)" d="M0 43L0 22L54 16L108 39L162 5L216 21L270 35L324 11L378 33L432 13L486 16L540 42L594 8L648 23L702 25L756 12L810 41L864 10L918 14L972 37L1026 11L1080 32L1080 43Z" fill="#16324f"/></svg></div><div class="isi tutup"><div class="potong sorot" id="s6-b0" style="font-size:72px;margin-left:0px">Sisihkan dulu,</div><div class="potong" id="s6-b1" style="font-size:72px;margin-left:26px">baru pakai</div><p class="ket" id="s6-ajakan" style="color:#13202e">Mulai dari gajian berikutnya.</p></div></div></section>
+<svg id="tokoh" data-layout-allow-overflow width="1080" height="1920" viewBox="0 0 1080 1920" aria-hidden="true"><defs><filter id="bayang" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="5" dy="8" stdDeviation="5" flood-opacity=".3"/></filter></defs><g id="tokoh-g" data-layout-allow-overflow></g></svg>
+<div class="clip takarir" id="t0" data-start="0.3" data-duration="1.167" data-track-index="3" data-track-kind="captions"><p><span id="t0-0">Gajian</span> <span id="t0-1">baru</span> <span id="t0-2">lewat</span></p></div>
+<div class="clip takarir" id="t1" data-start="1.467" data-duration="0.958" data-track-index="3" data-track-kind="captions"><p><span id="t1-0">dua</span> <span id="t1-1">minggu,</span></p></div>
+<div class="clip takarir" id="t2" data-start="2.425" data-duration="1.108" data-track-index="3" data-track-kind="captions"><p><span id="t2-0">tapi</span> <span id="t2-1">saldo</span> <span id="t2-2">sudah</span></p></div>
+<div class="clip takarir" id="t3" data-start="3.533" data-duration="1.068" data-track-index="3" data-track-kind="captions"><p><span id="t3-0">habis</span> <span id="t3-1">lagi?</span></p></div>
+<div class="clip takarir" id="t4" data-start="4.921" data-duration="0.853" data-track-index="3" data-track-kind="captions"><p><span id="t4-0">Sering</span> <span id="t4-1">kali</span></p></div>
+<div class="clip takarir" id="t5" data-start="5.774" data-duration="1.182" data-track-index="3" data-track-kind="captions"><p><span id="t5-0">masalahnya</span> <span id="t5-1">bukan</span></p></div>
+<div class="clip takarir" id="t6" data-start="6.956" data-duration="0.646" data-track-index="3" data-track-kind="captions"><p><span id="t6-0">boros.</span></p></div>
+<div class="clip takarir" id="t7" data-start="7.602" data-duration="1.142" data-track-index="3" data-track-kind="captions"><p><span id="t7-0">Kamu</span> <span id="t7-1">menabung</span> <span id="t7-2">dari</span></p></div>
+<div class="clip takarir" id="t8" data-start="8.744" data-duration="0.529" data-track-index="3" data-track-kind="captions"><p><span id="t8-0">sisa,</span></p></div>
+<div class="clip takarir" id="t9" data-start="9.273" data-duration="1.086" data-track-index="3" data-track-kind="captions"><p><span id="t9-0">dan</span> <span id="t9-1">sisanya</span> <span id="t9-2">tidak</span></p></div>
+<div class="clip takarir" id="t10" data-start="10.359" data-duration="1.018" data-track-index="3" data-track-kind="captions"><p><span id="t10-0">pernah</span> <span id="t10-1">ada.</span></p></div>
+<div class="clip takarir" id="t11" data-start="11.698" data-duration="0.963" data-track-index="3" data-track-kind="captions"><p><span id="t11-0">Sekarang</span> <span id="t11-1">coba</span></p></div>
+<div class="clip takarir" id="t12" data-start="12.661" data-duration="0.766" data-track-index="3" data-track-kind="captions"><p><span id="t12-0">dibalik.</span></p></div>
+<div class="clip takarir" id="t13" data-start="13.427" data-duration="1.067" data-track-index="3" data-track-kind="captions"><p><span id="t13-0">Sisihkan</span> <span id="t13-1">sepuluh</span></p></div>
+<div class="clip takarir" id="t14" data-start="14.494" data-duration="1.334" data-track-index="3" data-track-kind="captions"><p><span id="t14-0">persen</span> <span id="t14-1">begitu</span> <span id="t14-2">gajian</span></p></div>
+<div class="clip takarir" id="t15" data-start="15.828" data-duration="0.622" data-track-index="3" data-track-kind="captions"><p><span id="t15-0">masuk,</span></p></div>
+<div class="clip takarir" id="t16" data-start="16.45" data-duration="1.275" data-track-index="3" data-track-kind="captions"><p><span id="t16-0">sebelum</span> <span id="t16-1">dipakai</span> <span id="t16-2">apa</span></p></div>
+<div class="clip takarir" id="t17" data-start="17.725" data-duration="0.616" data-track-index="3" data-track-kind="captions"><p><span id="t17-0">pun.</span></p></div>
+<div class="clip takarir" id="t18" data-start="18.661" data-duration="0.911" data-track-index="3" data-track-kind="captions"><p><span id="t18-0">Dari</span> <span id="t18-1">gaji</span> <span id="t18-2">lima</span></p></div>
+<div class="clip takarir" id="t19" data-start="19.572" data-duration="0.525" data-track-index="3" data-track-kind="captions"><p><span id="t19-0">juta,</span></p></div>
+<div class="clip takarir" id="t20" data-start="20.097" data-duration="1.188" data-track-index="3" data-track-kind="captions"><p><span id="t20-0">empat</span> <span id="t20-1">setengah</span> <span id="t20-2">juta</span></p></div>
+<div class="clip takarir" id="t21" data-start="21.285" data-duration="0.966" data-track-index="3" data-track-kind="captions"><p><span id="t21-0">tetap</span> <span id="t21-1">bisa</span> <span id="t21-2">kamu</span></p></div>
+<div class="clip takarir" id="t22" data-start="22.251" data-duration="0.58" data-track-index="3" data-track-kind="captions"><p><span id="t22-0">pakai,</span></p></div>
+<div class="clip takarir" id="t23" data-start="22.831" data-duration="0.911" data-track-index="3" data-track-kind="captions"><p><span id="t23-0">dan</span> <span id="t23-1">lima</span> <span id="t23-2">ratus</span></p></div>
+<div class="clip takarir" id="t24" data-start="23.742" data-duration="1.483" data-track-index="3" data-track-kind="captions"><p><span id="t24-0">ribu</span> <span id="t24-1">langsung</span> <span id="t24-2">aman.</span></p></div>
+<div class="clip takarir" id="t25" data-start="25.545" data-duration="1.488" data-track-index="3" data-track-kind="captions"><p><span id="t25-0">Biar</span> <span id="t25-1">jalan</span> <span id="t25-2">sendiri,</span></p></div>
+<div class="clip takarir" id="t26" data-start="27.033" data-duration="1.344" data-track-index="3" data-track-kind="captions"><p><span id="t26-0">ada</span> <span id="t26-1">tiga</span> <span id="t26-2">langkah.</span></p></div>
+<div class="clip takarir" id="t27" data-start="28.377" data-duration="0.988" data-track-index="3" data-track-kind="captions"><p><span id="t27-0">Buka</span> <span id="t27-1">rekening</span></p></div>
+<div class="clip takarir" id="t28" data-start="29.365" data-duration="0.846" data-track-index="3" data-track-kind="captions"><p><span id="t28-0">terpisah.</span></p></div>
+<div class="clip takarir" id="t29" data-start="30.211" data-duration="1.266" data-track-index="3" data-track-kind="captions"><p><span id="t29-0">Pasang</span> <span id="t29-1">transfer</span></p></div>
+<div class="clip takarir" id="t30" data-start="31.477" data-duration="0.928" data-track-index="3" data-track-kind="captions"><p><span id="t30-0">otomatis.</span></p></div>
+<div class="clip takarir" id="t31" data-start="32.405" data-duration="1.238" data-track-index="3" data-track-kind="captions"><p><span id="t31-0">Samakan</span> <span id="t31-1">tanggalnya</span></p></div>
+<div class="clip takarir" id="t32" data-start="33.643" data-duration="1.619" data-track-index="3" data-track-kind="captions"><p><span id="t32-0">dengan</span> <span id="t32-1">hari</span> <span id="t32-2">gajian.</span></p></div>
+<div class="clip takarir" id="t33" data-start="35.582" data-duration="1.366" data-track-index="3" data-track-kind="captions"><p><span id="t33-0">Sisihkan</span> <span id="t33-1">dulu,</span></p></div>
+<div class="clip takarir" id="t34" data-start="36.948" data-duration="1.083" data-track-index="3" data-track-kind="captions"><p><span id="t34-0">baru</span> <span id="t34-1">pakai.</span></p></div>
+<div class="clip takarir" id="t35" data-start="38.031" data-duration="1.249" data-track-index="3" data-track-kind="captions"><p><span id="t35-0">Mulai</span> <span id="t35-1">dari</span> <span id="t35-2">gajian</span></p></div>
+<div class="clip takarir" id="t36" data-start="39.28" data-duration="1.086" data-track-index="3" data-track-kind="captions"><p><span id="t36-0">berikutnya.</span></p></div>
+<audio id="narasi" src="assets/suara.wav" data-start="0" data-duration="41.836" data-track-index="5" data-volume="1"></audio>
+<audio id="efek0" src="assets/efek/whoosh.ogg" data-start="4.701" data-duration="0.43" data-track-index="7" data-volume="0.35"></audio>
+<audio id="efek1" src="assets/efek/pop.ogg" data-start="4.951" data-duration="0.12" data-track-index="8" data-volume="0.4"></audio>
+<audio id="efek2" src="assets/efek/pop.ogg" data-start="5.111" data-duration="0.12" data-track-index="8" data-volume="0.4"></audio>
+<audio id="efek3" src="assets/efek/whoosh.ogg" data-start="11.478" data-duration="0.43" data-track-index="7" data-volume="0.35"></audio>
+<audio id="efek4" src="assets/efek/pop.ogg" data-start="14.27" data-duration="0.12" data-track-index="7" data-volume="0.4"></audio>
+<audio id="efek5" src="assets/efek/whoosh.ogg" data-start="18.441" data-duration="0.43" data-track-index="7" data-volume="0.35"></audio>
+<audio id="efek6" src="assets/efek/pop.ogg" data-start="20.147" data-duration="0.12" data-track-index="7" data-volume="0.4"></audio>
+<audio id="efek7" src="assets/efek/pop.ogg" data-start="23.13" data-duration="0.12" data-track-index="7" data-volume="0.4"></audio>
+<audio id="efek8" src="assets/efek/whoosh.ogg" data-start="25.325" data-duration="0.43" data-track-index="7" data-volume="0.35"></audio>
+<audio id="efek9" src="assets/efek/pop.ogg" data-start="28.427" data-duration="0.12" data-track-index="7" data-volume="0.4"></audio>
+<audio id="efek10" src="assets/efek/pop.ogg" data-start="30.261" data-duration="0.12" data-track-index="7" data-volume="0.4"></audio>
+<audio id="efek11" src="assets/efek/pop.ogg" data-start="32.455" data-duration="0.12" data-track-index="7" data-volume="0.4"></audio>
+<audio id="efek12" src="assets/efek/whoosh.ogg" data-start="35.362" data-duration="0.43" data-track-index="7" data-volume="0.35"></audio>
+<audio id="efek13" src="assets/efek/pop.ogg" data-start="35.612" data-duration="0.12" data-track-index="8" data-volume="0.4"></audio>
+<audio id="efek14" src="assets/efek/pop.ogg" data-start="35.772" data-duration="0.12" data-track-index="8" data-volume="0.4"></audio>
+</div>
+<script src="assets/tokoh.js"></script>
+<script>
+const tl=gsap.timeline({paused:true});
+const rupa=(v,o)=>o.awalan+v.toLocaleString("id-ID",{minimumFractionDigits:o.des,maximumFractionDigits:o.des})+o.akhiran;
+function hitung(sel,o,t){const el=document.querySelector(sel),p={k:0};
+ tl.fromTo(p,{k:0},{k:1,duration:1.1,ease:"expo.out",onUpdate(){el.textContent=rupa(p.k>=1?o.ke:o.dari+(o.ke-o.dari)*p.k,o)}},t)}
+tl.fromTo("#s1-b0",{"rotation":-3.5,"scale":1.04},{"rotation":-2,"scale":1,"duration":0.5,"ease":"expo.out"},0);
+tl.fromTo("#s1-b1",{"rotation":3,"scale":1.04},{"rotation":1.5,"scale":1,"duration":0.6,"ease":"expo.out"},0);
+tl.fromTo("#s1-b2",{"rotation":-3.5,"scale":1.04},{"rotation":-2,"scale":1,"duration":0.7,"ease":"expo.out"},0);
+tl.fromTo("#s2-b0",{"opacity":0},{"opacity":1,"duration":0.06,"ease":"none"},4.921);
+tl.fromTo("#s2-b0",{"scale":1.35,"rotation":-6},{"scale":1,"rotation":-2,"duration":0.42,"ease":"back.out(1.7)"},4.921);
+tl.fromTo("#s2-b1",{"opacity":0},{"opacity":1,"duration":0.06,"ease":"none"},5.081);
+tl.fromTo("#s2-b1",{"scale":1.35,"rotation":4.5},{"scale":1,"rotation":1.5,"duration":0.42,"ease":"back.out(1.7)"},5.081);
+tl.fromTo("#s2-lembar",{"y":1990},{"y":0,"duration":0.5,"ease":"power3.inOut"},4.621);
+hitung("#s3-angka",{"dari":0,"ke":10,"awalan":"","akhiran":"%","des":0},13.89);
+tl.fromTo("#s3-angka",{"opacity":0,"scale":0.7},{"opacity":1,"scale":1,"duration":0.5,"ease":"expo.out"},13.89);
+tl.fromTo("#s3-label",{"opacity":0},{"opacity":1,"duration":0.06,"ease":"none"},14.24);
+tl.fromTo("#s3-label",{"scale":1.35,"rotation":-6},{"scale":1,"rotation":-2,"duration":0.42,"ease":"back.out(1.7)"},14.24);
+tl.fromTo("#s3-lembar",{"y":1990},{"y":0,"duration":0.5,"ease":"power3.inOut"},11.398);
+tl.fromTo("#s4-kiri",{"scaleY":0},{"scaleY":1,"duration":0.7,"ease":"expo.out"},20.097);
+tl.fromTo("#s4-kiri-n",{"opacity":0},{"opacity":1,"duration":0.2,"ease":"none"},20.447);
+tl.fromTo("#s4-kanan",{"scaleY":0},{"scaleY":1,"duration":0.7,"ease":"expo.out"},23.08);
+tl.fromTo("#s4-kanan-n",{"opacity":0},{"opacity":1,"duration":0.2,"ease":"none"},23.43);
+tl.fromTo("#s4-judul",{"opacity":0,"filter":"blur(8px)"},{"opacity":1,"filter":"blur(0px)","duration":0.25,"ease":"power2.out"},18.661);
+tl.fromTo("#s4-lembar",{"y":1990},{"y":0,"duration":0.5,"ease":"power3.inOut"},18.361);
+tl.fromTo("#s5-judul",{"opacity":0,"filter":"blur(8px)"},{"opacity":1,"filter":"blur(0px)","duration":0.25,"ease":"power2.out"},25.545);
+tl.fromTo("#s5-i0",{"opacity":0},{"opacity":1,"duration":0.08,"ease":"none"},28.377);
+tl.fromTo("#s5-i0",{"x":-160,"rotation":-4},{"x":0,"rotation":-0.8,"duration":0.5,"ease":"expo.out"},28.377);
+tl.fromTo("#s5-i1",{"opacity":0},{"opacity":1,"duration":0.08,"ease":"none"},30.211);
+tl.fromTo("#s5-i1",{"x":-160,"rotation":-4},{"x":0,"rotation":0.8,"duration":0.5,"ease":"expo.out"},30.211);
+tl.fromTo("#s5-i2",{"opacity":0},{"opacity":1,"duration":0.08,"ease":"none"},32.405);
+tl.fromTo("#s5-i2",{"x":-160,"rotation":-4},{"x":0,"rotation":-0.8,"duration":0.5,"ease":"expo.out"},32.405);
+tl.fromTo("#s5-lembar",{"y":1990},{"y":0,"duration":0.5,"ease":"power3.inOut"},25.245);
+tl.fromTo("#s6-b0",{"opacity":0},{"opacity":1,"duration":0.06,"ease":"none"},35.582);
+tl.fromTo("#s6-b0",{"scale":1.35,"rotation":-6},{"scale":1,"rotation":-2,"duration":0.42,"ease":"back.out(1.7)"},35.582);
+tl.fromTo("#s6-b1",{"opacity":0},{"opacity":1,"duration":0.06,"ease":"none"},35.742);
+tl.fromTo("#s6-b1",{"scale":1.35,"rotation":4.5},{"scale":1,"rotation":1.5,"duration":0.42,"ease":"back.out(1.7)"},35.742);
+tl.fromTo("#s6-ajakan",{"opacity":0,"filter":"blur(8px)"},{"opacity":1,"filter":"blur(0px)","duration":0.3,"ease":"power2.out"},38.396);
+tl.fromTo("#s6-lembar",{"y":1990},{"y":0,"duration":0.5,"ease":"power3.inOut"},35.282);
+tl.set("#t0-0",{backgroundColor:"#ffc93c"},0.3);
+tl.set("#t0-0",{backgroundColor:"rgba(0,0,0,0)"},0.749);
+tl.set("#t0-1",{backgroundColor:"#ffc93c"},0.749);
+tl.set("#t0-1",{backgroundColor:"rgba(0,0,0,0)"},1.078);
+tl.set("#t0-2",{backgroundColor:"#ffc93c"},1.078);
+tl.set("#t0-2",{backgroundColor:"rgba(0,0,0,0)"},1.467);
+tl.set("#t1-0",{backgroundColor:"#ffc93c"},1.467);
+tl.set("#t1-0",{backgroundColor:"rgba(0,0,0,0)"},1.737);
+tl.set("#t1-1",{backgroundColor:"#ffc93c"},1.737);
+tl.set("#t1-1",{backgroundColor:"rgba(0,0,0,0)"},2.425);
+tl.set("#t2-0",{backgroundColor:"#ffc93c"},2.425);
+tl.set("#t2-0",{backgroundColor:"rgba(0,0,0,0)"},2.755);
+tl.set("#t2-1",{backgroundColor:"#ffc93c"},2.755);
+tl.set("#t2-1",{backgroundColor:"rgba(0,0,0,0)"},3.144);
+tl.set("#t2-2",{backgroundColor:"#ffc93c"},3.144);
+tl.set("#t2-2",{backgroundColor:"rgba(0,0,0,0)"},3.533);
+tl.set("#t3-0",{backgroundColor:"#ffc93c"},3.533);
+tl.set("#t3-0",{backgroundColor:"rgba(0,0,0,0)"},3.922);
+tl.set("#t3-1",{backgroundColor:"#ffc93c"},3.922);
+tl.set("#t3-1",{backgroundColor:"rgba(0,0,0,0)"},4.251);
+tl.set("#t4-0",{backgroundColor:"#ffc93c"},4.921);
+tl.set("#t4-0",{backgroundColor:"rgba(0,0,0,0)"},5.413);
+tl.set("#t4-1",{backgroundColor:"#ffc93c"},5.413);
+tl.set("#t4-1",{backgroundColor:"rgba(0,0,0,0)"},5.774);
+tl.set("#t5-0",{backgroundColor:"#ffc93c"},5.774);
+tl.set("#t5-0",{backgroundColor:"rgba(0,0,0,0)"},6.529);
+tl.set("#t5-1",{backgroundColor:"#ffc93c"},6.529);
+tl.set("#t5-1",{backgroundColor:"rgba(0,0,0,0)"},6.956);
+tl.set("#t6-0",{backgroundColor:"#ffc93c"},6.956);
+tl.set("#t6-0",{backgroundColor:"rgba(0,0,0,0)"},7.382);
+tl.set("#t7-0",{backgroundColor:"#ffc93c"},7.602);
+tl.set("#t7-0",{backgroundColor:"rgba(0,0,0,0)"},7.909);
+tl.set("#t7-1",{backgroundColor:"#ffc93c"},7.909);
+tl.set("#t7-1",{backgroundColor:"rgba(0,0,0,0)"},8.438);
+tl.set("#t7-2",{backgroundColor:"#ffc93c"},8.438);
+tl.set("#t7-2",{backgroundColor:"rgba(0,0,0,0)"},8.744);
+tl.set("#t8-0",{backgroundColor:"#ffc93c"},8.744);
+tl.set("#t8-0",{backgroundColor:"rgba(0,0,0,0)"},9.273);
+tl.set("#t9-0",{backgroundColor:"#ffc93c"},9.273);
+tl.set("#t9-0",{backgroundColor:"rgba(0,0,0,0)"},9.524);
+tl.set("#t9-1",{backgroundColor:"#ffc93c"},9.524);
+tl.set("#t9-1",{backgroundColor:"rgba(0,0,0,0)"},9.997);
+tl.set("#t9-2",{backgroundColor:"#ffc93c"},9.997);
+tl.set("#t9-2",{backgroundColor:"rgba(0,0,0,0)"},10.359);
+tl.set("#t10-0",{backgroundColor:"#ffc93c"},10.359);
+tl.set("#t10-0",{backgroundColor:"rgba(0,0,0,0)"},10.777);
+tl.set("#t10-1",{backgroundColor:"#ffc93c"},10.777);
+tl.set("#t10-1",{backgroundColor:"rgba(0,0,0,0)"},11.027);
+tl.set("#t11-0",{backgroundColor:"#ffc93c"},11.698);
+tl.set("#t11-0",{backgroundColor:"rgba(0,0,0,0)"},12.308);
+tl.set("#t11-1",{backgroundColor:"#ffc93c"},12.308);
+tl.set("#t11-1",{backgroundColor:"rgba(0,0,0,0)"},12.661);
+tl.set("#t12-0",{backgroundColor:"#ffc93c"},12.661);
+tl.set("#t12-0",{backgroundColor:"rgba(0,0,0,0)"},13.207);
+tl.set("#t13-0",{backgroundColor:"#ffc93c"},13.427);
+tl.set("#t13-0",{backgroundColor:"rgba(0,0,0,0)"},13.99);
+tl.set("#t13-1",{backgroundColor:"#ffc93c"},13.99);
+tl.set("#t13-1",{backgroundColor:"rgba(0,0,0,0)"},14.494);
+tl.set("#t14-0",{backgroundColor:"#ffc93c"},14.494);
+tl.set("#t14-0",{backgroundColor:"rgba(0,0,0,0)"},14.939);
+tl.set("#t14-1",{backgroundColor:"#ffc93c"},14.939);
+tl.set("#t14-1",{backgroundColor:"rgba(0,0,0,0)"},15.383);
+tl.set("#t14-2",{backgroundColor:"#ffc93c"},15.383);
+tl.set("#t14-2",{backgroundColor:"rgba(0,0,0,0)"},15.828);
+tl.set("#t15-0",{backgroundColor:"#ffc93c"},15.828);
+tl.set("#t15-0",{backgroundColor:"rgba(0,0,0,0)"},16.45);
+tl.set("#t16-0",{backgroundColor:"#ffc93c"},16.45);
+tl.set("#t16-0",{backgroundColor:"rgba(0,0,0,0)"},16.954);
+tl.set("#t16-1",{backgroundColor:"#ffc93c"},16.954);
+tl.set("#t16-1",{backgroundColor:"rgba(0,0,0,0)"},17.458);
+tl.set("#t16-2",{backgroundColor:"#ffc93c"},17.458);
+tl.set("#t16-2",{backgroundColor:"rgba(0,0,0,0)"},17.725);
+tl.set("#t17-0",{backgroundColor:"#ffc93c"},17.725);
+tl.set("#t17-0",{backgroundColor:"rgba(0,0,0,0)"},17.991);
+tl.set("#t18-0",{backgroundColor:"#ffc93c"},18.661);
+tl.set("#t18-0",{backgroundColor:"rgba(0,0,0,0)"},18.965);
+tl.set("#t18-1",{backgroundColor:"#ffc93c"},18.965);
+tl.set("#t18-1",{backgroundColor:"rgba(0,0,0,0)"},19.269);
+tl.set("#t18-2",{backgroundColor:"#ffc93c"},19.269);
+tl.set("#t18-2",{backgroundColor:"rgba(0,0,0,0)"},19.572);
+tl.set("#t19-0",{backgroundColor:"#ffc93c"},19.572);
+tl.set("#t19-0",{backgroundColor:"rgba(0,0,0,0)"},20.097);
+tl.set("#t20-0",{backgroundColor:"#ffc93c"},20.097);
+tl.set("#t20-0",{backgroundColor:"rgba(0,0,0,0)"},20.456);
+tl.set("#t20-1",{backgroundColor:"#ffc93c"},20.456);
+tl.set("#t20-1",{backgroundColor:"rgba(0,0,0,0)"},20.981);
+tl.set("#t20-2",{backgroundColor:"#ffc93c"},20.981);
+tl.set("#t20-2",{backgroundColor:"rgba(0,0,0,0)"},21.285);
+tl.set("#t21-0",{backgroundColor:"#ffc93c"},21.285);
+tl.set("#t21-0",{backgroundColor:"rgba(0,0,0,0)"},21.644);
+tl.set("#t21-1",{backgroundColor:"#ffc93c"},21.644);
+tl.set("#t21-1",{backgroundColor:"rgba(0,0,0,0)"},21.947);
+tl.set("#t21-2",{backgroundColor:"#ffc93c"},21.947);
+tl.set("#t21-2",{backgroundColor:"rgba(0,0,0,0)"},22.251);
+tl.set("#t22-0",{backgroundColor:"#ffc93c"},22.251);
+tl.set("#t22-0",{backgroundColor:"rgba(0,0,0,0)"},22.831);
+tl.set("#t23-0",{backgroundColor:"#ffc93c"},22.831);
+tl.set("#t23-0",{backgroundColor:"rgba(0,0,0,0)"},23.08);
+tl.set("#t23-1",{backgroundColor:"#ffc93c"},23.08);
+tl.set("#t23-1",{backgroundColor:"rgba(0,0,0,0)"},23.383);
+tl.set("#t23-2",{backgroundColor:"#ffc93c"},23.383);
+tl.set("#t23-2",{backgroundColor:"rgba(0,0,0,0)"},23.742);
+tl.set("#t24-0",{backgroundColor:"#ffc93c"},23.742);
+tl.set("#t24-0",{backgroundColor:"rgba(0,0,0,0)"},24.046);
+tl.set("#t24-1",{backgroundColor:"#ffc93c"},24.046);
+tl.set("#t24-1",{backgroundColor:"rgba(0,0,0,0)"},24.571);
+tl.set("#t24-2",{backgroundColor:"#ffc93c"},24.571);
+tl.set("#t24-2",{backgroundColor:"rgba(0,0,0,0)"},24.875);
+tl.set("#t25-0",{backgroundColor:"#ffc93c"},25.545);
+tl.set("#t25-0",{backgroundColor:"rgba(0,0,0,0)"},25.879);
+tl.set("#t25-1",{backgroundColor:"#ffc93c"},25.879);
+tl.set("#t25-1",{backgroundColor:"rgba(0,0,0,0)"},26.274);
+tl.set("#t25-2",{backgroundColor:"#ffc93c"},26.274);
+tl.set("#t25-2",{backgroundColor:"rgba(0,0,0,0)"},27.033);
+tl.set("#t26-0",{backgroundColor:"#ffc93c"},27.033);
+tl.set("#t26-0",{backgroundColor:"rgba(0,0,0,0)"},27.307);
+tl.set("#t26-1",{backgroundColor:"#ffc93c"},27.307);
+tl.set("#t26-1",{backgroundColor:"rgba(0,0,0,0)"},27.641);
+tl.set("#t26-2",{backgroundColor:"#ffc93c"},27.641);
+tl.set("#t26-2",{backgroundColor:"rgba(0,0,0,0)"},28.157);
+tl.set("#t27-0",{backgroundColor:"#ffc93c"},28.377);
+tl.set("#t27-0",{backgroundColor:"rgba(0,0,0,0)"},28.74);
+tl.set("#t27-1",{backgroundColor:"#ffc93c"},28.74);
+tl.set("#t27-1",{backgroundColor:"rgba(0,0,0,0)"},29.365);
+tl.set("#t28-0",{backgroundColor:"#ffc93c"},29.365);
+tl.set("#t28-0",{backgroundColor:"rgba(0,0,0,0)"},29.991);
+tl.set("#t29-0",{backgroundColor:"#ffc93c"},30.211);
+tl.set("#t29-0",{backgroundColor:"rgba(0,0,0,0)"},30.77);
+tl.set("#t29-1",{backgroundColor:"#ffc93c"},30.77);
+tl.set("#t29-1",{backgroundColor:"rgba(0,0,0,0)"},31.477);
+tl.set("#t30-0",{backgroundColor:"#ffc93c"},31.477);
+tl.set("#t30-0",{backgroundColor:"rgba(0,0,0,0)"},32.185);
+tl.set("#t31-0",{backgroundColor:"#ffc93c"},32.405);
+tl.set("#t31-0",{backgroundColor:"rgba(0,0,0,0)"},32.931);
+tl.set("#t31-1",{backgroundColor:"#ffc93c"},32.931);
+tl.set("#t31-1",{backgroundColor:"rgba(0,0,0,0)"},33.643);
+tl.set("#t32-0",{backgroundColor:"#ffc93c"},33.643);
+tl.set("#t32-0",{backgroundColor:"rgba(0,0,0,0)"},34.108);
+tl.set("#t32-1",{backgroundColor:"#ffc93c"},34.108);
+tl.set("#t32-1",{backgroundColor:"rgba(0,0,0,0)"},34.448);
+tl.set("#t32-2",{backgroundColor:"#ffc93c"},34.448);
+tl.set("#t32-2",{backgroundColor:"rgba(0,0,0,0)"},34.912);
+tl.set("#t33-0",{backgroundColor:"#ffc93c"},35.582);
+tl.set("#t33-0",{backgroundColor:"rgba(0,0,0,0)"},36.265);
+tl.set("#t33-1",{backgroundColor:"#ffc93c"},36.265);
+tl.set("#t33-1",{backgroundColor:"rgba(0,0,0,0)"},36.948);
+tl.set("#t34-0",{backgroundColor:"#ffc93c"},36.948);
+tl.set("#t34-0",{backgroundColor:"rgba(0,0,0,0)"},37.344);
+tl.set("#t34-1",{backgroundColor:"#ffc93c"},37.344);
+tl.set("#t34-1",{backgroundColor:"rgba(0,0,0,0)"},37.811);
+tl.set("#t35-0",{backgroundColor:"#ffc93c"},38.031);
+tl.set("#t35-0",{backgroundColor:"rgba(0,0,0,0)"},38.447);
+tl.set("#t35-1",{backgroundColor:"#ffc93c"},38.447);
+tl.set("#t35-1",{backgroundColor:"rgba(0,0,0,0)"},38.8);
+tl.set("#t35-2",{backgroundColor:"#ffc93c"},38.8);
+tl.set("#t35-2",{backgroundColor:"rgba(0,0,0,0)"},39.28);
+tl.set("#t36-0",{backgroundColor:"#ffc93c"},39.28);
+tl.set("#t36-0",{backgroundColor:"rgba(0,0,0,0)"},40.016);
+const KATA=[[0.3,0.749],[0.749,1.078],[1.078,1.467],[1.467,1.737],[1.737,2.425],[2.425,2.755],[2.755,3.144],[3.144,3.533],[3.533,3.922],[3.922,4.251],[4.921,5.413],[5.413,5.774],[5.774,6.529],[6.529,6.956],[6.956,7.382],[7.602,7.909],[7.909,8.438],[8.438,8.744],[8.744,9.273],[9.273,9.524],[9.524,9.997],[9.997,10.359],[10.359,10.777],[10.777,11.027],[11.698,12.308],[12.308,12.661],[12.661,13.207],[13.427,13.99],[13.99,14.494],[14.494,14.939],[14.939,15.383],[15.383,15.828],[15.828,16.45],[16.45,16.954],[16.954,17.458],[17.458,17.725],[17.725,17.991],[18.661,18.965],[18.965,19.269],[19.269,19.572],[19.572,20.097],[20.097,20.456],[20.456,20.981],[20.981,21.285],[21.285,21.644],[21.644,21.947],[21.947,22.251],[22.251,22.831],[22.831,23.08],[23.08,23.383],[23.383,23.742],[23.742,24.046],[24.046,24.571],[24.571,24.875],[25.545,25.879],[25.879,26.274],[26.274,27.033],[27.033,27.307],[27.307,27.641],[27.641,28.157],[28.377,28.74],[28.74,29.365],[29.365,29.991],[30.211,30.77],[30.77,31.477],[31.477,32.185],[32.405,32.931],[32.931,33.643],[33.643,34.108],[34.108,34.448],[34.448,34.912],[35.582,36.265],[36.265,36.948],[36.948,37.344],[37.344,37.811],[38.031,38.447],[38.447,38.8],[38.8,39.28],[39.28,40.016]],POSE_ADEGAN=[{"mulai":0,"pose":"pusing","sedih":1,"sembunyi":false},{"mulai":4.621,"pose":"jelas","sedih":0,"sembunyi":false},{"mulai":11.398,"pose":"tunjuk","sedih":0,"sembunyi":false},{"mulai":18.361,"pose":"pinggang","sedih":0,"sembunyi":false},{"mulai":25.245,"pose":"jelas","sedih":0,"sembunyi":false},{"mulai":35.282,"pose":"angkat","sedih":0,"sembunyi":false}],g=document.getElementById("tokoh-g"),T=window.Tokoh;
+function gambarTokoh(t){let i=0;while(i<POSE_ADEGAN.length-1&&t>=POSE_ADEGAN[i+1].mulai+.25)i++;
+ const p=POSE_ADEGAN[i],q=POSE_ADEGAN[i-1],k=q?T.ease((t-p.mulai-.25)/.45):1,ke=T.POSE[p.pose],dari=q?T.POSE[q.pose]:ke;
+ const bicara=KATA.some(w=>t>=w[0]&&t<w[1]),dua=p.pose==="pusing"||p.pose==="pinggang"||p.pose==="angkat",dulu=q&&(q.pose==="pusing"||q.pose==="pinggang"||q.pose==="angkat");
+ const diam=T.POSE.diam;
+ g.innerHTML=p.sembunyi?"":T.tokoh({x:560,y:1960,s:1.36,t,bicara,sedih:(q?q.sedih:p.sedih)*(1-k)+p.sedih*k,baju:"#ffc93c",kanan:T.mix(dulu?dari:diam,dua?ke:diam,k),kiri:T.mix(dari,ke,k)})}
+const jam={t:0};gambarTokoh(0);
+tl.to(jam,{t:41.836,duration:41.836,ease:"none",onUpdate(){gambarTokoh(tl.time())}},0);
+window.__timelines=window.__timelines||{};
+window.__timelines["main"]=tl;
+</script>
+</body>
+</html>
+
+<!-- studio:0930fc006aabae40 -->

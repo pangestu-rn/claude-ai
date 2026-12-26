@@ -1,0 +1,94 @@
+{
+  "catatan": "Commit dikunci supaya isi skill tidak berubah tanpa ditinjau. Ganti commit hanya setelah membaca perubahannya.",
+  "paket": {
+    "inti": "Dipasang bawaan: mesin render, media, efek suara, hook, dan naskah",
+    "penjelas": "Video demo produk, explainer, dan B-roll motion graphic",
+    "gaya": "Gaya animasi siap pakai: kurzgesagt, vox, stick-figure, map-route, dan lainnya",
+    "editing": "Mengedit rekaman orang berbicara menjadi reel, dan membedah video referensi",
+    "gerak": "Pendalaman motion design, animasi prosedural, dan simulasi",
+    "remotion": "Mesin alternatif berbasis React. Periksa lisensi Remotion untuk perusahaan"
+  },
+  "sumber": [
+    { "repo": "heygen-com/hyperframes", "commit": "521661e7421663335a18755abf2c8886f11ce393", "lisensi": "Apache-2.0", "ambil": ["skills"],
+      "skill": [
+        { "dari": "skills/hyperframes", "paket": "inti" },
+        { "dari": "skills/hyperframes-cli", "paket": "inti" },
+        { "dari": "skills/hyperframes-registry", "paket": "inti" },
+        { "dari": "skills/media-use", "paket": "inti" },
+        { "dari": "skills/style-sampling", "paket": "penjelas" },
+        { "dari": "skills/reverse-any-video", "paket": "editing" },
+        { "dari": "skills/remotion-to-hyperframes", "paket": "remotion" }
+      ] },
+    { "repo": "Barty-Bart/motion-graphics", "commit": "3d83d987d658601d8a1269eb691622bdcd427335", "lisensi": "MIT", "ambil": ["skills"],
+      "skill": [
+        { "dari": "skills/sound-effects", "paket": "inti" },
+        { "dari": "skills/explainer-default", "paket": "penjelas" },
+        { "dari": "skills/explainer-engaging", "paket": "penjelas" },
+        { "dari": "skills/explainer-high-energy", "paket": "penjelas" },
+        { "dari": "skills/motion-broll", "paket": "penjelas" },
+        { "dari": "skills/object-separation", "paket": "editing" }
+      ] },
+    { "repo": "artemnovitckii/content-skills", "commit": "1c6e909c975b15d80f6ffcb0e2b60904b7da6656", "lisensi": "MIT", "ambil": ["viral-hooks", "storytelling", "dumbify"],
+      "skill": [
+        { "dari": "viral-hooks", "paket": "inti" },
+        { "dari": "storytelling", "paket": "inti" },
+        { "dari": "dumbify", "paket": "penjelas" }
+      ] },
+    { "repo": "blader/humanizer", "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b", "lisensi": "MIT", "ambil": ["skills"],
+      "skill": [{ "dari": "skills/humanizer", "paket": "inti" }] },
+    { "repo": "artemnovitckii/claude-animation-skills", "commit": "e225238a715e5533c0c8f1579eb159a2b849760a", "lisensi": "MIT", "ambil": ["skills", "kit"],
+      "skill": [
+        { "dari": "skills/kurzgesagt", "paket": "gaya" },
+        { "dari": "skills/vox", "paket": "gaya" },
+        { "dari": "skills/stick-figure", "paket": "gaya" },
+        { "dari": "skills/map-route", "paket": "gaya" },
+        { "dari": "skills/graph", "paket": "gaya" },
+        { "dari": "skills/breakdown", "paket": "gaya" },
+        { "dari": "skills/low-poly", "paket": "gaya" },
+        { "dari": "skills/zach-d-films", "paket": "gaya" },
+        { "dari": "skills/minimalistic-graphics", "paket": "gaya" }
+      ] },
+    { "repo": "artemnovitckii/claude-editing-skills", "commit": "beff6b868a8c1bdfad8661bd8a298497e75568a3", "lisensi": "MIT", "ambil": ["skills", "kit", "assets"],
+      "skill": [
+        { "dari": "skills/trial-reels", "paket": "editing" },
+        { "dari": "skills/behind-the-person", "paket": "editing" },
+        { "dari": "skills/split-screen", "paket": "editing" },
+        { "dari": "skills/ranking-list", "paket": "editing" },
+        { "dari": "skills/explainer", "sebagai": "explainer-talking-head", "paket": "editing" }
+      ] },
+    { "repo": "artemnovitckii/analyze-skill", "commit": "b72255870be86da25593e7461fa1b7deda8ae6ed", "lisensi": "tidak dicantumkan", "ambil": ["skill"],
+      "skill": [{ "dari": "skill/analyze", "paket": "editing" }] },
+    { "repo": "howseen-ai/claude-motion-design", "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f", "lisensi": "MIT", "ambil": ["skill"],
+      "skill": [{ "dari": "skill/motion-design", "paket": "gerak" }] },
+    { "repo": "cth9191/animate", "commit": "7e5eb56feb2dd573f890e1b7b34748af43d58263", "lisensi": "MIT", "ambil": ["plugins"],
+      "skill": [{ "dari": "plugins/animate/skills/animate", "sebagai": "procedural-animate", "paket": "gerak" }] },
+    { "repo": "emilkowalski/skills", "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95", "lisensi": "MIT", "ambil": ["skills"],
+      "skill": [
+        { "dari": "skills/animation-vocabulary", "paket": "gerak" },
+        { "dari": "skills/choreograph", "paket": "gerak" }
+      ] },
+    { "repo": "whaleyxbt/claude-motion", "commit": "6f80380b91858dad66524a5b34e027dad656d538", "lisensi": "MIT", "ambil": [".claude", "sims", "sfx", "scripts", "src"],
+      "skill": [
+        { "dari": ".claude/skills/motion-design", "sebagai": "remotion-motion-design", "paket": "remotion" },
+        { "dari": ".claude/skills/web-sims", "paket": "gerak" }
+      ] },
+    { "repo": "remotion-dev/skills", "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88", "lisensi": "tidak dicantumkan", "ambil": ["skills"],
+      "skill": [
+        { "dari": "skills/remotion-best-practices", "paket": "remotion" },
+        { "dari": "skills/remotion-create", "paket": "remotion" },
+        { "dari": "skills/remotion-markup", "paket": "remotion" },
+        { "dari": "skills/remotion-captions", "paket": "remotion" },
+        { "dari": "skills/remotion-multimedia", "paket": "remotion" },
+        { "dari": "skills/remotion-render", "paket": "remotion" }
+      ] }
+  ],
+  "tidakDipakai": {
+    "artemnovitckii/linkedin-infographics": "Menghasilkan gambar infografik, bukan video",
+    "artemnovitckii/person-to-skill": "Membuat skill dari gaya seseorang, bukan video",
+    "artemnovitckii/ad-pattern-lab": "Riset pola iklan, tidak berisi SKILL.md",
+    "artemnovitckii/content-brain": "Pengelola ide konten, tidak berisi SKILL.md dan tanpa berkas lisensi",
+    "artemnovitckii/creator-lab": "Riset kreator, tidak berisi SKILL.md",
+    "JohnHeibel/ClaudeAnimationBase": "Proyek dasar tersendiri, tidak berisi SKILL.md",
+    "nexu-io/openmotion": "Aplikasi studio lengkap, tumpang tindih dengan HyperFrames"
+  }
+}

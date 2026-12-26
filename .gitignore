@@ -5,3 +5,19 @@ video/**/*.mp3
 video/**/*.mp4
 video/**/waktu.json
 video/**/frames/
+# Studio: unduhan dan hasil yang bisa dibuat ulang
+.sumber/
+.model/
+proyek/**/*.mp4
+proyek/**/waktu.json
+proyek/**/cuplikan/
+proyek/**/renders/
+proyek/**/.hyperframes/
+proyek/**/assets/suara.wav
+proyek/**/assets/gsap.min.js
+proyek/**/assets/tokoh.js
+proyek/**/assets/fonts/
+proyek/**/assets/efek/
+# Skill pihak ketiga dipasang lewat `npm run studio -- siap`
+.claude/skills/*
+!.claude/skills/buat-video/
