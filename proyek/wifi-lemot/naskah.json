@@ -1,0 +1,46 @@
+{
+  "judul": "WiFi penuh, tapi internet lemot. Kenapa?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "WiFi": "wai fai", "5 GHz": "lima giga hertz", "HP-mu": "ha pe mu", "HP": "ha pe", "router": "ruter", "file": "fail", "game": "geim"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Tanda WiFi kamu penuh, tapi videonya malah muter terus.",
+      "Kok bisa?",
+      "Karena tanda itu memang tidak mengukur kecepatan internet.",
+      "Yuk, kita cari macetnya di mana." ] },
+    { "id": "jalur", "judul": "Dua jalur", "kalimat": [
+      "Internet sampai ke HP-mu lewat dua jalur.",
+      "Jalur pertama, dari router ke HP, lewat udara. Inilah WiFi.",
+      "Jalur kedua, dari penyedia internet ke router, biasanya lewat kabel.",
+      "Nah, tanda WiFi cuma menunjukkan kuatnya sinyal di jalur pertama.",
+      "Jadi kalau jalur kedua yang macet, tandanya tetap penuh." ] },
+    { "id": "macet", "judul": "Biang macet", "kalimat": [
+      "Lalu, siapa yang bikin macet?",
+      "Pertama, dipakai ramai-ramai.",
+      "Ada yang nonton, main game, dan mengunduh file besar, padahal jatahnya cuma satu.",
+      "Kedua, WiFi tetangga.",
+      "Router yang memakai saluran udara sama harus bergantian, walaupun sinyalmu kuat.",
+      "Ketiga, gangguan dari penyedia internetnya." ] },
+    { "id": "solusi", "judul": "Tiga solusi", "kalimat": [
+      "Sekarang, coba tiga hal ini.",
+      "Satu, tes kecepatan di dekat router.",
+      "Lalu bandingkan hasilnya dengan paket yang kamu bayar.",
+      "Dua, jeda unduhan besar, dan putuskan perangkat yang tidak dipakai.",
+      "Tiga, pindah ke WiFi 5 GHz kalau router dan HP-mu mendukung.",
+      "Biasanya lebih cepat dan lebih sepi.",
+      "Tapi jangkauannya lebih pendek, jadi pakai saat dekat router." ] },
+    { "id": "masih", "judul": "Masih lemot?", "kalimat": [
+      "Kalau masih lemot, mulai ulang router.",
+      "Cabut listriknya, tunggu sekitar satu menit, lalu nyalakan lagi.",
+      "Kalau di dekat router hasilnya tetap jauh di bawah paketmu, kemungkinan masalahnya di jalur kedua.",
+      "Simpan hasil tesnya, lalu hubungi penyedia internetmu." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, ingat bedanya.",
+      "Sinyal penuh artinya HP-mu tersambung kuat ke router.",
+      "Belum tentu internetnya kencang.",
+      "Kirim video ini ke teman yang selalu menyalahkan WiFi.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
