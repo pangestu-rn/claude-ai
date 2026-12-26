@@ -1,0 +1,26 @@
+JUDUL
+Uangmu Lewat Mana Saat Bayar Pakai QRIS?
+
+DESKRIPSI
+Scan, ketik PIN, lalu HP penjual bunyi. Padahal aplikasi kalian bisa berbeda. Kok bisa nyambung? Video ini mengikuti perjalanannya: dari isi kode QR, pesan yang melesat lewat lembaga switching, sampai uangnya dilunasi belakangan. Ada juga soal biaya dan cara menghindari QRIS palsu.
+
+0:00 Kok bisa nyambung?
+0:17 1. Isi kotak-kotak
+0:40 2. Satu untuk semua
+1:04 3. Pesan melesat
+1:34 4. Uangnya ke mana?
+1:56 5. Siapa kena biaya?
+2:19 6. Biar tetap aman
+2:40 Ringkasan
+
+Pernah lihat nama yang aneh waktu scan QRIS? Ceritakan di komentar, ya.
+
+Catatan: alurnya disederhanakan. Jadwal uang masuk ke rekening penjual berbeda di tiap penyedia. Aturan biaya penjual yang disebut adalah aturan yang berlaku mulai 1 Oktober 2026; di atas batas itu penjual tetap kena potongan. Warung dan angka di layar hanya contoh. Narasi dibuat dengan suara AI.
+Sumber: QRIS (Bank Indonesia) https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/qris/default.aspx
+Biaya 0% dan jumlah pengguna QRIS (Bank Indonesia) https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2815926.aspx
+Memastikan pembayaran QRIS masuk (Bank Indonesia) https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/cara-memastikan-pembayaran-qris-benar-benar-masuk.aspx
+Jadwal settlement (Jurnal) https://www.jurnal.id/id/blog/settlement-qris/
+
+Dibuat oleh Pangestu Rahmat N
+
+#QRIS #belajarIT #keuangandigital

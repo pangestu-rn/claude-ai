@@ -1,0 +1,52 @@
+{
+  "judul": "Apa yang terjadi saat kamu bayar pakai QRIS?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "QRIS": "kris", "QR": "kyu ar", "HP": "ha pe", "PIN-nya": "pin nya", "PIN": "pin", "scan": "sken", "switching": "swicing", "settlement": "setelmen",
+    "2020": "dua ribu dua puluh", "2026": "dua ribu dua puluh enam", "65 juta": "enam puluh lima juta", "500 ribu": "lima ratus ribu", "100 ribu": "seratus ribu"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Kamu makan bakso, lalu bayar dengan scan QRIS.",
+      "Sebentar saja, HP abang baksonya bunyi. Pembayaran berhasil!",
+      "Padahal, aplikasi kamu dan aplikasi si abang berbeda.",
+      "Kok bisa nyambung? Yuk, kita ikuti perjalanannya." ] },
+    { "id": "isi", "judul": "Isi kotak-kotak", "kalimat": [
+      "Kotak hitam putih ini sebenarnya tulisan, yang bisa dibaca kamera.",
+      "Isinya nama warung, kotanya, dan nomor khusus si penjual.",
+      "Tidak ada uang di dalamnya. Kode QRIS itu seperti papan alamat.",
+      "Kalau kodenya stiker, kamu yang mengetik jumlahnya. Kalau muncul di layar kasir, jumlahnya biasanya sudah terisi." ] },
+    { "id": "satu", "judul": "Satu untuk semua", "kalimat": [
+      "Dulu, satu warung bisa punya banyak kode QR. Beda aplikasi, beda kode.",
+      "Lalu, Bank Indonesia menetapkan satu standar bersama, namanya QRIS.",
+      "Sejak 2020, satu kode cukup untuk semua aplikasi yang mendukung QRIS.",
+      "Pada pertengahan 2026, penggunanya sudah lebih dari 65 juta." ] },
+    { "id": "pesan", "judul": "Pesan melesat", "kalimat": [
+      "Sekarang, kamu memasukkan PIN, lalu menekan bayar.",
+      "Aplikasimu memeriksa dulu. Apakah PIN-nya benar? Apakah saldonya cukup?",
+      "Kalau aman, saldomu dipotong, dan aplikasimu mengirim pesan.",
+      "Pesan itu lewat lembaga switching, semacam kantor pos yang menghubungkan penyedia pembayaran.",
+      "Dari sana, pesan sampai ke penyedia milik penjual. Lalu, HP si abang bunyi.",
+      "Kalau penyedianya sama, pesannya tidak perlu lewat kantor pos." ] },
+    { "id": "uang", "judul": "Uangnya ke mana?", "kalimat": [
+      "Nah, yang tadi melesat itu pesannya. Uangnya menyusul.",
+      "Para penyedia pembayaran mencatat dulu, siapa harus membayar siapa.",
+      "Lalu, hitungannya dilunasi pada jadwal tertentu. Ini namanya settlement.",
+      "Makanya, uang penjual bisa masuk rekening belakangan. Ada yang hari itu juga, ada yang besoknya." ] },
+    { "id": "biaya", "judul": "Siapa kena biaya?", "kalimat": [
+      "Buat pembeli, bayar pakai QRIS tidak kena biaya.",
+      "Kalau ada biaya, yang menanggung penjual, lewat potongan kecil.",
+      "Untuk usaha mikro, potongannya nol persen, sampai 500 ribu rupiah per transaksi.",
+      "Sejak Oktober 2026, usaha yang lebih besar juga nol persen, untuk transaksi sampai 100 ribu." ] },
+    { "id": "aman", "judul": "Biar tetap aman", "kalimat": [
+      "Tapi hati-hati, stiker QRIS bisa ditimpa orang jahat.",
+      "Jadi, sebelum bayar, cocokkan nama penjual di layar, lalu cek jumlahnya.",
+      "Kalau namanya aneh, berhenti dulu, dan tanya penjualnya.",
+      "Buat penjual, jangan percaya tangkapan layar. Tunggu notifikasi di aplikasimu sendiri." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, kode QRIS itu cuma alamat.",
+      "Pesannya sampai duluan, uangnya dilunasi belakangan.",
+      "Dan sebelum bayar, selalu cek nama dan jumlahnya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
