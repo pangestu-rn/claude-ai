@@ -44,7 +44,7 @@ const KET = 60 / EPISODE.TEMPO, BAR = KET * 4;
 const { AKOR } = EPISODE;
 const POLA = [0, 2, 1, 3, 2, 1, 3, 2];
 for (let b = 0; b * BAR < total - 1; b++) {
-  const t = b * BAR, ak = AKOR[b % 4], isi = Math.floor(b / 4) % 4;
+  const t = b * BAR, ak = (EPISODE.akorPada?.(t, bab) ?? AKOR)[b % 4], isi = Math.floor(b / 4) % 4;
   alas(t, ak, BAR, 0.035);
   for (const [k, g] of [[0, 1], [1.5, 0.6], [2.5, 0.8]]) petik(musik, t + k * KET, ak[0] - 12, 0.2 * g, 0.7);
   POLA.forEach((p, i) => { if (isi === 3 && i % 2) return; petik(musik, t + (i * KET) / 2 + (i % 2 ? 0.018 : 0), ak[p] + 12, i % 4 ? 0.065 : 0.095, 0.55, i % 2 ? 0.6 : -0.6); });

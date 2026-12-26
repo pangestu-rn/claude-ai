@@ -17,7 +17,7 @@ Jika `node_modules` atau `.claude/skills/hyperframes` belum ada: `npm install`, 
 |---|---|
 | Penjelasan, tips, cerita data, konten harian | **Jalur cepat** di bawah |
 | Gaya khusus, demo produk, 3D, peta, simulasi | **Jalur bebas**: tulis komposisi sendiri mengikuti `/hyperframes` |
-| Penjelasan panjang 16:9 dengan tokoh 3D pastel (YouTube) | contoh dan perlengkapannya di `proyek/buka-website/` (baca README di sana, pakai ulang `panggung.js`) |
+| Penjelasan panjang 16:9 dengan tokoh 3D pastel (YouTube) | alat dan perlengkapannya di `proyek/buka-website/` (baca README di sana); contoh episode yang memakainya ulang: `proyek/curi-akun/` |
 | Mengedit rekaman orang berbicara | `npm run studio -- skill editing`, lalu skill yang cocok |
 | Meniru atau membedah video lain | `npm run studio -- skill editing`, lalu `/analyze` atau `/reverse-any-video` |
 | Gaya kurzgesagt, vox, stick figure, map route | `npm run studio -- skill gaya`, lalu skill bernama sama |

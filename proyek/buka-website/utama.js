@@ -57,6 +57,13 @@ const alat = {
       kotakBulat(x, -w / 2, 92, w, 66, 18, TINTA); tulis(x, bawah, 0, 126, 36, '#ffffff');
     });
   },
+  angka(nilai, ket, sumber, cx, cy, s) {
+    skala(cx, cy, s, () => {
+      tulis(x, nilai, 0, 7, 210, 'rgba(255,255,255,.7)'); tulis(x, nilai, 0, 0, 210, this.warna); tulis(x, ket, 0, 150, 50, TINTA);
+      const w = lebar(sumber, 28, 700) + 48;
+      kotakBulat(x, -w / 2, 204, w, 56, 16, 'rgba(255,255,255,.7)'); tulis(x, sumber, 0, 233, 28, '#3b4766', 'center', 700);
+    });
+  },
   judulSampul(baris, bawah) {
     baris.forEach((b, i) => {
       x.font = `900 178px ${FONT}`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.lineJoin = 'round';

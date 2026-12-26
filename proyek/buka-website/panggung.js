@@ -172,7 +172,7 @@ export function tanaman() {
 }
 
 // ---------- tokoh utama ----------
-export function tokoh({ jaket = '#3f6fc4', rambut = '#4a332a', rambut2 = '#74503f', kacamata = true, celana = '#3b4766' } = {}) {
+export function tokoh({ jaket = '#3f6fc4', rambut = '#4a332a', rambut2 = '#74503f', kacamata = true, celana = '#3b4766', kumis = true, panjang = false } = {}) {
   const KULIT = '#f3dfc8';
   const g = grup();
   const badan = grup();
@@ -202,7 +202,9 @@ export function tokoh({ jaket = '#3f6fc4', rambut = '#4a332a', rambut2 = '#74503
     kepala.add(kotak(0.32, 0.04, 0.04, '#1a2440', [0, 0.95, Z + 0.07], 0.015));
   }
   for (const x of [-0.66, 0.66]) { const p = tabung(0.17, 0.17, 0.012, '#f2b6a6', [x, 0.56, Z], 20); p.rotation.x = Math.PI / 2; p.scale.z = 0.62; p.castShadow = false; kepala.add(p); }
-  kepala.add(kotak(0.17, 0.15, 0.14, '#efcfb2', [0, 0.7, Z + 0.03], 0.05), kotak(0.42, 0.07, 0.06, rambut, [0, 0.53, Z + 0.02], 0.03), kotak(0.16, 0.05, 0.04, rambut, [0, 0.14, Z + 0.01], 0.02));
+  kepala.add(kotak(0.17, 0.15, 0.14, '#efcfb2', [0, 0.7, Z + 0.03], 0.05));
+  if (kumis) kepala.add(kotak(0.42, 0.07, 0.06, rambut, [0, 0.53, Z + 0.02], 0.03), kotak(0.16, 0.05, 0.04, rambut, [0, 0.14, Z + 0.01], 0.02));
+  if (panjang) kepala.add(...[-1, 1].map((s) => kotak(0.3, 1.75, 0.95, rambut, [s * 0.98, 0.72, -0.28], 0.12)), kotak(1.96, 1.7, 0.4, rambut, [0, 0.72, -0.68], 0.14));
   const mulut = grup(kotak(0.32, 0.2, 0.03, '#6d1f22', [0, 0, 0], 0.03), kotak(0.18, 0.07, 0.03, '#ef8f95', [0, -0.05, 0.012], 0.02));
   mulut.position.set(0, 0.35, Z);
   kepala.add(mulut);
