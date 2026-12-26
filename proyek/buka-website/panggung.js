@@ -212,6 +212,7 @@ export function tokoh({ jaket = '#3f6fc4', rambut = '#4a332a', rambut2 = '#74503
     badan.add(bahu);
     return { bahu, siku, sisi };
   });
+  g.userData.kepala = kepala;
   const POSE = { // [angkat depan, buka samping, tekuk siku, putar siku]
     turun: [0, 0.1, 0.15, 0], jelas: [0.55, 0.2, 1.15, 0.5], tunjuk: [0.35, 1.35, 0.1, 0], atas: [0.2, 2.5, 0.35, 0], depan: [1.45, 0.05, 0.1, 0], pinggang: [-0.35, 0.65, 1.2, 1.2], pikir: [0.9, -0.1, 1.75, 0.4],
   };

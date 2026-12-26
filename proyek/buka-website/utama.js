@@ -1,9 +1,9 @@
 // Menggabungkan panggung 3D dengan tulisan 2D. window.gambar(detik) selalu menghasilkan gambar yang sama.
 import { FONT, THREE, TINTA, halus, hadir, jepit, keluar, kotakBulat, maju, pegas, tulis } from './panggung.js';
-import { BAB, WARNA_BAB, sampul } from './adegan.js';
+import { BAB, WARNA_BAB, sampul } from 'adegan-episode';
 
 const L = 1920, T = 1080;
-const URUT = ['ketuk', 'dns', 'jalan', 'https', 'server', 'rakit'];
+let URUT; // bab bernomor: semua selain pembuka dan penutup
 let ren, x, waktu, kuat, bab, kamera;
 
 function pengatur(b) {
@@ -112,7 +112,7 @@ function peta(t, b) {
   x.save(); x.globalAlpha = s;
   const nama = `${n + 1}. ${b.judul}`, w = lebar(nama, 32) + 48;
   let a = 48;
-  kotakBulat(x, 34, 34, w + 34 * 5 + 40, 80, 40, 'rgba(255,255,255,.4)');
+  kotakBulat(x, 34, 34, w + 34 * (URUT.length - 1) + 40, 80, 40, 'rgba(255,255,255,.4)');
   URUT.forEach((_, i) => {
     if (i === n) { kotakBulat(x, a, 44, w, 60, 30, TINTA); tulis(x, nama, a + w / 2, 75, 32, '#ffffff'); a += w + 12; }
     else { x.beginPath(); x.arc(a + 11, 74, 11, 0, 7); x.fillStyle = i < n ? alat.warna : 'rgba(16,26,51,.22)'; x.fill(); a += 34; }
@@ -133,6 +133,7 @@ function kartuBab(t, b) {
 window.siap = async () => {
   await Promise.all([800, 900, 700].map((w) => document.fonts.load(`${w} 40px ${FONT}`)));
   [waktu, kuat] = await Promise.all(['/waktu.json', '/assets/kuat.json'].map((u) => fetch(u).then((r) => r.json())));
+  URUT = waktu.bab.slice(1, -1).map((b) => b.id);
   ren = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
   ren.setSize(L, T, false);
   ren.shadowMap.enabled = true;

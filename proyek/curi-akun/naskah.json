@@ -1,0 +1,75 @@
+{
+  "judul": "Bagaimana hacker mencuri akun tanpa menebak password?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "HTTPS": "ha te te pe es", "OTP": "o te pe", "APK": "a pe ka", "SMS": "es em es", "HP-mu": "ha pe mu", "IASC": "i a es se",
+    "phishing": "fising", "passkey": "paski", "Passkey": "Paski", "passwordmu": "paswordmu", "password": "pasword", "Password": "Pasword",
+    "website": "websait", "Website": "Websait", "hacker": "heker", "Hacker": "Heker", "file": "fail", "login": "log in", "online": "onlain",
+    "tokobuku.contoh": "toko buku titik contoh", "tokobuku.hadiah-promo.contoh": "toko buku titik hadiah promo titik contoh",
+    "hadiah-promo": "hadiah promo", "tokobuku": "toko buku", "780": "tujuh ratus delapan puluh", "2026": "dua ribu dua puluh enam"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Password kamu panjang, rumit, dan tidak pernah dibagikan.",
+      "Tapi akunmu tetap bisa dicuri.",
+      "Soalnya, banyak pencuri akun tidak menebak password sama sekali.",
+      "Mereka membuat kamu menyerahkannya sendiri.",
+      "Begini caranya." ] },
+    { "id": "umpan", "judul": "Umpan", "kalimat": [
+      "Semuanya dimulai dari satu pesan.",
+      "Isinya bikin panik: akunmu akan diblokir dalam sepuluh menit.",
+      "Atau bikin senang: selamat, kamu menang hadiah.",
+      "Dua-duanya punya tujuan yang sama, yaitu membuatmu buru-buru.",
+      "Trik memancing seperti ini namanya phishing.",
+      "Pesannya bisa disebar ke ribuan orang, dan cukup satu yang menggigit." ] },
+    { "id": "palsu", "judul": "Halaman palsu", "kalimat": [
+      "Link di pesan itu membuka sebuah halaman login.",
+      "Logonya sama, warnanya sama, tombolnya juga sama.",
+      "Bedanya cuma di alamat.",
+      "Ini yang asli: tokobuku.contoh.",
+      "Dan ini yang palsu: tokobuku.hadiah-promo.contoh.",
+      "Baca dari belakang: pemilik halaman ini hadiah-promo, bukan tokobuku.",
+      "Gembok HTTPS pun tidak menjamin, karena website palsu juga bisa punya.",
+      "Begitu kamu mengetik password di sini, yang menerimanya adalah si pencuri." ] },
+    { "id": "otp", "judul": "Kode OTP", "kalimat": [
+      "Tapi kan ada kode OTP?",
+      "Betul, OTP itu kunci kedua, dan tetap wajib dinyalakan.",
+      "Masalahnya, kunci ini juga bisa diminta.",
+      "Saat kamu mengisi halaman palsu, pencuri langsung memakai passwordmu di website asli.",
+      "Website asli lalu mengirim kode ke HP-mu, seperti biasa.",
+      "Halaman palsu pun bertanya: masukkan kodenya.",
+      "Kamu ketik, dan beberapa detik kemudian dia sudah masuk.",
+      "Kodenya asli. Yang salah cuma tempat kamu mengetiknya." ] },
+    { "id": "jebakan", "judul": "Jebakan lain", "kalimat": [
+      "Pencuri juga punya jalan lain.",
+      "Pertama, telepon dari orang yang mengaku petugas bank, lalu meminta kode.",
+      "Kedua, file APK yang menyamar jadi undangan atau foto paket.",
+      "Kalau dipasang dan diberi izin, aplikasinya bisa membaca SMS di HP-mu.",
+      "Ketiga, password yang bocor dari satu website dicoba ke website lain.",
+      "Makanya, satu password untuk semua akun itu berbahaya." ] },
+    { "id": "kunci", "judul": "Kunci akunmu", "kalimat": [
+      "Sekarang, begini cara menutup pintunya.",
+      "Satu, jangan login dari link di pesan.",
+      "Buka aplikasinya, atau ketik sendiri alamatnya.",
+      "Dua, pakai pengelola password.",
+      "Dia membuat password berbeda untuk tiap akun, dan tidak akan mengisi otomatis di alamat yang salah.",
+      "Tiga, nyalakan passkey kalau tersedia.",
+      "Passkey terikat ke alamat website asli, jadi di halaman palsu dia tidak mau bekerja.",
+      "Empat, jangan pernah bagikan kode OTP, termasuk ke orang yang mengaku petugas." ] },
+    { "id": "telanjur", "judul": "Kalau telanjur", "kalimat": [
+      "Kalau sudah telanjur, jangan malu, dan jangan menunggu.",
+      "Ganti password lewat aplikasi resminya.",
+      "Keluarkan semua perangkat yang tidak kamu kenal.",
+      "Kabari teman dan keluarga, karena akunmu bisa dipakai untuk menipu mereka.",
+      "Kalau ada uang yang hilang, segera hubungi bank, lalu lapor ke IASC, pusat penanganan penipuan.",
+      "Sampai November 2026, laporan yang masuk ke sana sudah lebih dari 780 ribu.",
+      "Jadi kamu tidak sendirian." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, ingat tiga hal ini.",
+      "Berhenti dulu, cek alamatnya, dan jangan bagikan kode.",
+      "Hacker tidak selalu pintar membobol komputer.",
+      "Sering kali, mereka cuma pintar membuat orang terburu-buru.",
+      "Kirim video ini ke keluargamu yang paling sering dapat pesan aneh.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
