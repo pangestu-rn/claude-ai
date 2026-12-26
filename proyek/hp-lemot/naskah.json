@@ -1,0 +1,54 @@
+{
+  "judul": "Kenapa HP makin lama makin lemot?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "HP-mu": "ha pe mu", "HP-nya": "ha pe nya", "HP": "ha pe", "RAM": "ram", "iPhone": "aifon", "Google": "Gugel", "10 persen": "sepuluh persen", "reset": "riset"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Waktu baru dibeli, HP ini kencang banget.",
+      "Sekarang, buka kamera saja harus menunggu.",
+      "Padahal HP-nya sama, dan tidak pernah jatuh. Kok bisa?",
+      "Yuk, kita masuk ke dalam HP dan cari penyebabnya." ] },
+    { "id": "isi", "judul": "Di dalam HP", "kalimat": [
+      "Bayangkan, di dalam HP ada seorang pekerja.",
+      "Namanya prosesor. Dialah yang mengerjakan semua perintahmu.",
+      "Dia punya meja kerja, namanya RAM. Aplikasi yang sedang dipakai ditaruh di sini.",
+      "Dia juga punya lemari, yaitu memori penyimpanan. Foto, video, dan aplikasi disimpan di sana.",
+      "Tenaganya datang dari baterai.",
+      "Nah, HP jadi lemot kalau salah satunya bermasalah." ] },
+    { "id": "lemari", "judul": "Lemari penuh", "kalimat": [
+      "Penyebab pertama, lemarinya hampir penuh.",
+      "Setiap hari, HP butuh ruang kosong untuk menulis data baru.",
+      "Kalau ruangnya sempit, HP harus beres-beres dulu sebelum menyimpan. Itu yang bikin lama.",
+      "Kata Google, HP Android bisa mulai bermasalah kalau ruang kosongnya kurang dari 10 persen." ] },
+    { "id": "berat", "judul": "Aplikasi makin berat", "kalimat": [
+      "Penyebab kedua, aplikasinya makin berat.",
+      "Pembaruan sering membawa fitur baru, dan fitur baru butuh tenaga serta meja yang lebih luas.",
+      "Masalahnya, prosesor dan RAM di HP-mu tetap sama seperti waktu dibeli.",
+      "Jadi, pekerjanya bukan jadi malas. Pekerjaannya yang bertambah." ] },
+    { "id": "baterai", "judul": "Baterai menua", "kalimat": [
+      "Penyebab ketiga, baterainya menua.",
+      "Baterai tua bukan cuma cepat habis. Ia juga susah memberi tenaga besar secara mendadak.",
+      "Kalau dipaksa, HP bisa mati tiba-tiba.",
+      "Supaya itu tidak terjadi, ada HP yang sengaja memperlambat diri, contohnya iPhone.",
+      "HP yang kepanasan juga melambat, supaya suhunya turun." ] },
+    { "id": "mitos", "judul": "Mitos tutup aplikasi", "kalimat": [
+      "Lalu, apa kita harus rajin menutup semua aplikasi?",
+      "Ternyata tidak perlu. HP sudah bisa mengatur isi mejanya sendiri.",
+      "Kalau semuanya kamu tutup, HP harus mengambilnya lagi dari lemari. Malah lebih lama.",
+      "Jadi, tutup saja aplikasi yang macet." ] },
+    { "id": "solusi", "judul": "Cara mengatasinya", "kalimat": [
+      "Terus, apa yang benar-benar membantu?",
+      "Satu, kosongkan penyimpanan. Sisakan lebih dari 10 persen.",
+      "Dua, hapus aplikasi yang tidak pernah kamu pakai.",
+      "Tiga, pasang pembaruan sistem, lalu nyalakan ulang HP-mu.",
+      "Empat, cek kesehatan baterai. Kalau sudah lemah, ganti baterai biasanya lebih murah daripada beli HP baru.",
+      "Masih lemot juga? Cadangkan dulu semua datamu, baru reset ke pengaturan pabrik." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, HP lemot itu ada sebabnya.",
+      "Lemarinya penuh, pekerjaannya bertambah, atau baterainya menua.",
+      "Sebelum beli HP baru, coba dulu langkah-langkah tadi.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
