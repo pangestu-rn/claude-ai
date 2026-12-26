@@ -14,6 +14,9 @@ proyek/**/cuplikan/
 proyek/**/renders/
 proyek/**/.hyperframes/
 proyek/**/assets/suara.wav
+proyek/**/assets/narasi.wav
+proyek/**/assets/kuat.json
+proyek/**/assets/kalimat/
 proyek/**/assets/gsap.min.js
 proyek/**/assets/tokoh.js
 proyek/**/assets/fonts/

@@ -1,0 +1,21 @@
+JUDUL
+Apa yang Terjadi Saat Kamu Membuka Website? (Perjalanan Satu Klik)
+
+DESKRIPSI
+Kamu ketuk satu link, dan halamannya langsung muncul. Di balik itu ada perjalanan panjang: dari HP ke DNS, lewat router dan kabel dasar laut, sampai ke server, lalu dirakit kembali di layarmu. Video ini mengikuti perjalanan itu langkah demi langkah dengan bahasa sederhana.
+
+0:00 Satu ketukan, ribuan kilometer
+0:15 1. Ketuk
+0:36 2. Tanya DNS
+1:05 3. Berangkat
+1:26 4. Kunci jalur
+1:55 5. Server bekerja
+2:18 6. Rakit halaman
+2:43 Ringkasan: kenapa website lambat?
+
+Bagian mana yang paling bikin kaget? Tulis di komentar.
+
+Catatan: tokobuku.contoh dan alamat IP di video ini hanya contoh. Narasi dibuat dengan suara AI.
+Sumber angka kabel laut: ITU, https://www.itu.int/en/mediacentre/backgrounders/Pages/submarine-cable-resilience.aspx
+
+#internet #belajarIT #website
