@@ -1,0 +1,53 @@
+{
+  "judul": "Cloud itu sebenarnya di mana?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "Cloud": "Klaud", "cloud": "klaud", "data center": "data senter", "WiFi": "wai fai", "HP-mu": "ha pe mu", "HP": "ha pe",
+    "Google": "Gugel", "Microsoft": "Maikrosof", "1,5 persen": "satu koma lima persen"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Foto liburanmu disimpan di cloud.",
+      "Berarti, fotomu melayang di awan?",
+      "Bukan. Cloud itu punya alamat, punya gedung, bahkan punya satpam.",
+      "Yuk, kita ikuti satu foto sampai ke rumahnya." ] },
+    { "id": "jalan", "judul": "Berangkat", "kalimat": [
+      "Saat kamu mencadangkan foto, HP mengirim salinannya lewat internet.",
+      "Dari WiFi atau menara seluler, foto itu masuk ke kabel serat optik.",
+      "Kalau tujuannya di seberang laut, hampir pasti ia lewat kabel di dasar laut.",
+      "Jadi jalannya bukan ke langit, tapi ke bawah tanah dan bawah laut." ] },
+    { "id": "gedung", "judul": "Data center", "kalimat": [
+      "Sampailah foto kita di data center.",
+      "Ini gedung besar berisi ribuan komputer yang menyala siang dan malam.",
+      "Komputernya disebut server, disusun rapi di dalam rak.",
+      "Jadi, memakai cloud artinya memakai komputer milik orang lain lewat internet.",
+      "Gedungnya ada di banyak negara, termasuk Indonesia.",
+      "Google, Amazon, dan Microsoft sudah membuka pusat cloud di sini.",
+      "Tapi fotomu belum tentu disimpan di Indonesia. Penyedia layanannya yang mengatur." ] },
+    { "id": "dijaga", "judul": "Dijaga ketat", "kalimat": [
+      "Lalu, apa istimewanya gedung ini?",
+      "Pertama, pendingin. Server yang bekerja terus itu panas, jadi suhunya harus dijaga.",
+      "Kedua, listrik cadangan. Kalau listrik padam, baterai dan generator mengambil alih.",
+      "Ketiga, keamanan. Masuknya harus pakai kartu akses dan biometrik, seperti sidik jari.",
+      "Semua itu butuh banyak listrik.",
+      "Data center di seluruh dunia memakai sekitar 1,5 persen listrik dunia." ] },
+    { "id": "salinan", "judul": "Kalau rusak?", "kalimat": [
+      "Bagaimana kalau tempat simpannya rusak?",
+      "Tenang, fotomu biasanya tidak cuma ada satu.",
+      "Layanan besar menyimpan beberapa salinan di disk yang berbeda, bahkan di gedung yang berbeda.",
+      "Satu disk mati, salinan lain menggantikan.",
+      "Makanya, walaupun HP-mu hilang, fotonya masih bisa dibuka dari perangkat lain." ] },
+    { "id": "hati", "judul": "Tetap hati-hati", "kalimat": [
+      "Tapi, cloud bukan berarti pasti aman.",
+      "Kalau foto yang dicadangkan kamu hapus, salinannya di cloud biasanya ikut terhapus.",
+      "Dan kalau akunmu dicuri, pencurinya bisa melihat semuanya.",
+      "Jadi, lakukan dua hal ini.",
+      "Satu, nyalakan verifikasi dua langkah.",
+      "Dua, simpan foto penting di tempat lain juga, misalnya hard disk di rumah." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, cloud itu bukan awan.",
+      "Cloud adalah komputer di gedung sungguhan, yang kamu pakai lewat internet.",
+      "Kalau ada yang tanya fotomu ada di mana, sekarang kamu tahu jawabannya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
