@@ -309,7 +309,7 @@ function https(K) {
     const p2 = hadir(t, s5 + 0.05);
     taruh(orang, [-3.0, 0, 0.3], p2); orang.userData.atur(t, { kananK: ['jelas', 'tunjuk', maju(t, s6 - 0.2, 0.5)], bicara: O.bicara, ucap: O.ucap, lihat: [t > s6 ? 0.8 : 0.1, 0] });
     taruh(gp, [1.9, 2.7, 0.4], 2.3 * hadir(t, s5 + 0.3, s6 - 0.05)); gp.rotation.y = Math.sin(t * 1.5) * 0.35;
-    taruh(palsu, [1.9, 2.75, 0], hadir(t, s6), -0.1); taruh(topeng, [4.0, 4.05, 0.4], 1.05 * hadir(t, s6 + 0.6)); topeng.rotation.set(0, Math.sin(t * 2) * 0.12, 0);
+    taruh(palsu, [1.9, 2.75, 0], hadir(t, s6), -0.1); taruh(topeng, [4.0, 3.75, 0.4], 1.05 * hadir(t, s6 + 0.6)); topeng.rotation.set(0, Math.sin(t * 2) * 0.12, 0);
     if (!A) { taruh(pk, [0, 0, 0], 0); }
     kam(c, kunci(t, [[K.mulai, [0, 3.1, 13]], [s1, [0, 3, 12.4]], [s2 + 0.8, [0, 3, 12]], [s4, [0, 3, 12]], [intip, [0, 3, 12.8]], [s5 - 0.4, [0, 3, 12.2]], [s5 + 0.3, [0, 2.9, 11.6]], [K.selesai, [0.2, 2.9, 10.8]]]), [0, 2.3, 0]);
     O.gelembung('Halo, ini siapa?', h, [0, 2.75, 0], hadir(t, s1 + 0.15, s2 - 0.05));
@@ -445,7 +445,7 @@ function penutup(K) {
     kam(c, kunci(t, [[K.mulai, [0, 3, 13]], [s1, [0, 3.1, 11.9]], [s2, [0, 3.1, 11.7]], [s3, [0, 3, 11.4]], [s5, [0, 3, 11.4]], [K.selesai, [0, 3, 11]]]), [0, 2.35, 0]);
     O.lencana('Biasanya beberapa detik saja', 1290, 96, hadir(t, s2 + 0.8, s3 - 0.1));
     O.lencana('Belum tentu WiFi', 1290, 160, hadir(t, K.W(3, 'belum'), s4 - 0.1));
-    if (t > akhir) O.judulBesar(['Sampai ketemu', 'lagi!'], '@pangesturahmatn', 1240, 330, maju(t, akhir, 0.8), '#8c1d45');
+    if (t > akhir) O.judulBesar(['Sampai ketemu', 'lagi!'], 'Pangestu Rahmat N • @pangesturahmatn', 1240, 330, maju(t, akhir, 0.8), '#8c1d45');
   } };
 }
 

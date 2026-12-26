@@ -89,6 +89,13 @@ export function tulis(x, teks, a, b, ukuran, warna, rata = 'center', bobot = 900
   x.textAlign = rata; x.textBaseline = 'middle'; x.fillStyle = warna;
   x.fillText(teks, a, b);
 }
+/** Label pembuat di pojok kanan atas; sama di semua episode. */
+export function labelNama(x, lebarLayar = 1920, nama = 'Pangestu Rahmat N') {
+  x.font = `800 28px ${FONT}`;
+  const w = x.measureText(nama).width + 44, a = lebarLayar - 34 - w;
+  kotakBulat(x, a, 44, w, 60, 30, 'rgba(255,255,255,.72)');
+  tulis(x, nama, a + w / 2, 75, 28, TINTA, 'center', 800);
+}
 export function layar(w, h, tex, p, o = {}) {
   const j = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: tex, transparent: true, ...o }));
   j.position.set(...p);
