@@ -1,0 +1,28 @@
+JUDUL
+Kenapa Video YouTube Bisa Lancar Walau Internet Pelan?
+
+DESKRIPSI
+Internet kamu pelan, halaman lain lama terbuka, tapi video YouTube tetap jalan. Kok bisa? Video ini menjelaskan lima trik di baliknya: video dipotong kecil, ditabung dulu di buffer, ukurannya bisa berganti, yang dikirim cukup bagian yang berubah, dan ada gudang video di dekat rumah kamu. Di akhir ada tips supaya nonton makin lancar.
+
+0:00 Internet pelan, video lancar?
+0:16 1. Dipotong kecil
+0:38 2. Punya tabungan
+1:01 3. Ukurannya bisa ganti
+1:33 4. Kirim yang berubah saja
+1:57 5. Gudang dekat rumah
+2:19 6. Biar makin lancar
+2:39 Ringkasan
+
+Kamu pilih mana: gambar tajam tapi macet, atau buram tapi lancar? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Angka kecepatan adalah perkiraan dari YouTube. Internet yang terlalu pelan tetap bisa membuat video macet. Tidak semua video tersimpan di server dekat rumah, terutama yang jarang ditonton. Nama dan letak menu kualitas bisa berbeda di tiap perangkat. Narasi dibuat dengan suara AI.
+Sumber: kecepatan yang disarankan per kualitas (YouTube) https://support.google.com/youtube/answer/78358
+Pilihan kualitas video (YouTube) https://support.google.com/youtube/answer/91449
+Potongan video dan kualitas yang berganti otomatis (Cloudflare) https://www.cloudflare.com/learning/video/what-is-mpeg-dash/
+Server di dalam jaringan penyedia internet (Google) https://support.google.com/interconnect/answer/9058809
+Isi server itu, termasuk YouTube (Wikipedia) https://en.wikipedia.org/wiki/Google_Global_Cache
+Hanya perubahan antargambar yang disimpan (Wikipedia) https://en.wikipedia.org/wiki/Key_frame
+
+Dibuat oleh Pangestu Rahmat N
+
+#YouTube #internet #belajarIT
