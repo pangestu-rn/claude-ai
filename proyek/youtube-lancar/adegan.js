@@ -145,7 +145,7 @@ function potong(K) {
     pandu(orang, t, O, { senyum: t > s3, kejut: t > ds && t < s1 ? 0.8 : 0 });
     const pisah = halus(maju(t, bl, 0.7)), pergi = halus(maju(t, s2 - 0.1, 0.6)), besar = hadir(t, K.mulai);
     const n = tiba.filter((q) => t >= q).length, ke = berangkat.findLastIndex((q) => t >= q), pj = ke < 0 ? 0 : maju(t, berangkat[ke], tiba[ke] - berangkat[ke]);
-    const xs = campur(4.4, 2.3, pj);
+    const xs = campur(3.85, 2.3, pj);
     P.forEach((o, i) => {
       const jarak = campur(1.12, 1.4, pisah), awal = [2.1 + (i - 2) * jarak, 3.0 + pisah * (Math.sin(t * 2.5 + i) * 0.09), 0], anti = [3.45 + (i % 3) * 0.85, 4.2 - Math.floor(i / 3) * 0.95, -0.2];
       let p = campur(awal, anti, pergi), s = campur(1.0, 0.56, pergi);
@@ -175,7 +175,7 @@ function tabungan(K) {
     // potongan melompat dari siput ke celengan
     taruh(Sp, [campur(0.9, 0.6, z), 0, 1.5], 0.84 * hadir(t, K.S(0)) * (1 - z)); Sp.userData.atur(t, { jalan: macet ? 0 : 1, cemas: macet ? 1 : 0 }); taruh(Z, [-0.5, 1.95 + goyang(t, 0, 0.08), 1.5], hadir(t, s2 + 0.3));
     P.forEach((o, i) => { const p = ((t - K.S(0)) * 0.5 + i / 3) % 1; taruh(o, lompat([1.1, 1.8, 1.5], [3.65, 3.0, 0.2], 1.0, p), t > K.S(0) + 0.4 && t < gr - 0.4 ? 0.6 * Math.min(1, p * 7, (1 - p) * 7) : 0); });
-    taruh(B, [3.75, 3.65, 0.4], hadir(t, nm, gr - 0.1));
+    taruh(B, [3.45, 3.55, 1.5], hadir(t, nm, gr - 0.1));
     kamBiasa(c, t, K);
     O.lencana('Diam-diam menabung', 1130, 72, hadir(t, K.S(0) + 0.3, nm - 0.1)); O.lencana('Buffer = tabungan video', 1130, 72, hadir(t, nm, s2 - 0.1)); O.lencana('Internet tersendat? Pakai tabungan', 1130, 72, hadir(t, s2 + 0.2, s3 - 0.1)); O.lencana('Tabungan habis', 1130, 72, hadir(t, hb));
     O.titik('Ini tabungannya', [2.75, 1.95, 1.8], hadir(t, gr + 0.4, s2 - 0.3));
