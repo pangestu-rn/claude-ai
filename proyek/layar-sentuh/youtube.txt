@@ -1,0 +1,28 @@
+JUDUL
+Kenapa Layar HP Tahu Kalau Disentuh Jari?
+
+DESKRIPSI
+Disentuh jari langsung jalan, disentuh pulpen plastik diam saja. Padahal sama-sama menyentuh. Kok bisa? Video ini menjelaskan jaring tak terlihat di bawah kaca layar, muatan listrik yang tersedot ke jari, cara HP mencari titik sentuhan, kenapa sarung tangan biasa gagal, dan kenapa air hujan bikin layar bingung. Di akhir ada tips kalau layar kamu susah disentuh.
+
+0:00 Jari jalan, pulpen diam?
+0:19 1. Jaring tak terlihat
+0:40 2. Jari menyedot muatan
+1:02 3. Mencari titiknya
+1:27 4. Sarung tangan gagal?
+1:52 5. Air bikin bingung
+2:11 6. Layar susah disentuh?
+2:29 Ringkasan
+
+Kamu pernah coba sentuh layar pakai apa? Sosis, sendok, atau hidung? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Yang dibahas adalah layar sentuh kapasitif, jenis yang umum dipakai di HP sekarang. Beberapa HP punya sensor tekanan tambahan, dan ada layar jenis lain yang memang bekerja dengan tekanan. Kecepatan pemeriksaan sentuhan berbeda di tiap HP. Nama dan letak setelan sensitivitas sentuhan bisa berbeda, dan tidak semua HP memilikinya. Narasi dibuat dengan suara AI.
+Sumber: jaring elektroda dan tubuh sebagai penghantar (MIT) https://engineering.mit.edu/ask-an-engineer/how-do-touch-sensitive-screens-work
+Muatan yang berkurang dan pengaruh air (Popular Science) https://www.popsci.com/why-does-drop-water-confuse-my-touchscreen/
+Persilangan baris dan kolom, banyak jari, bahan bening (Wikipedia) https://en.wikipedia.org/wiki/Capacitive_sensing
+Berapa kali sentuhan diperiksa per detik (YugaTech) https://yugatech.com/mobile/what-is-touch-sampling-rate
+Sarung tangan layar sentuh (Gear Patrol) https://www.gearpatrol.com/outdoors/smartphone-compatible-gloves-explained/
+Layar yang susah disentuh (Samsung) https://www.samsung.com/uk/support/mobile-devices/galaxy-device-touchscreen-issue/
+
+Dibuat oleh Pangestu Rahmat N
+
+#layarsentuh #HP #belajarIT
