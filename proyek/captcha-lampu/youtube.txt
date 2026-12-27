@@ -1,0 +1,27 @@
+JUDUL
+Kenapa CAPTCHA Selalu Menyuruh Kita Pilih Lampu Merah?
+
+DESKRIPSI
+Pilih semua gambar yang ada lampu merahnya. Tiangnya dihitung tidak, ya? Video ini menjelaskan kenapa CAPTCHA ada, kenapa soalnya berubah dari huruf penyok jadi foto jalanan, bagaimana jawaban kamu ikut mengajari komputer, dan cara mengenali CAPTCHA palsu yang bisa mencuri password.
+
+0:00 Tiangnya dihitung tidak?
+0:16 1. Penjaga pintu
+0:41 2. Huruf penyok
+1:06 3. Kerja diam-diam
+1:32 4. Kenapa lampu merah?
+1:59 5. Gerakmu ikut dinilai
+2:28 6. Awas yang palsu
+2:53 Ringkasan
+
+Soal CAPTCHA apa yang paling bikin kamu kesal? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. CAPTCHA ada banyak jenisnya; cerita tentang koran dan foto jalanan berlaku untuk reCAPTCHA. Angka 99,8% berasal dari Google (2014). AI yang lolos semua ujian gambar adalah hasil penelitian tahun 2024 pada reCAPTCHA v2. Cara tiap layanan menilai pengunjung tidak dibuka sepenuhnya. Tampilan ujian di video hanya contoh. Narasi dibuat dengan suara AI.
+Sumber: huruf penyok dan kotak "Saya bukan robot" (Google, 2014) https://security.googleblog.com/2014/12/are-you-robot-introducing-no-captcha.html
+Dua kata, arsip New York Times, Street View, dan bantahan soal mobil tanpa sopir (Wikipedia) https://en.wikipedia.org/wiki/ReCAPTCHA
+AI lolos ujian gambar, peran cookie dan riwayat browser (arXiv, 2024) https://arxiv.org/html/2409.08831v1
+Cara kerja CAPTCHA dan penilaian gerak kursor (Cloudflare) https://www.cloudflare.com/learning/security/captcha
+CAPTCHA palsu dengan Windows + R (Krebs on Security, 2025) https://krebsonsecurity.com/2025/03/clickfix-how-to-infect-your-pc-in-three-easy-steps
+
+Dibuat oleh Pangestu Rahmat N
+
+#CAPTCHA #teknologi #belajarIT
