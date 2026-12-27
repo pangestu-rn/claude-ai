@@ -1,0 +1,50 @@
+{
+  "judul": "Kenapa GPS bisa tahu posisi kamu?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "GPS": "ji pi es", "HP": "ha pe", "WiFi": "wai fai", "Einstein": "Ainstain", "24": "dua puluh empat", "10": "sepuluh"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Buka peta di HP, dan langsung muncul titik biru. Itu kamu!",
+      "Padahal, kamu tidak pernah bilang lagi ada di mana.",
+      "Apa ada satelit yang mengintip kamu dari atas?",
+      "Ternyata bukan begitu. Yuk, kita bongkar rahasianya." ] },
+    { "id": "satelit", "judul": "Satelit cuma bicara", "kalimat": [
+      "Di atas sana, ada paling sedikit 24 satelit GPS. Tingginya sekitar dua puluh ribu kilometer.",
+      "Setiap satelit terus mengumumkan dua hal: ini posisiku, dan ini jam berapa sekarang.",
+      "HP kamu cuma mendengarkan. Ia tidak mengirim apa-apa ke satelit.",
+      "Jadi, satelitnya bahkan tidak tahu kamu ada." ] },
+    { "id": "jarak", "judul": "Waktu jadi jarak", "kalimat": [
+      "Lalu, bagaimana pengumuman itu bisa jadi posisi? Kuncinya, waktu.",
+      "Ingat petir? Kilatnya kelihatan dulu, suaranya menyusul. Makin lama jedanya, makin jauh petirnya.",
+      "GPS mirip begitu. HP mencatat kapan sinyal berangkat, dan kapan sinyal sampai. Selisihnya dihitung jadi jarak.",
+      "Sinyalnya secepat cahaya, jadi sampainya kurang dari sepersepuluh detik!" ] },
+    { "id": "lingkaran", "judul": "Tiga lingkaran", "kalimat": [
+      "Misalnya, jarakmu ke satelit pertama segini. Berarti, kamu ada di salah satu titik di lingkaran ini.",
+      "Tambah satelit kedua. Sekarang, tinggal dua kemungkinan.",
+      "Tambah satelit ketiga. Ketemu! Cuma satu titik yang cocok.",
+      "Aslinya bentuknya bola, bukan lingkaran, tapi idenya sama." ] },
+    { "id": "jam", "judul": "Satelit keempat", "kalimat": [
+      "Tapi ada masalah. Satelit membawa jam atom yang sangat teliti, sedangkan jam di HP kamu tidak.",
+      "Meleset sepersejuta detik saja, jaraknya sudah salah sekitar tiga ratus meter!",
+      "Makanya, HP butuh satelit keempat, untuk membetulkan jamnya sendiri.",
+      "Uniknya, jam di satelit berjalan sedikit lebih cepat daripada jam di Bumi, sesuai teori Einstein.",
+      "Kalau tidak dikoreksi, posisinya bisa meleset sekitar 10 kilometer setiap hari." ] },
+    { "id": "meleset", "judul": "Kenapa suka meleset?", "kalimat": [
+      "Terus, kenapa titik birunya kadang loncat ke jalan sebelah?",
+      "Di tempat terbuka, HP biasanya meleset sekitar lima meter.",
+      "Di antara gedung tinggi, sinyalnya memantul dulu. Jalannya jadi lebih jauh, dan hitungannya ikut salah.",
+      "Di dalam gedung, sinyalnya sering terhalang. HP lalu dibantu WiFi dan menara seluler di sekitarmu." ] },
+    { "id": "tips", "judul": "Tanpa internet, bisa?", "kalimat": [
+      "Nah, GPS butuh internet tidak? Sebenarnya tidak.",
+      "Internet dipakai untuk memuat gambar peta, dan supaya posisinya lebih cepat ketemu.",
+      "Jadi, sebelum ke daerah susah sinyal, unduh dulu petanya.",
+      "Satu lagi. Satelit memang tidak tahu posisimu, tapi aplikasi di HP bisa tahu.",
+      "Cek izin lokasinya, dan matikan yang tidak perlu." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, bukan satelit yang mengintip kamu. HP kamu yang mendengarkan, lalu berhitung sendiri.",
+      "Titik birumu pernah nyasar ke mana? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
