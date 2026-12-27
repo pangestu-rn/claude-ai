@@ -250,7 +250,7 @@ export function tokoh({ jaket = '#3f6fc4', rambut = '#4a332a', rambut2 = '#74503
 }
 
 // ---------- mata untuk benda ----------
-function wajah(jarak, r, z, y, warna = '#20222b') {
+export function wajah(jarak, r, z, y, warna = '#20222b') {
   const w = grup();
   w.position.set(0, y, z);
   const m = [-1, 1].map((s) => { const e = grup(bola(r, warna, [0, 0, 0], 16), bola(r * 0.34, '#ffffff', [-r * 0.28, r * 0.35, r * 0.8], 10)); e.scale.z = 0.35; e.position.x = s * jarak; w.add(e); return e; });

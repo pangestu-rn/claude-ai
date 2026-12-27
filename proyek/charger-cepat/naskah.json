@@ -1,0 +1,48 @@
+{
+  "judul": "Kenapa charger cepat bisa mengisi HP begitu cepat?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "charger": "carjer", "Charger": "Carjer", "HP": "ha pe", "iPhone 17": "aifon tujuh belas", "Apple": "epel", "chip": "cip", "game": "geim", "80 persen": "delapan puluh persen", "50 persen": "lima puluh persen", "5 persen": "lima persen", "5 volt": "lima volt", "2 ampere": "dua amper", "9 volt": "sembilan volt", "3 ampere": "tiga amper", "Ampere": "Amper", "ampere": "amper", "10 watt": "sepuluh wat", "27 watt": "dua puluh tujuh wat", "100 watt": "seratus wat", "40 watt": "empat puluh wat", "watt": "wat", "20 menit": "dua puluh menit"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Baterai HP tinggal 5 persen, padahal sebentar lagi harus berangkat!",
+      "Colok charger lama, naiknya pelan sekali.",
+      "Colok charger cepat, baru sebentar sudah terisi setengah.",
+      "Kok bisa? Yuk, kita ikuti perjalanan listriknya, naik bus!" ] },
+    { "id": "bus", "judul": "Bus listrik", "kalimat": [
+      "Di charger ada tulisan volt, ampere, dan watt. Bayangkan listrik itu rombongan bus.",
+      "Volt itu isi tiap bus. Ampere itu banyaknya bus yang lewat.",
+      "Charger 5 volt 2 ampere menghasilkan 10 watt. Charger 9 volt 3 ampere? Langsung 27 watt!",
+      "Jadi, charger cepat mengirim bus yang lebih penuh, dan lebih banyak." ] },
+    { "id": "kenalan", "judul": "Kenalan dulu", "kalimat": [
+      "Tapi, charger tidak asal kirim. Begitu dicolok, charger dan HP mengobrol dulu.",
+      "Charger menyebutkan daftar kemampuannya. HP lalu memilih yang sanggup ia terima.",
+      "Kalau bahasanya tidak cocok, mereka memakai kecepatan biasa yang aman, tapi pelan.",
+      "Makanya, charger 100 watt tidak memaksa HP kecil. HP cuma mengambil seperlunya." ] },
+    { "id": "pecah", "judul": "Dipecah di dalam HP", "kalimat": [
+      "Sampai di HP, voltnya masih terlalu tinggi untuk baterai. Jadi, harus diturunkan dulu.",
+      "Di banyak HP, ada chip yang menukar volt menjadi ampere.",
+      "Satu bus besar dipecah jadi dua bus kecil. Jumlah penumpangnya hampir sama.",
+      "Ada juga HP yang baterainya dibagi dua, lalu diisi bersamaan. Bebannya jadi lebih ringan." ] },
+    { "id": "kursi", "judul": "Kencang di awal", "kalimat": [
+      "Baterai itu mirip bioskop. Saat masih kosong, penumpang bisa langsung duduk.",
+      "Makin penuh, makin susah mencari kursi kosong. Jadi, masuknya harus pelan-pelan.",
+      "Contohnya iPhone 17. Kata Apple, sampai 50 persen cuma butuh sekitar 20 menit, dengan charger 40 watt.",
+      "Tapi setelah 80 persen, pengisian sengaja dipelankan, supaya baterai lebih awet." ] },
+    { "id": "panas", "judul": "Musuhnya panas", "kalimat": [
+      "Makin cepat diisi, makin banyak juga panas yang muncul.",
+      "Untungnya, HP terus memantau suhunya. Kalau terlalu panas, HP langsung mengerem.",
+      "Lalu, apakah charger cepat merusak baterai?",
+      "Yang paling perlu dijaga itu panasnya, karena panas berlebih membuat baterai lebih cepat menua." ] },
+    { "id": "tips", "judul": "Biar makin cepat", "kalimat": [
+      "Mau mengecas lebih cepat? Cek dulu, HP dan charger kamu mendukung berapa watt.",
+      "Pakai kabel yang bagus. Kabel rusak atau kabel yang salah bisa bikin pelan.",
+      "Jangan main game sambil mengecas, dan taruh HP di tempat yang sejuk.",
+      "Kalau buru-buru, cukup isi sampai 80 persen. Bagian itulah yang paling cepat." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, rahasianya ada tiga. Busnya lebih penuh, obrolannya cocok, dan kursinya masih kosong.",
+      "HP kamu butuh berapa menit untuk terisi setengah? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
