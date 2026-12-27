@@ -1,0 +1,27 @@
+JUDUL
+Kenapa GPS Bisa Tahu Posisi Kamu? (Bukan Karena Diintip Satelit)
+
+DESKRIPSI
+Buka peta di HP, langsung muncul titik biru. Padahal kamu tidak pernah bilang ada di mana. Video ini menjelaskan apa yang sebenarnya dikirim satelit GPS, bagaimana waktu berubah jadi jarak, kenapa butuh empat satelit, kenapa titik biru suka nyasar, dan apakah GPS bisa jalan tanpa internet.
+
+0:00 Dari mana titik biru itu?
+0:17 1. Satelit cuma bicara
+0:41 2. Waktu jadi jarak
+1:09 3. Tiga lingkaran
+1:30 4. Satelit keempat
+2:02 5. Kenapa suka meleset?
+2:26 6. Tanpa internet, bisa?
+2:49 Ringkasan
+
+Titik birumu pernah nyasar ke mana? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Tiga bola sebenarnya bertemu di dua titik, tapi salah satunya biasanya jauh dari permukaan Bumi. HP menghitung posisi dan koreksi jamnya sekaligus dari empat satelit atau lebih. Banyak HP juga memakai satelit negara lain, seperti Galileo, GLONASS, dan BeiDou. Peta dan daftar aplikasi di video hanya contoh. Narasi dibuat dengan suara AI.
+Sumber: jumlah satelit, ketinggian, dan cara kerja GPS (GPS.gov) https://www.gps.gov/multimedia/poster/poster.txt
+Ketelitian sekitar 4,9 meter di tempat terbuka dan pantulan sinyal (GPS.gov) https://www.gps.gov/node/70
+Jam satelit, 38 mikrodetik, dan 10 km per hari (Ohio State University) https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps
+HP hanya menerima sinyal, dan bantuan internet (Kaspersky) https://www.kaspersky.com/blog/gps-agps-supl-tracking-protection/48175/
+Bantuan WiFi dan menara seluler (Google) https://support.google.com/android/answer/15157297
+
+Dibuat oleh Pangestu Rahmat N
+
+#GPS #teknologi #belajarIT
