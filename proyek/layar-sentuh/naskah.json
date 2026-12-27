@@ -1,0 +1,47 @@
+{
+  "judul": "Kenapa layar HP tahu kalau disentuh jari?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "HP": "ha pe", "chip": "cip", "120 kali": "seratus dua puluh kali", "baris 3": "baris tiga", "kolom 4": "kolom empat"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Coba sentuh layar HP kamu pakai jari. Langsung jalan, kan?",
+      "Sekarang, coba pakai ujung pulpen plastik. Diam saja!",
+      "Padahal, dua-duanya sama-sama menyentuh. Kok bisa beda?",
+      "Ternyata, yang dicari layar itu bukan tekanan. Yuk, kita bongkar." ] },
+    { "id": "jaring", "judul": "Jaring tak terlihat", "kalimat": [
+      "Di bawah kaca layar, ada jaring tipis yang bisa menghantarkan listrik.",
+      "Bahannya nyaris bening, jadi kamu tidak melihatnya.",
+      "Ada jalur mendatar, ada jalur tegak. Di setiap persilangan, tersimpan sedikit muatan listrik.",
+      "Muatannya kecil sekali, jadi jari kamu tidak akan kesetrum." ] },
+    { "id": "jari", "judul": "Jari menyedot muatan", "kalimat": [
+      "Tubuh kamu banyak mengandung air dan garam, jadi bisa menghantarkan listrik.",
+      "Saat jari menempel, sebagian muatan di titik itu ikut tersedot ke jari.",
+      "Muatan di titik itu pun berkurang. Nah, inilah tanda yang dicari layar.",
+      "Jadi, kamu tidak perlu menekan kuat-kuat. Menempel sedikit saja sudah cukup." ] },
+    { "id": "titik", "judul": "Mencari titiknya", "kalimat": [
+      "Di dalam HP, ada chip khusus yang memeriksa semua persilangan itu.",
+      "Misalnya, muatan turun di baris 3, kolom 4. Berarti, jarinya ada di sana.",
+      "Pemeriksaan ini diulang terus. Umumnya, 120 kali setiap detik, atau lebih.",
+      "Jarinya dua? Berarti ada dua titik yang turun. Makanya, kamu bisa memperbesar foto dengan dua jari." ] },
+    { "id": "sarung", "judul": "Sarung tangan gagal?", "kalimat": [
+      "Kain sarung tangan biasa tidak menghantarkan listrik, dan membuat jari lebih jauh dari layar.",
+      "Muatannya hampir tidak berkurang. Jadi, layar mengira tidak ada siapa-siapa.",
+      "Pulpen plastik juga begitu. Listriknya tidak bisa lewat.",
+      "Kalau sarung tangan khusus layar sentuh, ujungnya diberi bahan penghantar listrik. Makanya, bisa dipakai." ] },
+    { "id": "air", "judul": "Air bikin bingung", "kalimat": [
+      "Sekarang, bayangkan layarnya kena air hujan.",
+      "Air juga bisa menghantarkan listrik, jadi muatan di bawahnya ikut berubah.",
+      "Layar jadi bingung. Ini jari, atau cuma tetesan air?",
+      "Akibatnya, sentuhan kamu bisa meleset, atau layar seperti tersentuh sendiri." ] },
+    { "id": "tips", "judul": "Layar susah disentuh?", "kalimat": [
+      "Kalau layar kamu susah disentuh, lap dulu dengan kain lembut yang kering. Keringkan juga jari kamu.",
+      "Pakai pelindung layar? Di sebagian HP, ada setelan sensitivitas sentuhan. Coba nyalakan.",
+      "Masih bandel juga? Coba nyalakan ulang HP kamu." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, layar HP tidak mencari tekanan. Yang dicari, muatan listrik yang berkurang.",
+      "Kamu pernah coba sentuh layar pakai apa? Sosis, sendok, atau hidung? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
