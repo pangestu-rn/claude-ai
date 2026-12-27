@@ -1,0 +1,51 @@
+{
+  "judul": "Kenapa kode QR tetap terbaca walau sebagian rusak?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "QR-nya": "kyu ar nya", "QR": "kyu ar", "di-scan": "di sken", "scan": "sken", "Scan": "Sken", "Reed-Solomon": "Rid Solomon", "1994": "seribu sembilan ratus sembilan puluh empat", "HP": "ha pe", "Denso": "Denso", "stiker": "setiker"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Kode QR ini kena kopi, sobek, dan ketempelan stiker.",
+      "Anehnya, begitu di-scan, masih terbaca!",
+      "Padahal, sebagian gambarnya sudah hilang. Kok bisa?",
+      "Yuk, kita bongkar rahasianya." ] },
+    { "id": "isi", "judul": "Tulisan jadi kotak", "kalimat": [
+      "Kode QR itu sebenarnya tulisan biasa, yang digambar jadi kotak-kotak kecil.",
+      "Gampangnya, kotak hitam berarti satu, dan kotak putih berarti nol.",
+      "Huruf A, misalnya, di komputer jadi delapan angka. Digambar, jadinya delapan kotak.",
+      "Kumpulkan semua hurufnya, dan jadilah satu alamat website." ] },
+    { "id": "sudut", "judul": "Tiga kotak di sudut", "kalimat": [
+      "Sekarang, lihat tiga kotak besar di sudutnya.",
+      "Ini penanda, supaya kamera tahu di mana kodenya, dan mana sisi atasnya.",
+      "Makanya, kamu boleh scan dari posisi miring, bahkan terbalik.",
+      "Kode QR dibuat tahun 1994 oleh Denso, perusahaan suku cadang mobil di Jepang. Awalnya untuk mendata barang di pabrik." ] },
+    { "id": "cadangan", "judul": "Data cadangan", "kalimat": [
+      "Nah, ini rahasianya. Kode QR membawa data cadangan.",
+      "Bayangkan kamu mencatat tiga angka: empat, tujuh, dan dua. Lalu kamu catat juga jumlahnya, tiga belas.",
+      "Tiba-tiba, satu angka ketumpahan kopi.",
+      "Tenang, tinggal dihitung. Tiga belas dikurangi empat, dikurangi dua. Hasilnya tujuh!",
+      "Kode QR memakai hitungan yang lebih canggih, namanya Reed-Solomon. Tapi idenya mirip. Yang hilang dihitung lagi dari yang tersisa." ] },
+    { "id": "tingkat", "judul": "Seberapa kuat?", "kalimat": [
+      "Kekuatannya ada empat tingkat.",
+      "Yang paling rendah bisa memulihkan sekitar tujuh persen. Yang paling tinggi, sekitar tiga puluh persen.",
+      "Tapi ada harganya. Isinya sama, tapi makin banyak cadangan, kotaknya makin padat.",
+      "Cadangan ini juga yang membuat logo boleh ditaruh di tengah. Logonya memang menutupi sebagian kode." ] },
+    { "id": "gagal", "judul": "Kapan gagal?", "kalimat": [
+      "Tapi, jangan kelewatan. Cadangannya ada batasnya.",
+      "Kalau yang tertutup terlalu banyak, datanya tidak bisa dihitung lagi.",
+      "Letaknya juga penting. Stiker kecil di tengah masih aman.",
+      "Tapi, stiker yang sama di kotak sudut bisa membuat kamera bingung mencari kodenya." ] },
+    { "id": "tips", "judul": "Bikin kode QR sendiri", "kalimat": [
+      "Mau bikin kode QR sendiri? Ini tipsnya.",
+      "Satu, pilih cadangan tinggi kalau mau pakai logo, atau mau ditempel di luar ruangan.",
+      "Dua, pakai alamat yang pendek, supaya kotaknya besar dan gampang dibaca.",
+      "Tiga, sisakan pinggiran putih di sekelilingnya.",
+      "Terakhir, coba scan dulu sebelum dicetak banyak." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, kode QR tahan rusak karena membawa cadangan, dan yang hilang bisa dihitung lagi.",
+      "Sekarang, giliran kamu. Kode QR kotor di layar ini sungguhan. Coba scan pakai HP lain!",
+      "Berhasil atau tidak? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
