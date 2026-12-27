@@ -1,0 +1,30 @@
+JUDUL
+Kenapa Kode QR Tetap Terbaca Walau Sebagian Rusak?
+
+DESKRIPSI
+Kena kopi, sobek, ketempelan stiker, tapi begitu di-scan masih terbaca. Kok bisa? Video ini menjelaskan bagaimana tulisan diubah jadi kotak-kotak, fungsi tiga kotak besar di sudut, data cadangan yang bisa menghitung lagi bagian yang hilang, kapan kode QR akhirnya gagal, dan tips membuat kode QR sendiri.
+
+Kode QR kotor di bagian akhir video itu sungguhan. Coba scan pakai HP lain!
+
+0:00 Rusak, kok terbaca?
+0:15 1. Tulisan jadi kotak
+0:37 2. Tiga kotak di sudut
+1:02 3. Data cadangan
+1:33 4. Seberapa kuat?
+1:56 5. Kapan gagal?
+2:15 6. Bikin kode QR sendiri
+2:37 Ringkasan dan tantangan scan
+
+Berhasil scan atau tidak? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Di kode QR yang asli, pola hitam putihnya masih diacak dengan aturan tertentu supaya mudah dibaca, dan angka 7 sampai 30 persen dihitung dari potongan data, bukan dari luas gambar. Hasilnya bergantung pada letak kerusakan dan aplikasi pemindainya. Narasi dibuat dengan suara AI.
+Sumber: tingkat cadangan, Reed-Solomon, kotak sudut, dan pinggiran putih (Keyence) https://www.keyence.com/ss/products/auto_id/barcode_lecture/basic_2d/qr/
+Sejarah kode QR tahun 1994 (Kantor Paten Jepang) https://www.jpo.go.jp/e/news/koho/innovation/01_qrcode_e.html
+Denso dan pendataan suku cadang di pabrik (IEEE Spectrum) https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code
+Risiko kerusakan di kotak sudut dan logo (Make Tech Easier) https://maketecheasier.com/how-qr-codes-survive-damage/
+
+"QR Code" adalah merek dagang terdaftar DENSO WAVE INCORPORATED.
+
+Dibuat oleh Pangestu Rahmat N
+
+#kodeQR #teknologi #belajarIT
