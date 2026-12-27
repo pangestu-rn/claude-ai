@@ -1,0 +1,49 @@
+{
+  "judul": "Kenapa Bluetooth suka putus-putus?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "Bluetooth": "blutut", "earphone": "irfon", "Earphone": "irfon", "HP": "ha pe", "WiFi": "wai fai", "Microwave": "maikrowef", "microwave": "maikrowef", "mouse": "maus", "router": "ruter",
+    "2,4 GHz": "dua koma empat gigahertz", "5 GHz": "lima gigahertz", "79": "tujuh puluh sembilan", "1.600": "seribu enam ratus"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Lagi asyik dengar lagu, eh, tiba-tiba suaranya putus-putus.",
+      "Padahal, HP-nya ada di kantong kamu sendiri!",
+      "Apa earphone kamu rusak?",
+      "Belum tentu. Yuk, kita lihat apa yang terjadi di udara." ] },
+    { "id": "potongan", "judul": "Lagu yang dipotong", "kalimat": [
+      "Lewat Bluetooth, lagu tidak mengalir seperti air di pipa.",
+      "HP memotong lagunya jadi potongan kecil, lalu mengirimnya satu per satu lewat gelombang radio.",
+      "Earphone menyimpan sedikit cadangan, lalu memutarnya berurutan.",
+      "Kalau ada satu potongan yang hilang, HP tinggal mengirim ulang. Kamu tidak akan sadar." ] },
+    { "id": "jalan", "judul": "Jalan yang ramai", "kalimat": [
+      "Masalahnya, Bluetooth lewat di jalan bernama 2,4 GHz. Dan jalan ini ramai sekali.",
+      "Ada WiFi, mouse nirkabel, dan perangkat Bluetooth milik orang lain.",
+      "Microwave yang sedang menyala juga bisa ikut mengganggu.",
+      "Kalau sampai bertabrakan, potongan lagunya rusak di jalan." ] },
+    { "id": "lompat", "judul": "Jurus lompat", "kalimat": [
+      "Untungnya, Bluetooth punya jurus. Ia melompat-lompat!",
+      "Jalannya dibagi jadi 79 saluran kecil. Bluetooth bisa pindah saluran sampai 1.600 kali per detik.",
+      "Saluran yang ramai ditandai, lalu dihindari.",
+      "Tapi di stasiun atau mal, perangkatnya banyak sekali. Saluran yang lega tinggal sedikit." ] },
+    { "id": "tubuh", "judul": "Terhalang badan", "kalimat": [
+      "Ada satu penghalang lagi yang sering tidak disangka. Badan kamu sendiri!",
+      "Lebih dari separuh badan orang dewasa itu air, dan air menghalangi sinyal Bluetooth.",
+      "Di dalam ruangan, sinyalnya masih bisa memantul lewat tembok, lalu sampai ke earphone.",
+      "Di lapangan terbuka, tidak ada tembok untuk memantul. Makanya, di sana malah bisa lebih gampang putus." ] },
+    { "id": "habis", "judul": "Cadangannya habis", "kalimat": [
+      "Sekarang bayangkan semuanya terjadi bersamaan. Jalannya ramai, sinyalnya terhalang.",
+      "Potongan yang hilang makin banyak. HP terus mengirim ulang, tapi datangnya telat.",
+      "Cadangan di earphone pun habis, dan lagunya berhenti. Itulah putus-putus yang kamu dengar.",
+      "Begitu potongannya datang lagi, lagunya lanjut." ] },
+    { "id": "tips", "judul": "Biar tetap lancar", "kalimat": [
+      "Terus, bagaimana supaya lancar? Pertama, taruh HP di sisi yang sama dengan earphone. Jangan sampai terhalang badan.",
+      "Kedua, menjauh dari router WiFi, dan microwave yang sedang menyala.",
+      "Ketiga, pindahkan WiFi ke 5 GHz, supaya jalan 2,4 GHz lebih lega.",
+      "Keempat, cek aplikasi earphone kamu. Kalau ada, pilih mode koneksi stabil." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, belum tentu earphone kamu rusak. Bisa jadi, potongan lagunya cuma telat sampai.",
+      "Di mana Bluetooth kamu paling sering putus? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}

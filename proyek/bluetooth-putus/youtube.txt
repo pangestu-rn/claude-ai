@@ -1,0 +1,27 @@
+JUDUL
+Kenapa Bluetooth Suka Putus-Putus? (Padahal HP di Kantong Sendiri)
+
+DESKRIPSI
+Lagi asyik dengar lagu, tiba-tiba suaranya putus-putus, padahal HP-nya dekat sekali. Video ini menjelaskan bagaimana lagu dikirim sepotong-sepotong lewat Bluetooth, kenapa jalannya ramai, jurus lompat 79 saluran, kenapa badan kamu sendiri bisa jadi penghalang, dan empat cara supaya tetap lancar.
+
+0:00 Kenapa tiba-tiba putus?
+0:16 1. Lagu yang dipotong
+0:38 2. Jalan yang ramai
+0:59 3. Jurus lompat
+1:22 4. Terhalang badan
+1:48 5. Cadangannya habis
+2:10 6. Biar tetap lancar
+2:36 Ringkasan
+
+Di mana Bluetooth kamu paling sering putus? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Angka 79 saluran dan sampai 1.600 kali per detik berlaku untuk Bluetooth klasik. Bluetooth Low Energy memakai 40 saluran dan pola lompat yang berbeda. Nama dan letak menu mode koneksi berbeda di tiap merek earphone. Tampilan aplikasi di video hanya contoh. Narasi dibuat dengan suara AI.
+Sumber: saluran Bluetooth dan cara menghindari saluran ramai (everything RF) https://www.everythingrf.com/community/how-bluetooth-avoids-wi-fi-interference-adaptive-frequency-hopping-and-coexistence-explained
+Badan, tembok, router, dan tempat terbuka (JBL) https://support.jbl.com/us/en/howto/000017063.html
+Gangguan WiFi dan microwave, pindah ke 5 GHz (Apple) https://support.apple.com/en-ie/HT201542
+Mode koneksi stabil (Sony) https://helpguide.sony.net/mdr/wf1000xm3/v1/en/contents/TP0002289915.html
+Kadar air di badan orang dewasa (USGS) https://www.usgs.gov/special-topics/water-science-school/science/water-you-water-and-human-body
+
+Dibuat oleh Pangestu Rahmat N
+
+#Bluetooth #teknologi #belajarIT
