@@ -1,0 +1,48 @@
+{
+  "judul": "Kenapa video YouTube bisa lancar walau internet pelan?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "YouTube": "yutub", "HP": "ha pe", "Google": "gugel", "buffer": "bafer", "1080p": "seribu delapan puluh pe", "360p": "tiga ratus enam puluh pe", "5 Mbps": "lima mega bit per detik", "0,7 Mbps": "nol koma tujuh mega bit per detik", "30 gambar": "tiga puluh gambar"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Internet kamu pelan. Tapi video YouTube ini tetap jalan!",
+      "Padahal, membuka halaman lain saja lamanya minta ampun.",
+      "Kok bisa begitu, ya?",
+      "Ternyata, ada lima trik di baliknya. Yuk, kita bongkar." ] },
+    { "id": "potong", "judul": "Dipotong kecil", "kalimat": [
+      "Satu video utuh itu ukurannya besar. Kalau dikirim sekaligus, kamu bisa menunggu lama.",
+      "Jadi, videonya dipotong-potong. Satu potong isinya cuma beberapa detik.",
+      "HP kamu memintanya satu per satu, sesuai urutan.",
+      "Begitu potongan pertama sampai, video sudah bisa diputar. Sisanya menyusul." ] },
+    { "id": "tabung", "judul": "Punya tabungan", "kalimat": [
+      "Sambil kamu menonton, HP diam-diam mengambil potongan berikutnya.",
+      "Potongan itu ditabung dulu. Namanya buffer. Coba lihat garis pucat di bawah video.",
+      "Saat internet tersendat sebentar, HP tinggal memakai tabungannya. Kamu tidak sadar apa-apa.",
+      "Tapi, kalau tabungannya habis, keluarlah si lingkaran berputar." ] },
+    { "id": "ukuran", "judul": "Ukurannya bisa ganti", "kalimat": [
+      "Setiap potongan juga disiapkan dalam beberapa ukuran, dari yang tajam sampai yang buram.",
+      "Yang tajam, 1080p, butuh internet sekitar 5 Mbps. Yang 360p, cukup 0,7 Mbps.",
+      "HP terus memantau kecepatan internet kamu. Kalau melambat, HP mengambil ukuran yang lebih kecil.",
+      "Makanya, gambarnya kadang mendadak buram. Lebih baik buram sebentar, daripada berhenti." ] },
+    { "id": "berubah", "judul": "Kirim yang berubah saja", "kalimat": [
+      "Video itu sebenarnya gambar yang berganti cepat, misalnya 30 gambar setiap detik.",
+      "Kalau semua gambar dikirim utuh, ukurannya jadi luar biasa besar.",
+      "Jadi, gambar utuh dikirim sesekali saja. Selebihnya, cukup bagian yang berubah.",
+      "Di sini, yang bergerak cuma bolanya. Rumah dan bukitnya tidak perlu dikirim lagi." ] },
+    { "id": "gudang", "judul": "Gudang dekat rumah", "kalimat": [
+      "Trik terakhir soal jarak. Video tidak selalu datang dari pusat data yang jauh.",
+      "Google menitipkan server di dalam jaringan banyak penyedia internet.",
+      "Video yang sedang ramai ditonton disimpan di sana, seperti gudang kecil di dekat rumah.",
+      "Jalannya jadi lebih pendek, dan tidak ikut antre di jalur yang jauh." ] },
+    { "id": "tips", "judul": "Biar makin lancar", "kalimat": [
+      "Kalau video kamu masih sering macet, coba buka setelan kualitasnya.",
+      "Pilih yang otomatis, supaya ukurannya bisa menyesuaikan sendiri.",
+      "Masih macet juga? Pilih mode hemat data. Gambarnya lebih buram, tapi lebih ringan.",
+      "Atau, jeda dulu sebentar, biar tabungannya terisi." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, internetnya tetap pelan. Videonya yang pintar menyiasati.",
+      "Kamu pilih mana? Gambar tajam tapi macet, atau buram tapi lancar? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
