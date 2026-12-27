@@ -1,0 +1,49 @@
+{
+  "judul": "Kenapa CAPTCHA menyuruh kita memilih gambar lampu merah?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "reCAPTCHA": "rikapca", "CAPTCHA": "kapca", "AI-nya": "ei ai nya", "AI": "ei ai", "Google": "gugel", "Street View": "strit viu", "Maps": "meps", "New York Times": "nyu york taims", "mouse": "maus", "cookie": "kuki", "browser": "brauser", "spam": "spem",
+    "Windows": "windos", "Enter": "enter", "password": "pasword", "zebra cross": "zebra kros", " R,": " er,", "99,8%": "sembilan puluh sembilan koma delapan persen", "2014": "dua ribu empat belas", "2024": "dua ribu dua puluh empat"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Pilih semua gambar yang ada lampu merahnya.",
+      "Eh, tiang yang ini dihitung tidak, ya?",
+      "Kenapa sih, kita harus membuktikan kalau kita bukan robot?",
+      "Dan kenapa gambarnya lampu merah terus? Yuk, kita bongkar." ] },
+    { "id": "penjaga", "judul": "Penjaga pintu", "kalimat": [
+      "Ujian kecil ini namanya CAPTCHA. Tugasnya membedakan manusia dan program komputer.",
+      "Soalnya, di internet banyak bot. Itu program yang bekerja otomatis, dan tidak pernah lelah.",
+      "Tanpa penjaga, satu bot bisa membuat ribuan akun palsu, atau membanjiri komentar dengan spam.",
+      "Jadi, dibuatlah ujian yang gampang untuk manusia, tapi susah untuk bot." ] },
+    { "id": "huruf", "judul": "Huruf penyok", "kalimat": [
+      "Dulu, ujiannya berupa huruf yang dibuat penyok dan dicoret-coret.",
+      "Mata kita masih bisa membacanya. Komputer zaman itu kebingungan.",
+      "Tapi AI terus belajar. Tahun 2014, Google mengumumkan AI bisa membaca huruf tersulit dengan ketepatan 99,8%.",
+      "Artinya, ujian huruf saja sudah tidak cukup." ] },
+    { "id": "koran", "judul": "Kerja diam-diam", "kalimat": [
+      "Uniknya, jawaban kamu waktu itu juga dipakai untuk hal lain. Layanannya bernama reCAPTCHA.",
+      "Kamu diberi dua kata. Kata pertama sudah ada kunci jawabannya. Itulah ujiannya.",
+      "Kata kedua diambil dari tulisan lama yang gagal dibaca komputer. Jawaban kamu membantu membacanya!",
+      "Dengan cara ini, arsip koran New York Times ikut diubah jadi teks digital." ] },
+    { "id": "lampu", "judul": "Kenapa lampu merah?", "kalimat": [
+      "Lalu, soalnya berganti jadi foto. Banyak yang berasal dari jalanan, hasil potret Google Street View.",
+      "Jadi, isinya ya benda di jalan. Ada lampu merah, zebra cross, bus, dan sepeda.",
+      "Setiap kali memilih, kamu ikut memberi tahu komputer. Ini lampu merah, yang itu bukan.",
+      "Banyak yang menduga datanya untuk mobil tanpa sopir. Google membantah, katanya untuk memperbaiki Google Maps." ] },
+    { "id": "gerak", "judul": "Gerakmu ikut dinilai", "kalimat": [
+      "Sekarang, AI juga sudah jago menebak gambar. Tahun 2024, AI buatan peneliti lolos semua ujian gambar yang dicoba.",
+      "Makanya, yang dinilai bukan cuma jawaban. Saat kamu mencentang kotak ini, gerak mouse kamu bisa ikut dilihat.",
+      "Jejak di browser kamu juga bisa diperiksa, misalnya cookie.",
+      "Kalau terlihat wajar, kamu langsung lolos. Kalau meragukan, keluarlah si lampu merah." ] },
+    { "id": "palsu", "judul": "Awas yang palsu", "kalimat": [
+      "Terakhir, hati-hati. Sekarang ada CAPTCHA palsu buatan penipu!",
+      "Cirinya, kamu disuruh menekan tombol Windows dan R, lalu menempelkan sesuatu, dan menekan Enter.",
+      "Jangan diikuti! Itu bisa memasang program pencuri password di komputer kamu.",
+      "CAPTCHA asli tidak akan menyuruh kamu menjalankan perintah. Langsung tutup saja halamannya." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, lampu merah itu ujian untuk kamu, sekaligus pelajaran untuk komputer.",
+      "Soal CAPTCHA apa yang paling bikin kamu kesal? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
