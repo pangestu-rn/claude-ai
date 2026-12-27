@@ -1,0 +1,30 @@
+JUDUL
+Kenapa Charger Cepat Bisa Mengisi HP Begitu Cepat?
+
+DESKRIPSI
+Charger lama butuh waktu lama, charger cepat sebentar saja sudah setengah penuh. Apa rahasianya? Video ini mengikuti perjalanan listrik naik bus: apa itu volt, ampere, dan watt, kenapa charger dan HP harus mengobrol dulu, apa yang terjadi di dalam HP, dan kenapa pengisian melambat setelah 80 persen. Di akhir ada tips supaya mengecas lebih cepat.
+
+0:00 Tinggal 5 persen!
+0:19 1. Bus listrik
+0:42 2. Kenalan dulu
+1:07 3. Dipecah di dalam HP
+1:31 4. Kencang di awal
+2:00 5. Musuhnya panas
+2:20 6. Biar makin cepat
+2:43 Ringkasan
+
+HP kamu butuh berapa menit untuk terisi setengah? Tulis di komentar, ya.
+
+Catatan: bus dan bioskop hanyalah gambaran, dan persentase di layar HP dalam video hanya contoh. Volt dan ampere di tiap charger berbeda-beda. Daftar tegangan dalam video mengikuti contoh USB Power Delivery; merek tertentu memakai cara sendiri. Angka iPhone 17 adalah perkiraan Apple dengan charger 40 watt atau lebih; hasilnya bisa berbeda menurut suhu dan pemakaian. Batas 80 persen juga bisa berbeda di tiap HP. Narasi dibuat dengan suara AI.
+Sumber: waktu isi cepat iPhone (Apple) https://support.apple.com/102574
+Cepat sampai 80 persen, lalu dipelankan (Apple) https://www.apple.com/batteries/why-lithium-ion
+HP memilih daya yang ditawarkan charger (Digital Citizen) https://www.digitalcitizen.life/usb-power-delivery-explained-how-devices-negotiate-charging-speeds/
+USB Power Delivery (USB-IF) https://www.usb.org/usb-charger-pd
+Chip yang membagi dua volt dan melipatgandakan ampere (Texas Instruments) https://ti.com/lit/pdf/slyt819
+Baterai yang dibagi dua (Android Authority) https://www.androidauthority.com/how-fast-charging-works-889780/
+Panas dan umur baterai (How-To Geek) https://www.howtogeek.com/786516/is-fast-charging-your-smartphone-bad-for-its-battery/
+Kabel, suhu, dan memakai HP saat mengecas (Samsung) https://www.samsung.com/uk/support/galaxy-battery/charging-tips/
+
+Dibuat oleh Pangestu Rahmat N
+
+#chargercepat #fastcharging #belajarIT
