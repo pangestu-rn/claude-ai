@@ -1,0 +1,26 @@
+JUDUL
+Apa yang Terjadi Saat Programmer Menekan Deploy?
+
+DESKRIPSI
+Satu tombol ditekan, lalu aplikasi yang dipakai banyak orang ikut berubah. Di baliknya ada perjalanan yang bikin deg-degan. Video ini mengikuti sebuah kode dari laptop programmer sampai ke HP kamu: dibungkus (build), diuji otomatis, dicoba di staging, dilepas pelan-pelan (canary release), lalu dipantau. Ada juga kisah nyata salah deploy yang merugikan perusahaan lebih dari 460 juta dolar, dan alasan di balik candaan "jangan deploy hari Jumat".
+
+0:00 Satu tombol, lalu apa?
+0:19 1. Deploy itu apa?
+0:42 2. Dibungkus dulu
+1:04 3. Ujian otomatis
+1:28 4. Gladi resik
+1:48 5. Dilepas pelan-pelan
+2:17 6. Kalau ternyata error?
+2:54 Ringkasan
+
+Kalau kamu programmer, berani deploy hari Jumat? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Urutan dan jumlah tahapnya berbeda di tiap tim, dan tidak semua tim memakai staging atau canary release. Angka lima persen hanya contoh. Aplikasi "Tokoku" di video ini juga hanya contoh. Narasi dibuat dengan suara AI.
+Sumber: tahap build, test, dan deploy (DEV Community) https://dev.to/devwares/what-is-a-cicd-pipeline-simple-explanation-for-beginners-2p07
+Canary release, asal namanya, dan rollback (Martin Fowler) https://www.martinfowler.com/bliki/CanaryRelease.html
+Kasus Knight Capital, 1 Agustus 2012 (SEC) https://www.sec.gov/news/press-release/2013-222
+Deploy hari Jumat (Built In) https://www.builtin.com/software-engineering-perspectives/friday-deploys
+
+Dibuat oleh Pangestu Rahmat N
+
+#programmer #softwareengineer #belajarIT
