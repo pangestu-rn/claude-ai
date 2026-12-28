@@ -1,0 +1,49 @@
+{
+  "judul": "Kenapa aplikasi selalu ada bug?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "HP": "ha pe", "bug": "bag", "Bug": "Bag", "programmernya": "programernya", "Programmer": "Programer", "update": "apdet", "Dijkstra": "Deikstra", "Harvard": "Harverd", "Mark II": "Mark tu", "Edison": "Edison",
+    "Mars Climate Orbiter": "Mars Klaimet Orbiter", "NASA": "nasa", "1947": "seribu sembilan ratus empat puluh tujuh", "1999": "seribu sembilan ratus sembilan puluh sembilan"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Aplikasi di HP kamu minta diperbarui lagi. Alasannya, perbaikan bug.",
+      "Minggu depan, ada lagi. Bulan depan, masih ada lagi.",
+      "Kok bug tidak habis-habis? Apakah programmernya ceroboh? Yuk, kita cari tahu." ] },
+    { "id": "serangga", "judul": "Bug itu apa?", "kalimat": [
+      "Bug adalah kesalahan yang bikin program berjalan tidak sesuai harapan. Misalnya, tombol ditekan, tapi tidak terjadi apa-apa.",
+      "Arti aslinya serangga. Dan tahun 1947, ada serangga sungguhan di dalam komputer!",
+      "Tim komputer Mark II di Harvard menemukan ngengat terjepit di mesinnya, lalu menempelnya di buku catatan.",
+      "Tapi, istilah bug sudah dipakai jauh sebelum itu. Thomas Edison juga pernah menyebutnya." ] },
+    { "id": "patuh", "judul": "Komputer terlalu patuh", "kalimat": [
+      "Sekarang, kenapa bug bisa muncul? Pertama, komputer mengikuti perintah apa adanya.",
+      "Bayangkan kamu menyuruh robot. Beli satu susu. Kalau ada telur, beli enam.",
+      "Robotnya pulang membawa enam susu. Katanya, telurnya ada, jadi aku beli enam.",
+      "Robotnya tidak salah. Perintahnya yang kurang jelas. Banyak bug lahir dari sini." ] },
+    { "id": "kombinasi", "judul": "Terlalu banyak kemungkinan", "kalimat": [
+      "Kedua, kemungkinannya terlalu banyak untuk dicoba semua.",
+      "Satu pengaturan, nyala atau mati, ada dua kemungkinan. Sepuluh pengaturan, sudah seribu lebih.",
+      "Dua puluh pengaturan? Lebih dari satu juta. Padahal, jenis HP dan jaringan setiap orang juga beda-beda.",
+      "Makanya, ilmuwan komputer Dijkstra pernah bilang, tes bisa menunjukkan adanya bug, tapi tidak bisa membuktikan bug sudah habis." ] },
+    { "id": "sambung", "judul": "Saling terhubung", "kalimat": [
+      "Ketiga, bagian-bagian aplikasi saling terhubung.",
+      "Tim memperbaiki halaman promo. Eh, yang rusak malah halaman bayar. Ini namanya regresi.",
+      "Fitur baru juga menambah kode baru. Artinya, ada tempat sembunyi baru untuk bug." ] },
+    { "id": "mars", "judul": "Salah kecil di Mars", "kalimat": [
+      "Kesalahannya bisa kecil, tapi akibatnya besar. Tahun 1999, wahana NASA bernama Mars Climate Orbiter hampir sampai di Mars.",
+      "Satu tim memakai satuan Inggris. Tim lain memakai satuan metrik. Angkanya tidak dikonversi.",
+      "Akibatnya, wahana itu terbang terlalu dekat ke Mars, lalu hilang.",
+      "Pemeriksaannya juga tidak menangkap kesalahan itu. Jadi, sekelas NASA pun bisa kena." ] },
+    { "id": "rilis", "judul": "Kok tetap dirilis?", "kalimat": [
+      "Kalau masih ada bug, kenapa aplikasinya tetap dirilis?",
+      "Karena kalau menunggu sempurna, aplikasinya tidak akan pernah keluar. Jadi, tim memilih mana yang paling gawat.",
+      "Uang hilang atau data bocor, perbaiki sekarang. Ikon miring sedikit, bisa antre dulu.",
+      "Kamu juga bisa membantu. Laporkan langkahnya, kirim tangkapan layar, dan sebutkan versi aplikasinya.",
+      "Terus, jangan malas update. Bisa jadi, bug yang bikin kamu kesal sudah diperbaiki." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, bug selalu ada karena perintahnya bisa keliru, kemungkinannya terlalu banyak, dan semuanya saling terhubung.",
+      "Programmer hebat bukan yang tidak pernah punya bug, tapi yang cepat menemukan dan memperbaikinya.",
+      "Bug paling aneh apa yang pernah kamu temui? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
