@@ -1,0 +1,31 @@
+JUDUL
+Apa Itu API? Dijelaskan Paling Gampang
+
+DESKRIPSI
+Aplikasi cuaca di HP kamu tidak punya satelit, tapi tahu besok hujan. Dari mana? Dia bertanya lewat API. Di video ini kita bongkar API sebagai loket tempat program saling meminta: cara permintaan dan jawabannya bekerja, apa itu JSON, kenapa ada API key, arti nomor 200, 404, 429, dan 500, sampai cara mencobanya sendiri tanpa menulis kode.
+
+0:00 Dari mana HP tahu besok hujan?
+0:18 1. Loket untuk aplikasi
+0:41 2. Minta, lalu dijawab
+1:09 3. Dalamnya disembunyikan
+1:30 4. Ada di mana-mana
+1:49 5. Ada kuncinya
+2:20 6. Kalau loketnya tutup
+2:48 7. Coba sendiri, yuk
+3:12 Ringkasan
+
+COBA SENDIRI
+Halaman data prakiraan cuaca BMKG: https://www.bmkg.go.id/data/prakiraan-cuaca
+Contoh alamat API (Kelurahan Kemayoran): https://www.bmkg.go.id/publik/cuaca/31.71.03.1001
+
+Aplikasi apa di HP-mu yang menurutmu paling banyak memakai API? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan dan berfokus pada API di web; ada juga API di dalam perangkat dan bahasa pemrograman. Suhu, cuaca, tagihan, ongkir, dan API key di video ini hanya contoh, dan isi JSON dipersingkat. Video ini tidak dibuat atau disponsori oleh BMKG maupun Google. Batas akses API bisa berubah, jadi cek halaman resminya. Narasi dibuat dengan suara AI.
+Sumber: data prakiraan cuaca terbuka, format JSON, batas 60 permintaan per menit per IP, dan kewajiban mencantumkan sumber (BMKG) https://www.bmkg.go.id/data/prakiraan-cuaca
+Pengertian API dan contohnya (MDN) https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Introduction
+Nomor jawaban HTTP (MDN) https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status
+Menjaga API key dan risiko tagihan (Google Cloud) https://docs.cloud.google.com/docs/authentication/api-keys-best-practices
+
+Dibuat oleh Pangestu Rahmat N
+
+#API #programming #belajarIT
