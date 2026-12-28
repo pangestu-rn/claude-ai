@@ -1,0 +1,50 @@
+{
+  "judul": "Bagaimana AI bisa menulis kode?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "AI": "ei ai", "HP": "ha pe", "deadline": "dedlain", "file": "fail", "File": "Fail", "error-nya": "erornya", "keyboard": "kibord", "programmer": "programer", "Programmer": "Programer", "Veracode": "verakod",
+    "50 ribu": "lima puluh ribu", "45 ribu": "empat puluh lima ribu", "49.990": "empat puluh sembilan ribu sembilan ratus sembilan puluh", "10 persen": "sepuluh persen", "150 persen": "seratus lima puluh persen", "45 persen": "empat puluh lima persen", "2025": "dua ribu dua puluh lima"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Kamu ketik: buatkan fungsi harga diskon. Beberapa detik kemudian, kodenya jadi.",
+      "Padahal, AI tidak pernah kuliah, dan tidak pernah begadang mengejar deadline.",
+      "Kok bisa dia menulis kode? Yuk, kita bongkar." ] },
+    { "id": "belajar", "judul": "Belajar dari kode", "kalimat": [
+      "Kode itu sebenarnya teks biasa, tapi aturannya sangat ketat.",
+      "AI dilatih membaca teks dan kode dalam jumlah yang sangat besar.",
+      "Dari situ, dia menangkap polanya. Kurung yang dibuka harus ditutup. Setelah kata if, ada syarat.",
+      "Jadi, biasanya dia tidak menyalin satu file utuh. Dia menyusun kode dari pola yang sudah dipelajari." ] },
+    { "id": "token", "judul": "Sepotong demi sepotong", "kalimat": [
+      "Saat menulis, AI tidak langsung mengeluarkan satu program penuh.",
+      "Dia memilih satu potongan kecil, namanya token. Lalu potongan berikutnya, dan seterusnya.",
+      "Contohnya, harga dikurangi, lalu apa? Di sini, yang paling cocok adalah diskon.",
+      "Mirip saran kata di keyboard HP kamu, tapi jauh lebih canggih." ] },
+    { "id": "konteks", "judul": "Melihat isi proyek", "kalimat": [
+      "Tapi, tebakannya baru bagus kalau dia tahu isi proyek kamu.",
+      "Jadi, alat AI mengirimkan permintaan kamu, file yang terbuka, dan file lain yang berhubungan.",
+      "Semua bahan itu disebut konteks. Ibaratnya, meja kerja si AI.",
+      "Tapi, mejanya ada batasnya. File yang tidak ditaruh di meja, tidak ikut dia lihat." ] },
+    { "id": "agen", "judul": "Coba, gagal, perbaiki", "kalimat": [
+      "Sekarang, ada agen koding. Dia bukan cuma menulis, tapi juga menjalankan kodenya.",
+      "Misalnya, belanja 50 ribu, diskon 10 persen. Hasilnya harus 45 ribu.",
+      "Percobaan pertama, hasilnya malah 49.990. Tesnya merah.",
+      "Dia membaca hasil tesnya, memperbaiki rumusnya, lalu mencoba lagi. Nah, sekarang hijau.",
+      "Rencanakan, kerjakan, periksa, ulangi. Begitulah cara kerjanya." ] },
+    { "id": "batas", "judul": "Programmer masih perlu?", "kalimat": [
+      "Kalau begitu, programmer tidak dibutuhkan lagi? Tunggu dulu.",
+      "Coba masukkan diskon 150 persen. Harganya jadi minus, tokonya malah membayar pembeli!",
+      "Tesnya tetap hijau, karena tidak ada yang meminta kasus itu diperiksa.",
+      "Keamanan juga begitu. Di pengujian Veracode tahun 2025, kode buatan AI punya celah di 45 persen kasus." ] },
+    { "id": "tips", "judul": "Pakai AI dengan benar", "kalimat": [
+      "Pertama, minta dengan jelas. Sebutkan masukan, hasil, dan batasannya.",
+      "Kedua, kerjakan sedikit demi sedikit, supaya gampang diperiksa.",
+      "Ketiga, minta dibuatkan tes, termasuk untuk kasus yang aneh.",
+      "Keempat, baca kodenya. Kalau belum paham, minta dijelaskan dulu, baru dipakai." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, AI menulis kode dari pola, sepotong demi sepotong, lalu memeriksa hasilnya.",
+      "Dia yang mengetik cepat. Kamu yang menentukan arahnya.",
+      "Kalau punya asisten AI, aplikasi apa yang mau kamu buat? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
