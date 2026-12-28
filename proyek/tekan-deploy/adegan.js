@@ -255,7 +255,7 @@ function penutup(K) {
     const n = Math.max(0, w.findLastIndex((q) => t >= q)), q = maju(t, w[n], 0.45), dari = tempat(Math.max(0, n - 1)), ke = tempat(n), naik = ([x, y]) => [x + 0.75, y + 0.36, 0.1];
     if (t < s2) { const p = lompat(naik(dari), naik(ke), 0.5, n ? q : 1); taruh(P, p, 0.68 * hadir(t, w[0], s1)); P.userData.atur(t, { lihat: [0.3, 0.2] }); }
     else { taruh(P, [1.7, 0.8 + Math.abs(Math.sin(t * 5)) * 0.3, 1.0], 1.45 * hadir(t, s2)); P.userData.atur(t, {}); }
-    taruh(B, [0.3, 2.4, 0.2], 1.15 * hadir(t, s1 + 0.1, s2)); B.userData.atur(t, tekanan(t, K.W(1, 'Jumat') + 0.4)); taruh(F, [3.7, 2.7, 0.2], 1.2 * hadir(t, K.W(1, 'hari') - 0.1, s2)); F.rotation.z = goyang(t, 1, 0.04);
+    taruh(B, t < s1 ? [1.6, 2.4, 0.2] : [0.3, 2.4, 0.2], 1.15 * (t < s1 ? hadir(t, K.mulai + 0.2, w[0] + 0.05) : hadir(t, s1 + 0.1, s2))); B.userData.atur(t, tekanan(t, K.W(1, 'Jumat') + 0.4) + tekanan(t, K.W(0, 'deploy'))); taruh(F, [3.7, 2.7, 0.2], 1.2 * hadir(t, K.W(1, 'hari') - 0.1, s2)); F.rotation.z = goyang(t, 1, 0.04);
     H.forEach((o, i) => { const x = [-0.75, 0.3, 3.2, 4.25, 5.3][i]; taruh(o, [x, 1.75 + Math.abs(Math.sin(t * 5 + i)) * 0.25, 0.3], 1.1 * hadir(t, s2 + 0.1 + i * 0.08)); o.userData.atur(t + i, { gelap: 1 }); });
     kam(c, kunci(t, [[K.mulai, [0, 3.1, 13]], [s1, [0, 3, 12.3]], [K.selesai, [0, 3, 12]]]));
     O.lencana('Satu tombol, lima tahap', LX, LY, hadir(t, K.S(0) + 0.4, s1 - 0.1)); O.lencana('Berani deploy hari Jumat?', LX, LY, hadir(t, s1 + 0.3, s2 - 0.1));
