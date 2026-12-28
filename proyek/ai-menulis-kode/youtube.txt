@@ -1,0 +1,25 @@
+JUDUL
+Bagaimana AI Bisa Menulis Kode?
+
+DESKRIPSI
+Kamu ketik satu kalimat, dan beberapa detik kemudian kodenya jadi. Kok bisa? Video ini menjelaskan cara AI belajar pola dari kode, menulis sepotong demi sepotong (token), memakai isi proyek sebagai konteks, lalu bekerja sebagai agen: menulis, menjalankan tes, dan memperbaiki kesalahannya. Contohnya satu fungsi harga diskon, dari versi yang salah sampai lulus tes. Di akhir ada empat cara memakai AI untuk koding dengan benar.
+
+0:00 Kok AI bisa menulis kode?
+0:17 1. Belajar dari kode
+0:41 2. Sepotong demi sepotong
+1:04 3. Melihat isi proyek
+1:27 4. Coba, gagal, perbaiki
+1:59 5. Programmer masih perlu?
+2:26 6. Pakai AI dengan benar
+2:47 Ringkasan
+
+Kalau punya asisten AI, aplikasi apa yang mau kamu buat? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Token tidak selalu satu kata utuh, dan persentase tebakan di bab 2 hanya ilustrasi. Bahan yang dikirim sebagai konteks berbeda di tiap alat. AI biasanya menyusun kode baru, tapi kadang bisa menghasilkan potongan yang mirip dengan kode yang sudah ada. Angka 45% berasal dari pengujian Veracode tahun 2025 dan tidak berarti 45% dari semua kode buatan AI. Narasi dibuat dengan suara AI.
+Sumber: data latih, konteks, dan file yang terbuka (GitHub) https://github.blog/ai-and-ml/generative-ai/how-github-copilot-is-getting-better-at-understanding-your-code/
+Cara kerja agen: rencanakan, kerjakan, periksa, ulangi (Addy Osmani) https://addyosmani.com/agentic-engineering/plan-act-observe/
+Celah keamanan di 45% kasus uji (Help Net Security, tentang laporan Veracode 2025) https://www.helpnetsecurity.com/2025/08/07/create-ai-code-security-risks/
+
+Dibuat oleh Pangestu Rahmat N
+
+#AI #programming #softwareengineering
