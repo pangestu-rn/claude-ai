@@ -1,0 +1,54 @@
+{
+  "judul": "Sehari jadi software engineer",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "AI": "ei ai", "software engineer": "softwer enjinir", "programmer": "programer", "developer": "developer", "Microsoft": "Maikrosof", "Stack Overflow": "Stek Overflow", "standup": "stendap", "code review": "kod rivyu", "chat": "cet", "coding": "koding", "bug": "bag",
+    "2024": "dua ribu dua puluh empat", "2026": "dua ribu dua puluh enam", "73 persen": "tujuh puluh tiga persen", "86": "delapan puluh enam", "10 sampai 15": "sepuluh sampai lima belas", "484": "empat ratus delapan puluh empat", "11 persen": "sebelas persen", "12 persen": "dua belas persen"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Kerja seharian, hasilnya cuma enam baris kode.",
+      "Malas? Bukan. Buat software engineer, hari seperti ini wajar.",
+      "Yuk, hari ini kamu yang jadi software engineer, dari pagi sampai sore." ] },
+    { "id": "pagi", "judul": "Pilih tugas dulu", "kalimat": [
+      "Jam sembilan pagi. Laptop sudah dibuka, tapi kamu belum menulis kode.",
+      "Kamu lihat papan tugas dulu. Ada satu laporan gawat: pembeli kena tagihan dua kali.",
+      "Lalu ada standup, rapat singkat bareng tim. Kemarin mengerjakan apa? Hari ini apa? Ada hambatan?",
+      "Cukup sebentar, yang penting semua tahu siapa mengerjakan apa." ] },
+    { "id": "detektif", "judul": "Jadi detektif", "kalimat": [
+      "Sekarang, cari penyebabnya. Kamu membaca kode lama, yang ditulis orang lain.",
+      "Lalu kamu coba sendiri di aplikasi uji. Tekan bayar sekali, aman. Tekan dua kali dengan cepat, nah, tagihannya jadi dua!",
+      "Ternyata, saat internet lambat, tombol bayarnya masih bisa ditekan lagi.",
+      "Ketemu! Tapi lihat, sudah hampir siang, dan kode barumu masih nol baris." ] },
+    { "id": "kode", "judul": "Baru menulis kode", "kalimat": [
+      "Idenya begini. Setiap pesanan punya nomor unik, dan nomor itu dikunci sebelum ditagih.",
+      "Kalau pesanan dengan nomor yang sama datang lagi, server tidak menagih dua kali.",
+      "AI bisa bantu membuat drafnya. Di survei Stack Overflow 2026, 73 persen pengguna alat coding AI memakainya setiap hari.",
+      "Tapi, tetap kamu yang membaca dan mengujinya. Ini urusan uang orang." ] },
+    { "id": "gangguan", "judul": "Rapat dan gangguan", "kalimat": [
+      "Habis makan siang, ada rapat. Lalu chat masuk. Lalu ada yang datang, tanya sebentar, dong.",
+      "Sebentar buat dia, belum tentu buat kamu. Penelitian pada 86 programmer menemukan, setelah terganggu, butuh 10 sampai 15 menit untuk mulai mengubah kode lagi.",
+      "Rasanya seperti menyusun menara kartu. Kesenggol sedikit, susun lagi dari bawah.",
+      "Makanya, ada yang sengaja memasang jam fokus di kalendernya." ] },
+    { "id": "periksa", "judul": "Diperiksa teman", "kalimat": [
+      "Kodenya jadi, tapi jangan dipakai dulu. Teman satu tim memeriksanya. Namanya code review.",
+      "Temanmu bertanya, kalau pembayaran pertama gagal, apakah pembeli bisa mencoba lagi?",
+      "Waduh, betul juga. Nomornya masih terkunci! Kamu tambah dua baris, lalu disetujui.",
+      "Ditanya begitu bukan berarti kamu bodoh. Justru begitu cara tim saling menjaga." ] },
+    { "id": "hitung", "judul": "Kapan menulis kodenya?", "kalimat": [
+      "Sore hari, perbaikannya dirilis. Satu pesanan, satu tagihan. Sekarang, ke mana saja waktunya?",
+      "Di survei terhadap 484 developer Microsoft tahun 2024, menulis kode hanya sekitar 11 persen dari minggu kerja.",
+      "Rapat dan komunikasi malah sedikit lebih banyak, sekitar 12 persen.",
+      "Sisanya terbagi ke banyak hal, seperti mencari bug, merancang, dan memeriksa kode.",
+      "Tapi ini satu perusahaan saja. Di kantor lain, pembagiannya bisa beda." ] },
+    { "id": "cocok", "judul": "Cocok buat kamu?", "kalimat": [
+      "Jadi, kerjaan ini cocok buat kamu? Coba jawab tiga pertanyaan.",
+      "Kamu penasaran kalau ada yang rusak? Kamu berani bertanya? Kamu sabar mencoba berkali-kali?",
+      "Kalau iya, itu modal yang bagus. Bahasa pemrogramannya bisa dipelajari sambil jalan." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, enam baris tadi hasil dari membaca, mencoba, bertanya, dan diperiksa.",
+      "Yang dicari bukan kode yang banyak, tapi masalah yang selesai.",
+      "Kamu paling suka bagian mana? Jadi detektif, menulis kode, atau rapat? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
