@@ -1,0 +1,48 @@
+{
+  "judul": "Kenapa noise cancelling bisa bikin suara hilang?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "noise cancelling": "nois kenseling", "Noise cancelling": "Nois kenseling", "earphone": "irfon", "Earphone": "Irfon", "chip": "cip", "Chip": "Cip", "speaker": "spiker", "ENC": "e en ce", "ANC": "a en ce", "AC": "a se"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Bayangkan kamu naik kereta. Mesinnya menderu, berisik sekali!",
+      "Lalu, kamu nyalakan noise cancelling di earphone. Sst, langsung sunyi.",
+      "Padahal, keretanya masih ada, dan mesinnya masih menderu. Suaranya pergi ke mana?",
+      "Ternyata, suara itu dilawan dengan suara juga. Yuk, kita bongkar." ] },
+    { "id": "gelombang", "judul": "Suara itu gelombang", "kalimat": [
+      "Suara itu getaran di udara, yang merambat seperti gelombang.",
+      "Saat naik, udaranya merapat. Saat turun, udaranya merenggang.",
+      "Begitu sampai di kuping, gendang telinga ikut bergetar. Itulah yang kamu dengar.",
+      "Makin besar gelombangnya, makin keras suaranya. Kalau datar? Berarti, sunyi." ] },
+    { "id": "lawan", "judul": "Gelombang lawan", "kalimat": [
+      "Sekarang, kita buat gelombang kedua yang persis terbalik.",
+      "Saat yang satu naik, yang satu lagi turun.",
+      "Begitu keduanya bertemu, mereka saling menghapus. Hasilnya, hampir datar.",
+      "Mirip hitungan. Satu ditambah minus satu, sama dengan nol." ] },
+    { "id": "dalam", "judul": "Di dalam earphone", "kalimat": [
+      "Di earphone kamu, ada mikrofon kecil yang mendengarkan bising dari luar.",
+      "Chip di dalamnya langsung membuat gelombang lawan.",
+      "Lalu, speaker memutar gelombang lawan itu, bersama lagu kamu. Bisingnya terhapus, lagunya tetap ada.",
+      "Semuanya harus cepat sekali. Telat sedikit saja, gelombangnya tidak pas lagi." ] },
+    { "id": "lolos", "judul": "Kok suara orang lolos?", "kalimat": [
+      "Dengung mesin itu nadanya rendah, dan polanya sama terus. Jadi, gampang dilawan.",
+      "Suara orang ngobrol berubah-ubah terus, jadi lebih susah dilawan.",
+      "Suara mendadak, seperti piring jatuh, juga sering lolos.",
+      "Makanya, karet earphone tetap penting. Karet yang rapat ikut menahan suara dari luar." ] },
+    { "id": "beda", "judul": "ANC atau ENC?", "kalimat": [
+      "Mau beli earphone? Baca dulu tulisan di kotaknya.",
+      "ANC meredam bising di kuping kamu. Jadi, kamu yang merasa lebih sunyi.",
+      "Kalau ENC, biasanya untuk telepon. Suara kamu dibersihkan, supaya lawan bicara mendengar lebih jelas.",
+      "Jadi, kalau yang kamu cari kuping yang tenang, pilih yang ada ANC." ] },
+    { "id": "tips", "judul": "Biar makin sunyi", "kalimat": [
+      "Pertama, pilih ukuran karet yang pas. Kalau longgar, bisingnya bocor masuk.",
+      "Kedua, bersihkan lubang mikrofonnya dengan kain kering yang lembut.",
+      "Ketiga, matikan saat jalan kaki di dekat jalan raya. Kamu perlu mendengar klakson.",
+      "Atau, pakai mode transparan, kalau ada. Suara dari luar malah diteruskan ke kuping kamu." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, suaranya tidak pergi ke mana-mana. Suaranya dilawan dengan gelombang yang terbalik.",
+      "Kalau bisa, suara apa yang paling ingin kamu hilangkan? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}

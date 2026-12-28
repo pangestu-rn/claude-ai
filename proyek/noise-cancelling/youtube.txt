@@ -1,0 +1,28 @@
+JUDUL
+Kenapa Noise Cancelling Bisa Bikin Suara Hilang?
+
+DESKRIPSI
+Kereta masih menderu, tapi begitu noise cancelling menyala, kuping kamu langsung sunyi. Suaranya pergi ke mana? Video ini menjelaskan suara sebagai gelombang, gelombang lawan yang persis terbalik, cara kerja mikrofon, chip, dan speaker di dalam earphone, kenapa suara orang masih lolos, dan beda ANC dengan ENC. Di akhir ada tips supaya earphone kamu makin sunyi.
+
+0:00 Suaranya pergi ke mana?
+0:22 1. Suara itu gelombang
+0:43 2. Gelombang lawan
+1:00 3. Di dalam earphone
+1:22 4. Kok suara orang lolos?
+1:43 5. ANC atau ENC?
+2:06 6. Biar makin sunyi
+2:30 Ringkasan
+
+Kalau bisa, suara apa yang paling ingin kamu hilangkan? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Di dunia nyata, bising berkurang banyak, tapi tidak hilang total. Hasilnya berbeda di tiap earphone. Tidak semua earphone punya ANC atau mode transparan, dan arti tulisan ENC di kotak bisa berbeda di tiap merek, jadi baca juga penjelasan produknya. Narasi dibuat dengan suara AI.
+Sumber: gelombang suara dan fase terbalik (Splice) https://splice.com/blog/how-does-noise-cancelling-work/
+Bising rendah yang terus sama, dan suara orang (Explain that Stuff) https://explainthatstuff.com/noisecancellingheadphones.html
+Suara mendadak dan rapatnya penutup kuping (Sonos) https://www.sonos.com/en-us/blog/how-does-noise-canceling-work
+Beda ANC dan ENC (SlashGear) https://www.slashgear.com/1988625/anc-vs-enc-noise-cancellation-pros-cons
+Ukuran karet dan membersihkan mikrofon (Fairphone) https://support.fairphone.com/hc/en-us/articles/33914529746450-How-to-troubleshoot-Active-Noise-Cancellation-on-Fairbuds-and-Fairbuds-XL
+Mode transparan dan keselamatan di jalan (TechRadar) https://www.techradar.com/audio/headphones/what-is-transparency-mode
+
+Dibuat oleh Pangestu Rahmat N
+
+#noisecancelling #earphone #belajarIT
