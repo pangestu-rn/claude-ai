@@ -1,0 +1,27 @@
+JUDUL
+Apakah AI Akan Menggantikan Programmer? Ini Datanya
+
+DESKRIPSI
+Kamu lagi belajar coding, lalu ada yang bilang percuma, nanti juga diganti AI. Benarkah begitu? Video ini melihat datanya: lowongan yang naik lagi, pintu pemula yang menyempit, tugas yang berubah, dan bekal yang perlu disiapkan kalau kamu baru mulai.
+
+0:00 Percuma belajar coding?
+0:18 1. Bukan yang pertama
+0:46 2. Lowongannya naik lagi
+1:13 3. Pintu pemula menyempit
+1:49 4. Yang berubah tugasnya
+2:21 5. Fakta atau perkiraan?
+2:47 6. Kalau kamu baru mulai
+3:16 Ringkasan
+
+Menurut kamu, programmer masih jadi pekerjaan impian? Tulis di komentar, ya.
+
+Catatan: semua angka berasal dari Amerika dan dicek pada 28 Desember 2026, jadi bisa berubah dan bisa berbeda dengan Indonesia. Angka Stanford mencakup semua bidang yang banyak tersentuh AI, bukan programmer saja, dan belum membuktikan bahwa AI penyebabnya. Angka sampai 2035 adalah perkiraan. Tips untuk pemula adalah saran pembuat video. Narasi dibuat dengan suara AI.
+Sumber: lowongan software, posisi senior (Indeed Hiring Lab, 8 Juli 2026) https://hiringlab.indeed.com/2026/07/08/ai-and-job-postings-from-destruction-to-creation/
+Pekerja umur 22 sampai 25 (Stanford Digital Economy Lab, 12 Agustus 2026) https://digitaleconomy.stanford.edu/news/canariesaug26/
+Perkiraan 2025 sampai 2035 (BLS), perancang software, termasuk penguji https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm
+Perkiraan 2025 sampai 2035 (BLS), penulis kode https://www.bls.gov/ooh/computer-and-information-technology/computer-programmers.htm
+Sejarah Fortran (IBM) https://www.ibm.com/history/fortran
+
+Dibuat oleh Pangestu Rahmat N
+
+#programmer #belajarcoding #AI
