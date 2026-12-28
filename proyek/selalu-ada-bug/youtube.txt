@@ -1,0 +1,26 @@
+JUDUL
+Kenapa Aplikasi Selalu Ada Bug?
+
+DESKRIPSI
+Aplikasi di HP kamu diperbarui terus, dan alasannya selalu sama: perbaikan bug. Kok tidak habis-habis? Apakah programmernya ceroboh? Video ini menjelaskan tiga sebab bug selalu muncul, dari robot yang pulang membawa enam susu sampai sepuluh pengaturan yang punya seribu lebih kemungkinan. Ada juga kisah ngengat di dalam komputer tahun 1947, dan wahana NASA yang hilang di Mars karena salah satuan.
+
+0:00 Bug lagi, bug lagi
+0:17 1. Bug itu apa?
+0:49 2. Komputer terlalu patuh
+1:13 3. Terlalu banyak kemungkinan
+1:42 4. Saling terhubung
+1:59 5. Salah kecil di Mars
+2:29 6. Kok tetap dirilis?
+3:01 Ringkasan
+
+Bug paling aneh apa yang pernah kamu temui? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Penyebab bug di dunia nyata lebih beragam dari tiga ini. Cerita robot dan susu adalah lelucon lama di kalangan programmer. Angka 100 pound-force dan 445 newton hanya contoh konversi, bukan angka dari misinya. Kartu "Pemeriksaan" di bagian Mars juga hanya ilustrasi. Aplikasi "Tokoku" di video ini hanya contoh. Narasi dibuat dengan suara AI.
+Sumber: ngengat di komputer Mark II, 1947, dan istilah bug di masa Edison (Smithsonian) https://www.si.edu/object/log-book-computer-bug:nmah_334663
+Penyebab hilangnya Mars Climate Orbiter (NASA JPL) https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/
+Mars Climate Orbiter (NASA) https://science.nasa.gov/mission/mars-climate-orbiter
+Kutipan Dijkstra tentang tes dan bug https://buttondown.com/hillelwayne/archive/testing-can-show-the-presence-of-bugs-but-not-the
+
+Dibuat oleh Pangestu Rahmat N
+
+#programmer #softwareengineer #belajarIT
