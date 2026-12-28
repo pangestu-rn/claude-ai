@@ -1,0 +1,25 @@
+JUDUL
+Apa Itu AI Agent? Bukan Sekadar Chatbot
+
+DESKRIPSI
+Kamu minta dua AI mencarikan kado ulang tahun Ibu. Yang satu memberi daftar ide, yang satu lagi mencari barangnya, membandingkan harga, lalu menyiapkan pesanannya. Yang kedua itu disebut AI agent. Video ini menjelaskan isi di dalamnya, cara kerjanya yang berputar sampai beres, bedanya dengan otomatisasi biasa, dan cara memakainya dengan aman.
+
+0:00 Dua AI, satu kado
+0:20 1. Chatbot dan agent
+0:47 2. Otak, alat, catatan
+1:13 3. Berputar sampai beres
+1:42 4. Bukan sekadar otomatis
+2:07 5. Kalau salah langkah
+2:38 6. Pakai agent dengan aman
+3:03 Ringkasan
+
+Kalau punya satu agent, tugas apa yang mau kamu titipkan? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan, dan definisi AI agent bisa sedikit berbeda di tiap perusahaan. Toko, harga, dan tampilan izin di video ini hanya contoh. Batas uang dan izin sebaiknya diatur di aplikasinya, bukan hanya ditulis di perintah. Narasi dibuat dengan suara AI.
+Sumber: pengertian agent, putaran kerja, dan batas langkah (Anthropic) https://www.anthropic.com/research/building-effective-agents
+Agent koding Replit menghapus database, Juli 2025 (Fortune) https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/
+Akses seperlunya, minta izin, dan prompt injection (OWASP) https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html
+
+Dibuat oleh Pangestu Rahmat N
+
+#AIagent #belajarAI #belajarIT
