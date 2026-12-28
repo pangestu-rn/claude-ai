@@ -1,0 +1,51 @@
+{
+  "judul": "Apa yang terjadi saat programmer menekan deploy?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "deploy": "diploi", "Deploy": "Diploi", "pipeline": "paiplain", "build": "bild", "staging": "steijing", "Staging": "Steijing", "production": "prodaksyen",
+    "canary release": "keneri rilis", "rollback": "rolbek", "error": "eror", "Knight Capital": "Nait Kepital", "file": "fail", "programmer": "programer", "Programmer": "Programer",
+    "laptopnya": "leptopnya", "HP": "ha pe", "2012": "dua ribu dua belas", "45": "empat puluh lima", "460": "empat ratus enam puluh"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Seorang programmer menekan satu tombol. Deploy!",
+      "Beberapa menit kemudian, aplikasi yang dipakai banyak orang ikut berubah.",
+      "Kelihatannya gampang. Padahal, di balik tombol itu, ada perjalanan yang bikin deg-degan.",
+      "Yuk, kita ikuti kodenya." ] },
+    { "id": "apa", "judul": "Deploy itu apa?", "kalimat": [
+      "Programmer menulis kode di laptopnya sendiri. Jadi, baru dia yang bisa melihat hasilnya.",
+      "Misalnya, dia baru saja membuat mode gelap untuk sebuah aplikasi.",
+      "Deploy artinya memasang kode itu ke server, supaya bisa dipakai semua orang.",
+      "Mirip restoran. Resep barunya sudah jadi, sekarang waktunya masuk ke menu." ] },
+    { "id": "bungkus", "judul": "Dibungkus dulu", "kalimat": [
+      "Begitu tombolnya ditekan, rangkaian mesin otomatis mulai bekerja. Namanya pipeline.",
+      "Pertama, kodenya dibungkus. Tahap ini disebut build.",
+      "Banyak file kode digabung dengan bahan lain yang dibutuhkan, jadi satu paket yang siap jalan.",
+      "Paketnya diberi nomor versi. Jadi, kalau ada masalah, gampang dilacak." ] },
+    { "id": "ujian", "judul": "Ujian otomatis", "kalimat": [
+      "Sebelum berangkat, paketnya harus lulus ujian dulu.",
+      "Komputer mengeceknya satu per satu. Bisa masuk akun? Bisa bayar? Tombolnya jalan?",
+      "Kalau ada yang gagal, pipeline berhenti. Kodenya kembali ke programmer untuk diperbaiki.",
+      "Kedengarannya galak, tapi bagus. Lebih baik ketahuan di sini, daripada di HP kamu." ] },
+    { "id": "gladi", "judul": "Gladi resik", "kalimat": [
+      "Sudah lulus ujian? Belum tentu langsung tampil. Banyak tim punya tempat latihan, namanya staging.",
+      "Staging itu tiruan dari aplikasi asli. Pengguna biasa tidak masuk ke sini.",
+      "Di sini, tim mencoba fiturnya seperti pengguna sungguhan. Mirip gladi resik sebelum konser." ] },
+    { "id": "lepas", "judul": "Dilepas pelan-pelan", "kalimat": [
+      "Sekarang, saatnya masuk ke server asli. Namanya production.",
+      "Tapi, tidak harus langsung ke semua orang. Bisa mulai dari sebagian kecil, misalnya lima persen.",
+      "Kalau aman, naik jadi separuh, lalu semuanya.",
+      "Cara ini disebut canary release. Namanya dari burung kenari, yang dulu dibawa penambang sebagai tanda bahaya gas beracun.",
+      "Makanya, temanmu kadang dapat fitur baru lebih dulu daripada kamu." ] },
+    { "id": "gagal", "judul": "Kalau ternyata error?", "kalimat": [
+      "Setelah deploy, tim memantau grafik. Apakah error naik? Apakah aplikasinya jadi lambat?",
+      "Kalau ada yang aneh, tekan rollback. Aplikasinya kembali ke versi lama.",
+      "Kenapa serius sekali? Tahun 2012, perusahaan saham Knight Capital salah memasang kode baru.",
+      "Dalam 45 menit, sistemnya mengirim jutaan pesanan yang keliru. Ruginya lebih dari 460 juta dolar.",
+      "Makanya, ada candaan di antara programmer. Jangan deploy hari Jumat. Kalau rusak, akhir pekannya hilang." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, satu tombol deploy menjalankan banyak langkah. Dibungkus, diuji, dicoba, dilepas pelan-pelan, lalu dipantau.",
+      "Kalau kamu programmer, berani deploy hari Jumat? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
