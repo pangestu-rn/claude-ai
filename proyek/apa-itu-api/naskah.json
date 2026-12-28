@@ -1,0 +1,54 @@
+{
+  "judul": "Apa itu API?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "API key": "ei pi ai ki", "API": "ei pi ai", "AI": "ei ai", "BMKG": "be em ka ge", "JSON": "jeison", "HP": "ha pe", "Google": "gugel", "online": "onlain", "browser": "brauser",
+    "application programming interface": "eplikeisyen programing interfeis", "server": "server",
+    "200": "dua ratus", "404": "empat kosong empat", "429": "empat dua sembilan", "500": "lima ratus", "31": "tiga puluh satu", "60": "enam puluh"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Aplikasi cuaca di HP kamu bilang, besok hujan.",
+      "Padahal, HP-mu tidak punya satelit, dan tidak pernah mengukur awan. Lalu, dia tahu dari mana?",
+      "Dia bertanya lewat API. Bukan api yang panas, ya. Yuk, kita bongkar." ] },
+    { "id": "loket", "judul": "Loket untuk aplikasi", "kalimat": [
+      "API itu singkatan dari application programming interface.",
+      "Gampangnya, API adalah loket resmi, tempat satu program meminta sesuatu ke program lain.",
+      "Kamu memakai aplikasi lewat tombol dan layar. Sesama program, lewat API.",
+      "Di loket itu ada aturannya. Apa yang boleh diminta, dan bagaimana cara memintanya." ] },
+    { "id": "minta", "judul": "Minta, lalu dijawab", "kalimat": [
+      "Contohnya, BMKG punya API prakiraan cuaca yang terbuka untuk umum.",
+      "Aplikasi mengirim permintaan. Tolong, prakiraan cuaca untuk kelurahan ini.",
+      "Jawabannya bukan gambar awan, tapi teks yang tersusun rapi. Format yang sering dipakai namanya JSON.",
+      "Isinya, misalnya, suhu 31 derajat, hujan ringan. Aplikasinya yang mengubah itu jadi tampilan cantik." ] },
+    { "id": "dalam", "judul": "Dalamnya disembunyikan", "kalimat": [
+      "Aplikasi tidak perlu tahu serumit apa mesin di belakang loket.",
+      "Pemiliknya bahkan boleh mengganti mesinnya. Selama aturan loketnya tetap sama, aplikasi tetap jalan.",
+      "Satu loket juga bisa melayani banyak aplikasi sekaligus.",
+      "Makanya, programmer tidak harus membuat semuanya dari nol." ] },
+    { "id": "mana", "judul": "Ada di mana-mana", "kalimat": [
+      "Peta di aplikasi ojek? Bisa lewat API.",
+      "Tombol masuk dengan akun Google? API. Cek ongkir di toko online? Biasanya API juga.",
+      "Banyak aplikasi AI pun begitu. Pertanyaanmu dikirim lewat API ke model AI milik perusahaan lain." ] },
+    { "id": "kunci", "judul": "Ada kuncinya", "kalimat": [
+      "Tidak semua loket terbuka bebas. Banyak yang meminta API key, semacam kartu pengenal.",
+      "Dari situ, pemilik loket tahu siapa yang meminta, seberapa banyak, dan berapa tagihannya.",
+      "Loket yang gratis pun ada batasnya. API cuaca BMKG tadi, misalnya, 60 permintaan per menit.",
+      "Kalau API key kamu bocor, orang lain bisa memakainya, dan tagihannya bisa masuk ke kamu. Jadi, jangan ditaruh di kode yang publik." ] },
+    { "id": "rusak", "judul": "Kalau loketnya tutup", "kalimat": [
+      "Karena bergantung pada loket lain, aplikasi bisa ikut bermasalah.",
+      "Jawaban API di web biasanya punya nomor. 200 artinya berhasil. 404, yang diminta tidak ditemukan.",
+      "429, kamu terlalu sering meminta. Dan 500, ada masalah di server.",
+      "Aplikasi yang baik sudah siap. Misalnya, menampilkan data terakhir, bukan layar kosong." ] },
+    { "id": "coba", "judul": "Coba sendiri, yuk", "kalimat": [
+      "Kamu bisa melihat API tanpa menulis kode.",
+      "Buka halaman data prakiraan cuaca di situs BMKG, lalu buka contoh alamat API-nya di browser.",
+      "Yang muncul teks JSON. Cari bagian suhu dan cuacanya.",
+      "Kalau mau lanjut, minta AI membantumu membuat halaman cuaca kecil. Jangan lupa, cantumkan BMKG sebagai sumbernya." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, API itu loket, tempat program saling meminta dan menjawab.",
+      "Kamu jarang melihatnya, tapi hampir pasti kamu memakainya setiap hari.",
+      "Aplikasi apa di HP-mu yang menurutmu paling banyak memakai API? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
