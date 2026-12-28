@@ -1,0 +1,53 @@
+{
+  "judul": "Kenapa AI bisa lupa isi obrolan?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "AI": "ei ai", "chatbot": "cetbot", "context window": "konteks windou", "token": "token", "gado-gado": "gado gado",
+    "2024": "dua ribu dua puluh empat", "200 ribu": "dua ratus ribu", "500": "lima ratus"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Aku alergi kacang. Itu pesan pertamamu ke AI.",
+      "Lama kemudian, dia menyarankan gado-gado saus kacang. Lho, kok lupa?",
+      "Ternyata, AI tidak mengingat seperti kita. Yuk, kita bongkar." ] },
+    { "id": "kosong", "judul": "Selalu mulai kosong", "kalimat": [
+      "Model AI di balik chatbot tidak membawa ingatan dari satu pesan ke pesan berikutnya.",
+      "Setelah menjawab, dia seperti baru bangun tidur. Obrolan tadi? Kosong.",
+      "Lalu, kenapa obrolannya terasa nyambung? Karena aplikasinya punya trik." ] },
+    { "id": "ulang", "judul": "Dibaca ulang terus", "kalimat": [
+      "Setiap kamu mengirim pesan, aplikasinya menyertakan lagi obrolan sebelumnya.",
+      "Pesan pertama, kedua, ketiga, dibaca lagi dari atas. Baru setelah itu dia menjawab.",
+      "Ibaratnya, kamu mengobrol dengan orang yang hanya mengandalkan buku catatan.",
+      "Jadi, makin panjang obrolannya, makin tebal yang harus dia baca." ] },
+    { "id": "jendela", "judul": "Jendelanya terbatas", "kalimat": [
+      "Nah, bacaan itu ada batasnya. Namanya context window, atau jendela konteks.",
+      "Ukurannya dihitung dengan token, yaitu potongan kata.",
+      "Sebagai gambaran, 200 ribu token itu kira-kira 500 halaman teks. Ada juga model yang sampai satu juta token.",
+      "Besar, ya? Tapi tetap ada ujungnya, apalagi kalau kamu mengirim banyak dokumen." ] },
+    { "id": "penuh", "judul": "Kalau sudah penuh", "kalimat": [
+      "Kalau jendelanya penuh, tiap aplikasi punya cara sendiri. Ada yang melepas pesan paling lama.",
+      "Pesan pertamamu keluar dari jendela. Buat AI, alergimu tidak pernah disebut.",
+      "Ada juga yang meringkas obrolan lama. Lebih hemat tempat, tapi detail kecil bisa hilang.",
+      "Makanya, dia masih ingat kamu mau bikin pesta, tapi lupa soal kacangnya." ] },
+    { "id": "tengah", "judul": "Muat, tapi terlewat", "kalimat": [
+      "Anehnya, walaupun belum penuh, ada yang tetap bisa terlewat.",
+      "Sebuah penelitian yang terbit tahun 2024 menguji beberapa model dengan bacaan panjang.",
+      "Informasi di awal dan di akhir lebih sering terpakai dengan benar. Yang di tengah, lebih sering terlewat.",
+      "Model sekarang sudah berkembang, tapi makin panjang bacaannya, ketelitiannya masih bisa turun." ] },
+    { "id": "memori", "judul": "Lalu, fitur memori?", "kalimat": [
+      "Tapi, kok ada AI yang tahu namamu di obrolan baru? Itu fitur memori.",
+      "Aplikasinya menyimpan catatan tentang kamu, lalu menyelipkannya ke obrolan baru.",
+      "Jadi, modelnya tetap mulai dari kosong. Dia cuma dapat contekan.",
+      "Isinya catatan pilihan, bukan rekaman lengkap. Coba cek di pengaturan, biasanya bisa kamu lihat dan hapus." ] },
+    { "id": "tips", "judul": "Biar AI tidak lupa", "kalimat": [
+      "Pertama, ulangi hal yang penting. Misalnya, ingat ya, aku alergi kacang.",
+      "Kedua, satu topik, satu obrolan. Menu pesta jangan dicampur dengan tugas kuliah.",
+      "Ketiga, kalau sudah kepanjangan, minta ringkasannya, periksa, lalu bawa ke obrolan baru.",
+      "Dan untuk urusan kesehatan, seperti alergi, tetap cek sendiri bahannya." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, soal obrolanmu, AI hanya tahu apa yang ada di bacaannya saat itu.",
+      "Kalau sudah keluar dari jendela, buat dia, itu tidak pernah terjadi.",
+      "Kamu pernah dilupakan AI? Soal apa? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}

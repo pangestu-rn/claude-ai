@@ -1,0 +1,28 @@
+JUDUL
+Kenapa AI Bisa Lupa Isi Obrolan?
+
+DESKRIPSI
+Kamu sudah bilang alergi kacang, tapi AI malah menyarankan gado-gado saus kacang. Kok bisa lupa? Di video ini kita bongkar cara AI "mengingat" obrolan: kenapa dia membaca ulang dari awal, apa itu context window, apa yang terjadi kalau sudah penuh, dan cara supaya hal penting tidak terlewat.
+
+0:00 Kok lupa?
+0:16 1. Selalu mulai kosong
+0:34 2. Dibaca ulang terus
+0:57 3. Jendelanya terbatas
+1:21 4. Kalau sudah penuh
+1:46 5. Muat, tapi terlewat
+2:12 6. Lalu, fitur memori?
+2:37 7. Biar AI tidak lupa
+3:00 Ringkasan
+
+Kamu pernah dilupakan AI? Soal apa? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan, dan cara tiap aplikasi menangani obrolan panjang bisa berbeda dan berubah. Obrolan, nama, potongan token, dan grafik di video ini hanya contoh atau ilustrasi. Penelitian "Lost in the Middle" menguji model pada masanya, jadi hasil model terbaru bisa berbeda. Kalau punya alergi, selalu periksa sendiri bahan makanannya. Narasi dibuat dengan suara AI.
+Sumber: setiap permintaan berdiri sendiri, obrolan lama perlu disertakan lagi (OpenAI) https://developers.openai.com/docs/guides/conversation-state
+Context window dan ketelitian yang turun pada bacaan panjang (Anthropic) https://platform.claude.com/docs/en/build-with-claude/context-windows
+200 ribu token sekitar 500 halaman, dan obrolan lama yang diringkas (Claude Help Center) https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans
+Informasi di tengah lebih sering terlewat (Liu dkk., TACL 2024) https://aclanthology.org/2024.tacl-1.9/
+Fitur memori, melihat dan menghapusnya (Claude Help Center) https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context
+
+Dibuat oleh Pangestu Rahmat N
+
+#AI #chatbot #belajarAI
