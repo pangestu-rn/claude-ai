@@ -1,0 +1,26 @@
+JUDUL
+Sehari Jadi Software Engineer: Cuma 6 Baris Kode?
+
+DESKRIPSI
+Kerja seharian, hasilnya cuma enam baris kode. Malas? Bukan. Di video ini kamu yang jadi software engineer, dari jam sembilan pagi sampai sore: memilih tugas, mencari penyebab tagihan dobel, menulis kode, diganggu rapat, sampai kodenya diperiksa teman satu tim.
+
+0:00 Cuma enam baris?
+0:16 1. Pilih tugas dulu
+0:40 2. Jadi detektif
+1:07 3. Baru menulis kode
+1:36 4. Rapat dan gangguan
+2:07 5. Diperiksa teman
+2:32 6. Kapan menulis kodenya?
+3:08 7. Cocok buat kamu?
+3:27 Ringkasan
+
+Kamu paling suka bagian mana: jadi detektif, menulis kode, atau rapat? Tulis di komentar, ya.
+
+Catatan: hari di video ini adalah contoh, bukan catatan kerja orang tertentu, dan kodenya disederhanakan. Tiap kantor bisa berbeda. Angka Microsoft berasal dari jawaban 484 developer di satu perusahaan (Juni sampai Juli 2024). Angka 73 persen berlaku untuk responden yang memakai asisten atau agen coding AI, bukan semua developer. Narasi dibuat dengan suara AI.
+Sumber: pembagian waktu kerja developer Microsoft (Time Warp, 2025) https://arxiv.org/abs/2502.15287
+Pemakaian AI setiap hari (Stack Overflow Developer Survey 2026) https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/
+Gangguan saat menulis kode, 86 programmer (Parnin, dirangkum InfoQ) https://www.infoq.com/news/2013/01/Interruptions/
+
+Dibuat oleh Pangestu Rahmat N
+
+#softwareengineer #programmer #belajarcoding
