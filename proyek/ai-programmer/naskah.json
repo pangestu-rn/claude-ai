@@ -1,0 +1,50 @@
+{
+  "judul": "Apakah AI akan menggantikan programmer?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "AI": "ei ai", "IBM": "i be em", "Fortran": "Fortren", "programmer": "programer", "programmernya": "programernya", "software": "softwer", "coding": "koding", "Indeed": "Indid", "Stanford": "Stenford", "senior": "sinior", "online": "onlain",
+    "1957": "seribu sembilan ratus lima puluh tujuh", "2025": "dua ribu dua puluh lima", "2026": "dua ribu dua puluh enam", "2035": "dua ribu tiga puluh lima", "47": "empat puluh tujuh", "71 persen": "tujuh puluh satu persen", "19 persen": "sembilan belas persen", "15 persen": "lima belas persen", "7 persen": "tujuh persen", "10 persen": "sepuluh persen", "22 sampai 25": "dua puluh dua sampai dua puluh lima"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Kamu lagi belajar coding, lalu temanmu bilang, percuma, nanti juga diganti AI.",
+      "Benarkah begitu? Ternyata, jawabannya bukan sekadar ya atau tidak.",
+      "Yuk, kita lihat datanya: apakah AI akan menggantikan programmer?" ] },
+    { "id": "sejarah", "judul": "Bukan yang pertama", "kalimat": [
+      "Mesin yang membantu menulis kode itu bukan hal baru.",
+      "Tahun 1957, IBM merilis Fortran. Program yang tadinya butuh sampai seribu instruksi, bisa jadi cukup 47.",
+      "Apakah programmer langsung habis? Tidak. Pemrograman justru terbuka untuk lebih banyak orang.",
+      "Tapi, sejarah itu petunjuk, bukan jaminan. Jadi, mari lihat data yang terbaru." ] },
+    { "id": "lowongan", "judul": "Lowongannya naik lagi", "kalimat": [
+      "Di Amerika, lowongan software naik hampir 15 persen sejak Februari 2025. Ini data Indeed, Juli 2026.",
+      "Padahal, di periode yang sama, lowongan secara keseluruhan turun 7 persen.",
+      "Tapi jangan senang dulu. Jumlahnya masih lebih dari seperempat di bawah masa sebelum pandemi.",
+      "Jadi, lowongannya tidak habis, tapi juga belum pulih." ] },
+    { "id": "pintu", "judul": "Pintu pemula menyempit", "kalimat": [
+      "Yang paling terasa justru di pintu masuknya.",
+      "Dalam setahun sampai Mei 2026, 71 persen kenaikan lowongan software datang dari posisi senior.",
+      "Stanford juga menemukan celah. Di bidang yang banyak tersentuh AI, pekerja umur 22 sampai 25 tertinggal sekitar 19 persen dibanding sebayanya di bidang lain.",
+      "Penyebab utamanya perekrutan yang berkurang, bukan pemecatan. Dan peneliti belum bisa memastikan seberapa besar peran AI." ] },
+    { "id": "tugas", "judul": "Yang berubah tugasnya", "kalimat": [
+      "Kenapa senior dan pemula bisa beda? Salah satu penjelasannya, satu pekerjaan itu isinya banyak tugas.",
+      "Mengetik kode yang berulang, paling gampang diserahkan ke AI.",
+      "Tapi memahami masalah, memilih solusi, dan bertanggung jawab saat rusak, masih butuh orang.",
+      "Perkiraan pemerintah Amerika juga begitu. Sampai 2035, pekerjaan yang fokus menulis kode turun 7 persen. Tapi yang merancang software, naik 10 persen." ] },
+    { "id": "fakta", "judul": "Fakta atau perkiraan?", "kalimat": [
+      "Hati-hati, angka tadi ada dua jenis.",
+      "Lowongan dan jumlah pekerja itu hasil hitungan. Sudah terjadi.",
+      "Angka sampai 2035 itu perkiraan. Seperti ramalan cuaca, bisa meleset.",
+      "Lagi pula, semuanya data Amerika. Kondisi di Indonesia bisa berbeda.",
+      "Jadi, kalau ada yang bilang pasti habis, atau pasti aman, tanya dulu, datanya mana?" ] },
+    { "id": "mulai", "judul": "Kalau kamu baru mulai", "kalimat": [
+      "Pertama, kuatkan dasarnya. Tanpa itu, kamu tidak tahu kapan AI salah.",
+      "Kedua, pakai AI, tapi pastikan kamu bisa menjelaskan setiap baris kodenya.",
+      "Ketiga, buat proyek yang benar-benar dipakai orang. Misalnya, aplikasi kasir untuk warung tetangga.",
+      "Keempat, dalami satu bidang lain, seperti keuangan, kesehatan, atau pendidikan. Jadi, kamu paham masalahnya, bukan cuma kodenya." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, apakah AI menggantikan programmer? Sebagian tugasnya, iya. Semua orangnya, sejauh ini tidak.",
+      "Yang paling berat ada di pintu masuk, jadi bekal pemula harus lebih kuat.",
+      "Menurut kamu, programmer masih jadi pekerjaan impian? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
