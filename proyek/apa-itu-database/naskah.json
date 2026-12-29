@@ -1,0 +1,55 @@
+{
+  "judul": "Apa itu database?",
+  "suara": { "sid": 5, "kecepatan": 1, "langkah": 12 },
+  "eja": {
+    "Database": "Deitabeis", "database": "deitabeis", "SQLite": "es kyu el lait", "SQL": "es kyu el", "Excel": "eksel", "online": "onlain", "Password": "Pasword", "password": "pasword", "file": "fail",
+    "AI": "ei ai", "HP": "ha pe", "IBM": "ai bi em", "Edgar Codd": "edgar kod", "Chat": "Cet",
+    "1970": "seribu sembilan ratus tujuh puluh", "100 ribu": "seratus ribu", "50 ribu": "lima puluh ribu", "20": "dua puluh", "7": "tujuh"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Chat, kontak, saldo, sampai riwayat belanja. Aplikasinya kamu tutup, tapi datanya tetap ada.",
+      "Lalu, siapa yang mengingat semua itu?",
+      "Namanya database. Yuk, kita bongkar isinya." ] },
+    { "id": "tabel", "judul": "Isinya tabel", "kalimat": [
+      "Database adalah tempat menyimpan data yang tertata, supaya mudah dicari dan diubah.",
+      "Bentuk yang paling umum mirip tabel. Satu baris untuk satu hal, satu kolom untuk satu keterangan.",
+      "Contohnya toko online. Ada tabel pembeli, tabel barang, dan tabel pesanan.",
+      "Biasanya ada program khusus yang menjaganya. Aplikasi tinggal meminta, si penjaga yang mengambilkan." ] },
+    { "id": "excel", "judul": "Kenapa bukan Excel?", "kalimat": [
+      "Kalau cuma tabel, kenapa tidak pakai Excel? Untuk catatan kecil, boleh saja.",
+      "Tapi bayangkan, seribu orang belanja bersamaan. Semuanya mau mengubah stok yang sama.",
+      "Stoknya tinggal satu, pembelinya dua. Database bisa mengatur giliran, supaya barang itu tidak terjual dua kali.",
+      "Database juga bisa diberi aturan. Kalau harga harus angka, tulisan mahal akan ditolak." ] },
+    { "id": "hubung", "judul": "Tabel yang terhubung", "kalimat": [
+      "Rina belanja tiga kali. Apa alamatnya harus ditulis tiga kali juga?",
+      "Tidak perlu. Rina cukup punya satu nomor, misalnya nomor 7. Di tabel pesanan, yang dicatat cukup nomor itu.",
+      "Kalau Rina pindah rumah, alamatnya cukup diganti di satu tempat.",
+      "Dasar idenya ditulis Edgar Codd, peneliti IBM, tahun 1970. Sampai sekarang masih dipakai." ] },
+    { "id": "sql", "judul": "Bertanya pakai SQL", "kalimat": [
+      "Cara meminta datanya pakai bahasa khusus. Yang paling terkenal namanya SQL.",
+      "Contohnya begini. Ambil nama, dari tabel barang, yang harganya di bawah 50 ribu.",
+      "Kamu cukup bilang mau apa. Cara mencarinya dipikirkan oleh database.",
+      "Sekarang, AI juga bisa membantu menulis SQL. Tapi, hasilnya tetap harus kamu periksa." ] },
+    { "id": "indeks", "judul": "Cepat karena indeks", "kalimat": [
+      "Mencari satu nama di antara sejuta baris, apa tidak lama?",
+      "Kalau dibaca satu per satu, bisa sampai sejuta kali. Makanya ada indeks, seperti di halaman belakang buku.",
+      "Karena sudah terurut, separuhnya bisa langsung dilewati di setiap langkah. Sekitar 20 langkah, ketemu.",
+      "Tapi indeks tidak gratis. Setiap ada data baru, indeksnya ikut diperbarui." ] },
+    { "id": "transaksi", "judul": "Berhasil semua, atau batal", "kalimat": [
+      "Kamu mengirim 100 ribu ke teman. Saldomu sudah dikurangi, tiba-tiba servernya mati.",
+      "Apa uangnya hilang? Seharusnya tidak. Dua langkah itu dibungkus jadi satu, namanya transaksi.",
+      "Berhasil semua, atau batal semua. Tidak ada yang setengah jadi.",
+      "Kalau gagal di tengah jalan, saldomu kembali seperti semula." ] },
+    { "id": "hape", "judul": "Ada juga di HP kamu", "kalimat": [
+      "Database tidak selalu ada di komputer besar. Di HP kamu juga ada, namanya SQLite.",
+      "Kata pembuatnya, satu HP bisa menyimpan ratusan file SQLite.",
+      "Karena isinya penting, database harus dijaga. Aksesnya dibatasi, dan salinannya dibuat rutin.",
+      "Password pun seharusnya tidak disimpan apa adanya, tapi diacak satu arah." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, database itu ingatan aplikasi. Tertata, cepat dicari, dan ada aturannya.",
+      "Aplikasinya boleh ditutup. Datanya tetap ada.",
+      "Kalau kamu punya toko online, tabel apa yang pertama kamu buat? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
