@@ -1,0 +1,56 @@
+{
+  "judul": "Kenapa AI butuh kartu grafis?",
+  "suara": { "sid": 5, "kecepatan": 1, "langkah": 12 },
+  "eja": {
+    "AI": "ei ai", "CPU": "si pi yu", "GPU": "ji pi yu", "TPU": "ti pi yu", "SD": "es de", "Full HD": "ful ha de", "game": "geim", "AlexNet": "aleks net",
+    "Google": "gugel", "Meta": "meta", "Llama 3.1": "lama tiga titik satu", "web": "web", "online": "onlain", "chip": "cip",
+    "1,2": "satu koma dua", "16": "enam belas", "21": "dua puluh satu", "24": "dua puluh empat", "50": "lima puluh", "60": "enam puluh", "485": "empat ratus delapan puluh lima",
+    "2012": "dua ribu dua belas", "2025": "dua ribu dua puluh lima"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Kartu grafis dibuat supaya game terlihat mulus.",
+      "Tapi sekarang, yang ramai memborongnya justru AI.",
+      "Padahal, AI tidak main game. Lalu, buat apa? Yuk, kita bongkar." ] },
+    { "id": "hitung", "judul": "AI itu tukang hitung", "kalimat": [
+      "Di dalam AI, tidak ada buku jawaban. Isinya angka, miliaran angka.",
+      "Tulisanmu diubah menjadi angka, lalu dikalikan dan dijumlahkan dengan angka-angka itu.",
+      "Untuk memunculkan satu potong kata saja, butuh miliaran perkalian.",
+      "Hitungannya gampang. Yang berat adalah jumlahnya." ] },
+    { "id": "lomba", "judul": "Profesor lawan anak SD", "kalimat": [
+      "Bayangkan, ada sepuluh ribu soal perkalian. Siapa yang lebih cepat selesai?",
+      "Satu profesor jenius, atau seribu anak SD yang mengerjakan bersamaan?",
+      "Anak SD menang. Soalnya mudah, dan tidak perlu saling menunggu.",
+      "Prosesor biasa, atau CPU, mirip si profesor. Kartu grafis, atau GPU, mirip rombongan anak SD." ] },
+    { "id": "layar", "judul": "Awalnya untuk gambar", "kalimat": [
+      "Kenapa kartu grafis dibuat begitu? Karena layar itu penuh titik.",
+      "Layar Full HD punya sekitar dua juta titik. Di game, warnanya dihitung ulang, misalnya 60 kali tiap detik.",
+      "Banyak titik bisa dihitung bersamaan. Jadi, pekerjanya diperbanyak.",
+      "Ternyata, hitungan AI polanya mirip. Sederhana, banyak sekali, dan bisa dibagi-bagi." ] },
+    { "id": "sejarah", "judul": "Dua kartu yang mengubah AI", "kalimat": [
+      "Tahun 2012, peneliti dari Toronto ikut lomba mengenali gambar.",
+      "Model mereka, AlexNet, belajar dari 1,2 juta gambar. Alatnya, dua kartu grafis untuk game.",
+      "Latihannya lima sampai enam hari. Hasilnya, menang jauh dari peringkat kedua.",
+      "Setelah itu, makin banyak peneliti AI yang memakai kartu grafis." ] },
+    { "id": "beda", "judul": "Seberapa beda?", "kalimat": [
+      "Contohnya, satu prosesor kelas atas punya 24 inti. Satu kartu grafis kelas atas, lebih dari 21 ribu inti kecil.",
+      "Tapi, jangan dibandingkan mentah-mentah. Satu inti kecil jauh lebih sederhana daripada satu inti prosesor.",
+      "Kartu grafis juga punya memori sendiri, dengan jalur yang sangat lebar. Angkanya cepat sampai ke para pekerja.",
+      "Kalau modelnya tidak muat di memori itu, jalannya bisa jadi jauh lebih lambat." ] },
+    { "id": "pusat", "judul": "Satu kartu tidak cukup", "kalimat": [
+      "Model besar dilatih dengan banyak kartu sekaligus. Untuk Llama 3.1 yang terbesar, Meta memakai lebih dari 16 ribu.",
+      "Semuanya butuh listrik, dan harus terus didinginkan.",
+      "Tahun 2025, pusat data di seluruh dunia memakai sekitar 485 terawatt jam listrik. Itu untuk semua layanan, bukan cuma AI.",
+      "Tapi, pemakaian di pusat data khusus AI naik 50 persen dalam setahun." ] },
+    { "id": "perlu", "judul": "Apa kamu harus beli?", "kalimat": [
+      "Kalau memakai AI lewat aplikasi atau web, tidak perlu. Yang menghitung, komputer di pusat data.",
+      "Mau menjalankan AI di laptop sendiri? Model kecil bisa jalan tanpa kartu grafis, tapi biasanya lebih lambat.",
+      "Kartu grafis baru terasa perlu untuk model yang lebih besar, atau melatih model sendiri.",
+      "Dan pilihannya bukan cuma GPU. Google punya TPU, chip yang memang dirancang untuk AI." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, AI butuh kartu grafis karena hitungannya mudah, tapi jumlahnya luar biasa banyak.",
+      "Untuk pekerjaan seperti itu, ribuan pekerja kecil mengalahkan satu jenius.",
+      "Kartu grafismu dipakai untuk apa? Game, edit video, atau AI? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
