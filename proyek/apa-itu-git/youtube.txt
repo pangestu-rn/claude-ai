@@ -1,0 +1,31 @@
+JUDUL
+Apa Itu Git? Rahasia Programmer Tidak Takut Salah
+
+DESKRIPSI
+Salah hapus, aplikasi rusak, tapi programmernya malah santai. Kok bisa? Di video ini kita bongkar cara kerja Git: bagaimana dia memotret isi proyek, kenapa riwayatnya susah diubah diam-diam, cara membatalkan kesalahan, mencoba ide aneh tanpa merusak, sampai mencari satu biang kerok di antara seribu perubahan.
+
+0:00 Kenapa programmer bisa santai?
+0:19 1. Final, final banget
+0:51 2. Git memotret proyekmu
+1:17 3. Punya sidik jari
+1:40 4. Kembali ke kemarin
+2:07 5. Mencoba tanpa merusak
+2:34 6. Mencari biang kerok
+2:58 7. Git juga punya batas
+3:27 Ringkasan
+
+Apa nama file final paling aneh yang pernah kamu buat? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Yang masuk ke sebuah commit adalah perubahan yang sudah kamu pilih dengan git add. Warung online, nama, dan kode commit di video hanya contoh. Kalau password terlanjur masuk ke Git, segera ganti password-nya; menghapus filenya saja tidak cukup. Narasi dibuat dengan suara AI.
+Sumber: Git menyimpan potret isi proyek, menunjuk file yang tidak berubah, dan memberi kode dari isinya (Pro Git) https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+Asal-usul Git, 2005 (wawancara Linus Torvalds) https://github.blog/open-source/git/git-turns-20-a-qa-with-linus-torvalds/
+Isi sebuah commit (GitHub) https://github.blog/open-source/git/commits-are-snapshots-not-diffs/
+git restore https://git-scm.com/docs/git-restore
+git revert https://git-scm.com/docs/git-revert
+Branch dan merge (Pro Git) https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging
+git bisect https://git-scm.com/docs/git-bisect
+Data rahasia yang terlanjur masuk riwayat (GitHub) https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
+
+Dibuat oleh Pangestu Rahmat N
+
+#Git #programmer #belajarIT
