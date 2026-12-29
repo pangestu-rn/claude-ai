@@ -1,0 +1,30 @@
+JUDUL
+Kenapa AI Butuh Kartu Grafis? Padahal Tidak Main Game
+
+DESKRIPSI
+Kartu grafis dibuat supaya game terlihat mulus. Tapi sekarang, yang ramai memborongnya justru AI. Di video ini kita bongkar apa yang sebenarnya dihitung AI, kenapa seribu anak SD bisa mengalahkan satu profesor, bagaimana dua kartu untuk game ikut mengubah sejarah AI, dan apakah kamu perlu membelinya.
+
+0:00 Dibuat untuk game, diborong AI
+0:14 1. AI itu tukang hitung
+0:35 2. Profesor lawan anak SD
+0:58 3. Awalnya untuk gambar
+1:24 4. Dua kartu yang mengubah AI
+1:48 5. Seberapa beda?
+2:20 6. Satu kartu tidak cukup
+2:52 7. Apa kamu harus beli?
+3:21 Ringkasan
+
+Kartu grafismu dipakai untuk apa? Game, edit video, atau AI? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Lomba profesor dan anak SD hanya perumpamaan, dengan anggapan 1 detik per soal untuk profesor dan 5 detik per soal untuk tiap anak. Angka di balok hanya contoh. Jumlah perkalian tergantung ukuran model; "miliaran" berlaku untuk model bahasa dengan miliaran parameter. Inti CPU dan inti GPU tidak setara, jadi jumlahnya tidak bisa dibandingkan langsung. Contoh yang dipakai: Intel Core Ultra 9 285K dan NVIDIA GeForce RTX 5090. Narasi dibuat dengan suara AI.
+Sumber: AlexNet, 1,2 juta gambar, dua GTX 580, salah 15,3% lawan 26,2% (makalah aslinya, 2012) https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf
+21.760 inti di RTX 5090 (NVIDIA) https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/
+24 inti di Core Ultra 9 285K (TechPowerUp) https://techpowerup.com/cpu-specs/core-ultra-9-285k.c3773
+Lebih dari 16 ribu GPU untuk Llama 3.1 405B (Meta) https://ai.meta.com/blog/meta-llama-3-1/
+Listrik pusat data 485 TWh, naik 17%, dan pusat data khusus AI naik 50% pada 2025 (IEA) https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary
+Beda CPU, GPU, dan TPU (Google) https://blog.google/technology/ai/difference-cpu-gpu-tpu-trillium/
+Uji model kecil di laptop tanpa kartu grafis (It's FOSS) https://itsfoss.com/testing-local-llms-without-gpu
+
+Dibuat oleh Pangestu Rahmat N
+
+#AI #kartugrafis #belajarIT
