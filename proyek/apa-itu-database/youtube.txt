@@ -1,0 +1,30 @@
+JUDUL
+Apa Itu Database? Ingatan di Balik Semua Aplikasi
+
+DESKRIPSI
+Aplikasinya kamu tutup, tapi chat, kontak, dan saldonya tetap ada. Siapa yang mengingat semua itu? Di video ini kita bongkar isi database: tabel yang saling terhubung, bahasa SQL, cara mencari satu nama di antara sejuta baris dalam sekitar 20 langkah, dan kenapa uangmu tidak hilang saat server mati di tengah transfer.
+
+0:00 Siapa yang mengingat?
+0:15 1. Isinya tabel
+0:41 2. Kenapa bukan Excel?
+1:09 3. Tabel yang terhubung
+1:37 4. Bertanya pakai SQL
+2:02 5. Cepat karena indeks
+2:28 6. Berhasil semua, atau batal
+2:51 7. Ada juga di HP kamu
+3:17 Ringkasan
+
+Kalau kamu punya toko online, tabel apa yang pertama kamu buat? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Nama, alamat, harga, dan saldo di video hanya contoh. Tidak semua database berbentuk tabel. Angka 20 langkah berasal dari membagi dua sejuta baris berulang kali; indeks sungguhan biasanya memakai struktur B-tree yang langkahnya bisa lebih sedikit. Giliran, aturan isi, dan transaksi hanya bekerja kalau aplikasinya dirancang memakainya. Toko sungguhan biasanya tetap menyimpan alamat lama di pesanan yang sudah dikirim. Narasi dibuat dengan suara AI.
+Sumber: Makalah Edgar F. Codd tahun 1970 dan asal-usul SQL (IBM) https://www.ibm.com/id-id/history/relational-database
+Kapan memakai database, kapan memakai Excel (Microsoft) https://support.microsoft.com/en-us/Excel/using-access-or-excel-to-manage-your-data
+Transaksi: berhasil semua atau tidak sama sekali (PostgreSQL) https://postgresql.org/docs/18/tutorial-transactions.html
+Indeks mempercepat pencarian dan menambah kerja saat menulis (Aalto University) https://opencs.aalto.fi/en/courses/databases/part-8/6-indexes-and-query-plans
+SQLite ada di setiap HP Android dan iPhone, ratusan file per HP (SQLite) https://sqlite.org/mostdeployed.html
+Membatasi akses ke database (OWASP) https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+Cara menyimpan password (OWASP) https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+
+Dibuat oleh Pangestu Rahmat N
+
+#database #SQL #belajarIT
