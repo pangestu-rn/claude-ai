@@ -1,0 +1,118 @@
+{
+  "judul": "Kenapa ada software yang gratis dan terbuka?",
+  "suara": {
+    "sid": 5,
+    "kecepatan": 1,
+    "langkah": 12
+  },
+  "eja": {
+    "60": "enam puluh",
+    "65": "enam puluh lima",
+    "96": "sembilan puluh enam",
+    "1991": "seribu sembilan ratus sembilan puluh satu",
+    "2024": "dua ribu dua puluh empat",
+    "software": "softwer",
+    "Software": "Softwer",
+    "open source": "open sors",
+    "Open source": "Open sors",
+    "online": "onlain",
+    "engineer": "enjinir",
+    "Linux": "linuks",
+    "Linus Torvalds": "Linus Torvals",
+    "Android": "android",
+    "LICENSE": "laisens",
+    "MIT": "em ai ti",
+    "GPL": "ji pi el",
+    "XZ": "eks zet",
+    "Google": "gugel",
+    "Intel": "intel",
+    "Harvard": "harvard"
+  },
+  "bab": [
+    {
+      "id": "pembuka",
+      "kalimat": [
+        "Bayangkan, warung paling laris membagikan resepnya. Gratis, untuk siapa saja.",
+        "Aneh? Di dunia software, itu terjadi setiap hari.",
+        "Kenapa ada yang mau? Dan uangnya dari mana? Yuk, kita bongkar."
+      ]
+    },
+    {
+      "id": "resep",
+      "judul": "Masakan dan resepnya",
+      "kalimat": [
+        "Software itu seperti masakan. Kode sumbernya adalah resep.",
+        "Banyak aplikasi cuma memberi masakan jadi. Resepnya dikunci rapat.",
+        "Open source memberi resepnya juga. Kamu boleh melihat, memakai, mengubah, dan membagikannya lagi."
+      ]
+    },
+    {
+      "id": "dipakai",
+      "judul": "Ada di mana-mana",
+      "kalimat": [
+        "Mungkin kamu memakainya sekarang. Android dibangun di atas Linux, yang kodenya terbuka.",
+        "Dari situs web yang sistem servernya diketahui, sekitar 65 persen memakai Linux.",
+        "Dan menurut penelitian Harvard, sekitar 96 persen software komersial mengandung kode open source."
+      ]
+    },
+    {
+      "id": "awal",
+      "judul": "Berawal dari hobi",
+      "kalimat": [
+        "Tahun 1991, seorang mahasiswa di Finlandia menulis pesan di internet. Namanya Linus Torvalds.",
+        "Dia sedang membuat sistem operasi gratis. Katanya, cuma hobi, tidak akan besar.",
+        "Ternyata, orang lain ikut mencoba, memperbaiki, lalu mengirim hasilnya kembali.",
+        "Sekarang, satu versi Linux saja dikerjakan oleh lebih dari dua ribu orang."
+      ]
+    },
+    {
+      "id": "alasan",
+      "judul": "Kenapa mau berbagi?",
+      "kalimat": [
+        "Pertama, kerjanya jadi ringan. Daripada semua membuat roda sendiri, lebih baik satu roda dirawat bersama.",
+        "Kedua, banyak mata ikut memeriksa. Kesalahan lebih mungkin ketahuan.",
+        "Ketiga, untuk belajar dan membangun nama. Karyamu bisa dilihat calon tempat kerja."
+      ]
+    },
+    {
+      "id": "uang",
+      "judul": "Uangnya dari mana?",
+      "kalimat": [
+        "Gratis dipakai, bukan berarti tidak ada biayanya.",
+        "Ada yang menjual layanannya. Resepnya gratis, tapi jasa masak dan antarnya dibayar.",
+        "Perusahaan besar juga ikut menyumbang. Intel dan Google termasuk penyumbang kode terbanyak untuk Linux.",
+        "Tapi, tidak semua kebagian. Dalam sebuah survei, 60 persen pengelola proyek open source mengaku tidak dibayar."
+      ]
+    },
+    {
+      "id": "aman",
+      "judul": "Terbuka, apa aman?",
+      "kalimat": [
+        "Kalau kodenya terbuka, bukankah penjahat juga bisa membacanya? Betul.",
+        "Tahun 2024, ketahuan ada pintu rahasia di alat kecil bernama XZ. Pelakunya membangun kepercayaan selama dua tahun lebih.",
+        "Untungnya, seorang engineer heran, kenapa login servernya jadi lambat. Dia periksa, lalu terbongkar.",
+        "Jadi, terbuka tidak otomatis aman. Tapi, siapa pun punya kesempatan memeriksa."
+      ]
+    },
+    {
+      "id": "aturan",
+      "judul": "Gratis, tapi ada aturan",
+      "kalimat": [
+        "Kode yang bisa dilihat, belum tentu boleh dipakai. Cari dulu berkas bernama LICENSE.",
+        "Ada yang longgar, seperti MIT. Ada juga GPL, yang meminta versi ubahanmu ikut terbuka saat disebarkan.",
+        "Kalau tidak ada lisensinya, anggap belum ada izin.",
+        "Mau ikut menyumbang? Tidak harus kode. Memperbaiki petunjuk atau terjemahan juga berguna."
+      ]
+    },
+    {
+      "id": "penutup",
+      "judul": "Selesai",
+      "kalimat": [
+        "Jadi, software dibuat terbuka karena merawat bersama lebih ringan daripada sendirian.",
+        "Gratis dipakai, tapi tetap ada orang yang bekerja di baliknya.",
+        "Aplikasi open source apa yang pernah kamu pakai? Tulis di komentar, ya.",
+        "Sampai ketemu di episode berikutnya!"
+      ]
+    }
+  ]
+}

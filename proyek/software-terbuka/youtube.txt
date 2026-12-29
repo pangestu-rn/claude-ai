@@ -1,0 +1,32 @@
+JUDUL
+Kenapa Ada Software yang Gratis dan Terbuka?
+
+DESKRIPSI
+Bayangkan warung paling laris membagikan resepnya, gratis, untuk siapa saja. Di dunia software, itu terjadi setiap hari. Namanya open source. Di video ini kita bongkar apa bedanya dengan aplikasi biasa, kenapa ada yang mau berbagi, dari mana uangnya, apakah aman, dan aturan apa yang perlu kamu cek sebelum memakainya.
+
+0:00 Warung yang membagikan resep
+0:16 1. Masakan dan resepnya
+0:34 2. Ada di mana-mana
+0:56 3. Berawal dari hobi
+1:23 4. Kenapa mau berbagi?
+1:42 5. Uangnya dari mana?
+2:08 6. Terbuka, apa aman?
+2:38 7. Gratis, tapi ada aturan
+3:03 Ringkasan
+
+Aplikasi open source apa yang pernah kamu pakai? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Potongan kode, resep, dan tokohnya hanya ilustrasi. Pesan tahun 1991 diringkas dan diterjemahkan. Angka 65% dihitung dari situs web yang sistem operasi servernya diketahui. Angka 60% berasal dari survei, jadi mencerminkan yang menjawab survei. Penjelasan lisensi di sini bukan nasihat hukum; baca teks lisensinya sebelum memakai kode orang lain. Narasi dibuat dengan suara AI.
+Sumber: arti open source (Open Source Initiative) https://opensource.org/osd
+Android dibangun di atas Linux (Android Open Source Project) https://source.android.com/docs/core/architecture
+Linux dipakai 65,2% situs web, 29 Desember 2026 (W3Techs) https://w3techs.com/technologies/details/os-linux
+96% software komersial memuat kode open source (Harvard Business School) https://www.library.hbs.edu/working-knowledge/open-source-software-the-nine-trillion-resource-companies-take-for-granted
+Pesan Linus Torvalds tahun 1991 (arsip kernel.org) https://lore.kernel.org/lkml/30th.anniversary.repost@klaava.Helsinki.FI/
+2.479 orang mengerjakan Linux 7.1, serta sumbangan Intel dan Google (LWN) https://lwn.net/Articles/1077425/
+60% pengelola tidak dibayar (survei Tidelift lewat Help Net Security) https://www.helpnetsecurity.com/2024/09/23/open-source-maintainers-security/
+Pintu rahasia di XZ (Wikipedia) https://en.wikipedia.org/wiki/XZ_Utils_backdoor
+Kode tanpa lisensi (Choose a License) https://choosealicense.com/no-permission/
+
+Dibuat oleh Pangestu Rahmat N
+
+#opensource #belajarIT #software
