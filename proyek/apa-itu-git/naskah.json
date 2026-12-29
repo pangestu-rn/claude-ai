@@ -1,0 +1,54 @@
+{
+  "judul": "Apa itu Git, dan kenapa programmer tidak takut salah?",
+  "suara": { "sid": 5, "kecepatan": 1, "langkah": 12 },
+  "eja": {
+    "GitHub": "git hab", "programmer": "programer", "Programmer": "Programer", "file": "fail", "File": "Fail", "commit": "komit", "Commit": "Komit", "branch": "brench", "merge": "merj",
+    "git restore": "git ristor", "git revert": "git rivert", "Git bisect": "Git baisek", "Torvalds": "Torvals", "Linux": "Linuks", "laptop": "leptop", "online": "onlain", "password": "pasword", "2005": "dua ribu lima"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Bayangkan kamu salah hapus, dan seluruh aplikasi jadi rusak. Panik, kan?",
+      "Tapi, programmer yang satu ini malah santai. Dia mengetik satu perintah, lalu semuanya kembali seperti kemarin.",
+      "Rahasianya bernama Git. Yuk, kita lihat cara kerjanya." ] },
+    { "id": "final", "judul": "Final, final banget", "kalimat": [
+      "Pernah punya file seperti ini? Skripsi final. Skripsi final revisi. Skripsi final banget.",
+      "Kamu menyimpan salinan, karena takut salah. Tapi lama-lama bingung, mana yang terbaru, dan apa bedanya?",
+      "Programmer punya masalah yang sama. Bedanya, filenya bisa ribuan, dan yang mengubah banyak orang.",
+      "Maka tahun 2005, Linus Torvalds, pencipta Linux, membuat Git. Sekitar sepuluh hari, sudah bisa dia pakai untuk mengerjakan Linux." ] },
+    { "id": "foto", "judul": "Git memotret proyekmu", "kalimat": [
+      "Cara kerjanya mirip kamera. Setiap kali kamu menyimpan ke Git, isi proyekmu dipotret.",
+      "Satu foto ini namanya commit. Di situ tercatat siapa yang mengubah, kapan, dan pesan alasannya.",
+      "Apa tidak boros tempat? Tidak. File yang tidak berubah tidak disimpan ulang, cukup ditunjuk ke yang lama.",
+      "Hasilnya, sebuah album. Dari hari pertama sampai hari ini, berurutan." ] },
+    { "id": "sidik", "judul": "Punya sidik jari", "kalimat": [
+      "Setiap commit punya kode unik, yang dihitung dari isinya. Mirip sidik jari.",
+      "Commit juga mencatat kode commit sebelumnya. Jadi, semuanya tersambung seperti rantai.",
+      "Kalau ada yang diam-diam mengubah foto lama, kodenya ikut berubah, dan rantainya tidak cocok lagi.",
+      "Makanya, riwayatnya susah diubah tanpa ketahuan." ] },
+    { "id": "balik", "judul": "Kembali ke kemarin", "kalimat": [
+      "Sekarang, kita coba bikin salah. Di warung online ini, harga kopinya berubah jadi nol rupiah. Waduh!",
+      "Belum sempat di-commit? Perintah git restore mengembalikan file itu ke foto terakhir.",
+      "Terlanjur di-commit? Pakai git revert. Git membuat commit baru, yang isinya kebalikan dari kesalahan tadi.",
+      "Jadi, salahnya tidak dihapus dari album. Tetap tercatat, tapi sudah dibetulkan." ] },
+    { "id": "cabang", "judul": "Mencoba tanpa merusak", "kalimat": [
+      "Mau mencoba ide yang aneh? Buat cabang dulu. Namanya branch.",
+      "Bayangkan rel kereta. Jalur utama tetap jalan, sementara kamu bereksperimen di jalur samping.",
+      "Kalau idenya gagal, tinggalkan saja cabangnya. Jalur utama tidak terganggu.",
+      "Kalau berhasil, gabungkan. Namanya merge. Kalau dua orang mengubah baris yang sama, Git biasanya berhenti, lalu minta manusia memilih." ] },
+    { "id": "biang", "judul": "Mencari biang kerok", "kalimat": [
+      "Ada lagi yang keren. Misalnya, hari ini aplikasinya rusak, padahal bulan lalu masih baik.",
+      "Di antaranya, ada seribu commit. Mana yang bikin rusak?",
+      "Git bisect mengambil yang di tengah, lalu kamu cek. Rusak, atau baik? Separuhnya langsung dicoret.",
+      "Diulang terus begitu. Dari seribu commit, cukup sekitar sepuluh kali cek." ] },
+    { "id": "batas", "judul": "Git juga punya batas", "kalimat": [
+      "Pertama, Git hanya ingat yang sudah masuk album. Perubahan yang belum di-commit bisa hilang.",
+      "Kedua, albumnya ada di laptopmu. Kalau laptopnya rusak, bisa ikut hilang. Jadi, kirim salinannya ke tempat lain, misalnya GitHub.",
+      "Oh ya, Git dan GitHub itu beda. Git itu alatnya. GitHub salah satu tempat menyimpannya.",
+      "Ketiga, jangan pernah commit password. Dihapus besok pun, masih ada di foto lama." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, programmer bukannya tidak pernah salah. Mereka cuma punya jalan pulang.",
+      "Commit yang kecil, yang sering, dan beri pesan yang jelas. Kamu di masa depan akan berterima kasih.",
+      "Apa nama file final paling aneh yang pernah kamu buat? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
