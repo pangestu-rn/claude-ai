@@ -1,0 +1,54 @@
+{
+  "judul": "Kenapa AI bisa paham bahasa Indonesia?",
+  "suara": { "sid": 5, "kecepatan": 1.0, "langkah": 12 },
+  "eja": {
+    "AI": "ei ai", "attention": "etensyen", "Anthropic": "antropik", "Claude": "klod", "internet": "internet",
+    "700": "tujuh ratus", "20": "dua puluh"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Bisa ular bisa mematikan. Dua kata bisa, dua arti.",
+      "Anehnya, AI langsung paham. Padahal, dia tidak pernah sekolah di Indonesia.",
+      "Lalu, dia belajar dari mana? Yuk, kita bongkar." ] },
+    { "id": "baca", "judul": "Belajar dari bacaan", "kalimat": [
+      "Tidak ada guru yang mengajarinya tata bahasa satu per satu.",
+      "Model AI dilatih dengan teks yang sangat banyak. Sebagian kecilnya berbahasa Indonesia.",
+      "Latihannya, menebak potongan kata berikutnya. Aku makan nasi, goreng.",
+      "Diulang terus-menerus, pola bahasanya ikut terserap. Dari kata ajar, ada belajar, mengajar, dan pelajaran." ] },
+    { "id": "peta", "judul": "Kata jadi titik di peta", "kalimat": [
+      "Komputer tidak membaca huruf seperti kita. Kata diubah dulu menjadi deretan angka.",
+      "Bayangkan, angka itu adalah alamat di sebuah peta.",
+      "Kata yang dipakai dalam situasi mirip, alamatnya berdekatan. Kucing dekat dengan anjing, tapi jauh dari ember.",
+      "Peta ini tidak digambar oleh manusia. Susunannya terbentuk selama latihan." ] },
+    { "id": "arti", "judul": "Satu kata, dua arti", "kalimat": [
+      "Lalu, bagaimana dengan kata bisa tadi?",
+      "AI melihat kata di sekitarnya. Ada ular, berarti racun. Ada berenang, berarti mampu.",
+      "Cara ini namanya attention, atau perhatian. Tiap kata menimbang, kata mana yang paling penting untuknya.",
+      "Makanya, kalimat lengkap lebih mudah dipahami daripada satu kata saja." ] },
+    { "id": "bersama", "judul": "Dibantu bahasa lain", "kalimat": [
+      "Di web, situs berbahasa Indonesia cuma sekitar satu persen. Bahasa Inggris hampir separuhnya.",
+      "Kok AI tetap lancar? Karena sebagian pemahamannya dipakai bersama oleh banyak bahasa.",
+      "Peneliti Anthropic pernah mengintip isi model Claude. Mereka menanyakan lawan kata kecil, dalam bahasa Inggris, Prancis, dan Mandarin.",
+      "Ternyata, bagian inti yang menyala sama. Baru di akhir, jawabannya keluar dalam bahasa masing-masing.",
+      "Jadi, yang dipelajari dari satu bahasa, bisa terpakai di bahasa lain." ] },
+    { "id": "daerah", "judul": "Bahasa daerah masih susah", "kalimat": [
+      "Indonesia punya sekitar 700 bahasa. Banyak yang tulisannya masih sedikit di internet.",
+      "Sebuah penelitian menguji AI pada 20 bahasa di Indonesia. Hasil di bahasa daerah umumnya masih di bawah bahasa Indonesia.",
+      "Dalam bahasa Jawa, ngoko yang santai lebih dikuasai daripada krama yang halus.",
+      "Jadi, jangan buru-buru minta AI menulis undangan krama untuk calon mertua." ] },
+    { "id": "paham", "judul": "Paham seperti kita?", "kalimat": [
+      "Lalu, apakah AI benar-benar paham? Para ahli masih memperdebatkannya.",
+      "Dia mengenal kata pedas dari banyak kalimat, tapi belum pernah kepedasan.",
+      "Makanya, sindiran kadang meleset. Bagus banget ya, telat dua jam. Itu pujian, atau marah?" ] },
+    { "id": "tips", "judul": "Biar makin nyambung", "kalimat": [
+      "Pertama, beri konteks. Untuk siapa, dan suasananya seperti apa.",
+      "Kedua, sebutkan gaya bahasanya. Misalnya, santai, seperti mengobrol dengan teman.",
+      "Ketiga, kalau memakai singkatan atau bahasa daerah, jelaskan artinya.",
+      "Dan untuk tulisan penting, minta orang yang menguasai bahasanya ikut memeriksa." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, AI belajar bahasa dari pola, lalu menebak arti dari kata di sekitarnya.",
+      "Bukan karena menghafal kamus, dan bukan karena pernah tinggal di sini.",
+      "Kata apa yang menurutmu paling susah dipahami AI? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}

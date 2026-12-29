@@ -1,0 +1,28 @@
+JUDUL
+Kenapa AI Bisa Paham Bahasa Indonesia?
+
+DESKRIPSI
+"Bisa ular bisa mematikan." Dua kata "bisa", dua arti, dan AI langsung paham. Padahal dia tidak pernah sekolah di sini. Di video ini kita bongkar cara AI belajar bahasa: menebak kata, mengubah kata jadi titik di peta, melihat kata di sekitarnya, sampai kenapa bahasa daerah dan sindiran masih sering bikin dia bingung.
+
+0:00 Dua "bisa", dua arti
+0:15 1. Belajar dari bacaan
+0:40 2. Kata jadi titik di peta
+1:04 3. Satu kata, dua arti
+1:26 4. Dibantu bahasa lain
+2:02 5. Bahasa daerah masih susah
+2:31 6. Paham seperti kita?
+2:49 7. Biar makin nyambung
+3:12 Ringkasan
+
+Kata apa yang menurutmu paling susah dipahami AI? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Angka pada kata, peta kata, garis perhatian, serta batang tebakan dan kemampuan AI hanya ilustrasi. Persentase bahasa dihitung dari situs web, bukan dari data latihan AI tertentu. Hasil tiap model AI bisa berbeda dan terus berubah. Narasi dibuat dengan suara AI.
+Sumber: bahasa situs web, Inggris 49,3% dan Indonesia 1,0% per 3 Desember 2025 (W3Techs lewat Wikipedia) https://en.wikipedia.org/wiki/Languages_used_on_the_Internet
+Konsep yang dipakai bersama oleh banyak bahasa, dan lawan kata "kecil" (Anthropic) https://www.anthropic.com/research/tracing-thoughts-language-model
+Attention dan kata yang artinya bergantung konteks (Google Research) https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/
+Sekitar 700 bahasa, uji pada 20 bahasa di Indonesia, ngoko dan krama (LoraxBench) https://arxiv.org/abs/2508.12459
+Dua arti kata "bisa" (KBBI) https://kbbi.web.id/bisa
+
+Dibuat oleh Pangestu Rahmat N
+
+#AI #bahasaIndonesia #belajarAI
