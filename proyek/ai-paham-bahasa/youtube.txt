@@ -21,7 +21,7 @@ Sumber: bahasa situs web, Inggris 49,3% dan Indonesia 1,0% per 3 Desember 2025 (
 Konsep yang dipakai bersama oleh banyak bahasa, dan lawan kata "kecil" (Anthropic) https://www.anthropic.com/research/tracing-thoughts-language-model
 Attention dan kata yang artinya bergantung konteks (Google Research) https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/
 Sekitar 700 bahasa, uji pada 20 bahasa di Indonesia, ngoko dan krama (LoraxBench) https://arxiv.org/abs/2508.12459
-Dua arti kata "bisa" (KBBI) https://kbbi.web.id/bisa
+Dua arti kata "bisa" (KBBI lewat Typoonline) https://typoonline.com/kbbi/bisa
 
 Dibuat oleh Pangestu Rahmat N
 
