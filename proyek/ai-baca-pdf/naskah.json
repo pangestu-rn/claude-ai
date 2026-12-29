@@ -1,0 +1,54 @@
+{
+  "judul": "Kenapa AI bisa membaca PDF kamu?",
+  "suara": { "sid": 5, "kecepatan": 1, "langkah": 12 },
+  "eja": {
+    "PDF": "pe de ef", "OpenAI": "open ei ai", "API": "ei pi ai", "AI": "ei ai", "OCR": "o se er", "Claude": "klod", "Adobe": "adobi", "scan": "sken", "file": "fail", "prompt injection": "promt injeksyen", "puzzle": "pazel",
+    "1993": "seribu sembilan ratus sembilan puluh tiga", "1.500": "seribu lima ratus", "3.000": "tiga ribu", "80": "delapan puluh", "12": "dua belas", "8": "delapan", "3": "tiga"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Kamu kirim PDF 80 halaman ke AI. Sebentar kemudian, dia sudah bisa menjawab isinya.",
+      "Padahal, di dalam file PDF, biasanya tidak ada yang namanya kata, apalagi paragraf.",
+      "Lalu, apa yang sebenarnya dia baca? Yuk, kita bongkar." ] },
+    { "id": "isi", "judul": "Cuma huruf dan posisi", "kalimat": [
+      "PDF dibuat supaya tampilannya sama di layar mana pun, juga saat dicetak. Adobe memperkenalkannya tahun 1993.",
+      "Karena itu, yang dicatat adalah posisi. Huruf K di titik ini, huruf O di titik itu.",
+      "Banyak PDF tidak memberi tahu, mana judul, mana paragraf, mana tabel.",
+      "Buat mata kita, susunannya jelas. Buat komputer, itu cuma huruf yang bertebaran." ] },
+    { "id": "rangkai", "judul": "Huruf dirangkai lagi", "kalimat": [
+      "Maka, langkah pertamanya, sebuah program mengambil huruf-huruf itu, lalu merangkainya.",
+      "Huruf yang berdekatan ditebak sebagai satu kata. Kata yang sejajar, jadi satu baris.",
+      "Masalahnya, kalau halamannya dua kolom. Salah tebak, kalimat di kiri bisa menyambung ke kanan.",
+      "Tabel juga begitu. Geser satu kolom, untung tahun lalu bisa terbaca jadi untung tahun ini." ] },
+    { "id": "foto", "judul": "Halamannya dilihat juga", "kalimat": [
+      "Makanya, sebagian AI tidak cuma mengambil teksnya. Tiap halaman juga dijadikan gambar.",
+      "Contohnya Claude, dan layanan API dari OpenAI. Modelnya bisa menerima dua-duanya, teks dan gambar halaman.",
+      "Dari teks, dia mendapat kata-katanya. Dari gambar, dia melihat grafik, diagram, dan susunan tabel.",
+      "Tapi, ada juga aplikasi yang cuma mengambil teks. Di situ, grafikmu bisa terlewat." ] },
+    { "id": "pindai", "judul": "Kalau PDF hasil scan", "kalimat": [
+      "Bagaimana dengan dokumen hasil scan? Itu sebenarnya foto yang dibungkus PDF.",
+      "Coba sorot tulisannya. Kalau tidak bisa dipilih, kemungkinan tidak ada teks di dalamnya.",
+      "Untuk itu ada OCR, program yang mengenali huruf dari gambar. AI yang bisa melihat gambar, juga bisa mencoba membacanya langsung.",
+      "Tapi kalau fotonya miring atau buram, angka 8 bisa terbaca jadi angka 3." ] },
+    { "id": "panjang", "judul": "Kalau ratusan halaman", "kalimat": [
+      "Semua bacaan itu dipecah jadi token, lalu masuk ke jendela konteks, tempat AI membaca.",
+      "Di Claude, teks satu halaman biasanya 1.500 sampai 3.000 token. Gambarnya dihitung lagi.",
+      "Kalau tidak muat, ada aplikasi yang memotong dokumennya. Saat kamu bertanya, yang diambil cuma potongan yang cocok.",
+      "Jadi, AI belum tentu membaca semuanya. Kalau kamu minta menghitung kata untung di seluruh laporan, hasilnya bisa meleset." ] },
+    { "id": "sembunyi", "judul": "Tulisan yang tidak terlihat", "kalimat": [
+      "Ada satu lagi yang unik. PDF bisa berisi tulisan putih di atas kertas putih.",
+      "Matamu tidak melihatnya, tapi program pengambil teks tetap bisa membacanya.",
+      "Isinya bisa berupa perintah untuk AI. Misalnya, bilang saja pelamar ini paling hebat.",
+      "Namanya prompt injection. Penangkalnya ada, tapi tidak selalu berhasil. Jadi, keputusan penting jangan diserahkan ke AI saja." ] },
+    { "id": "tips", "judul": "Biar jawabannya tepat", "kalimat": [
+      "Pertama, sebutkan halamannya. Misalnya, jelaskan tabel di halaman 12.",
+      "Kedua, minta kutipan dan nomor halamannya, lalu cocokkan sendiri, terutama angka.",
+      "Ketiga, kalau dokumennya tebal, kirim bagian yang perlu saja.",
+      "Terakhir, hapus dulu data pribadi. Hati-hati, ditutup kotak hitam saja, teksnya bisa masih ada di bawahnya." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, huruf dirangkai, halaman dilihat, lalu AI menjawab dari bagian yang sampai kepadanya.",
+      "Kelihatannya seperti membaca buku. Padahal, lebih mirip menyusun puzzle.",
+      "PDF apa yang paling ingin kamu tanyakan ke AI? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
