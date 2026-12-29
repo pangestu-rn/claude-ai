@@ -1,0 +1,32 @@
+JUDUL
+Kenapa AI Bisa Membaca PDF Kamu? Isinya Ternyata Cuma Huruf dan Posisi
+
+DESKRIPSI
+Kamu kirim PDF 80 halaman, sebentar kemudian AI sudah menjawab isinya. Padahal, di dalam file PDF biasanya tidak ada yang namanya kata atau paragraf. Di video ini kita bongkar caranya: huruf yang dirangkai lagi, halaman yang dilihat sebagai gambar, dokumen hasil scan, kenapa AI belum tentu membaca semuanya, dan tulisan tersembunyi yang bisa mengecoh AI.
+
+0:00 Apa yang sebenarnya dibaca?
+0:20 1. Cuma huruf dan posisi
+0:49 2. Huruf dirangkai lagi
+1:15 3. Halamannya dilihat juga
+1:44 4. Kalau PDF hasil scan
+2:12 5. Kalau ratusan halaman
+2:43 6. Tulisan yang tidak terlihat
+3:11 7. Biar jawabannya tepat
+3:36 Ringkasan
+
+PDF apa yang paling ingin kamu tanyakan ke AI? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan, dan tiap aplikasi AI punya cara sendiri. Laporan, nota, surat lamaran, dan angkanya hanya contoh. Sebagian PDF memang menyimpan keterangan judul, paragraf, dan tabel. Jumlah token per halaman berasal dari dokumentasi Claude dan bisa berubah. Narasi dibuat dengan suara AI.
+Sumber: PDF hanya tahu huruf dan letaknya, lalu kata disusun dari jaraknya (pdfminer.six) https://pdfminersix.readthedocs.io/en/latest/topic/converting_pdf_to_text.html
+Tabel, hasil scan, dan beda ekstraksi teks dengan OCR (pypdf) https://pypdf.readthedocs.io/en/6.6.0/user/extract-text.html
+Sejarah PDF (Adobe) https://www.adobe.com/acrobat/resources/pdf-timeline
+Teks dan gambar tiap halaman, serta token per halaman (Claude) https://platform.claude.com/docs/en/build-with-claude/pdf-support
+Teks dan gambar halaman di API OpenAI https://developers.openai.com/api/docs/guides/file-inputs
+Dokumen panjang diambil per potongan (OpenAI) https://help.openai.com/en/articles/10029836-optimizing-file-uploads-in-chatgpt-enterprise
+Prompt injection dari file (OWASP) https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+Contoh teks putih di PDF yang mengecoh AI (Snyk) https://snyk.io/articles/prompt-injection-exploits-invisible-pdf-text-to-pass-credit-score-analysis
+Kotak penutup tidak menghapus teks di bawahnya (Pengadilan Distrik Alabama Utara) https://www.alnd.uscourts.gov/proper-redaction-techniques
+
+Dibuat oleh Pangestu Rahmat N
+
+#AI #PDF #belajarAI

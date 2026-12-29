@@ -133,7 +133,7 @@ function kartuBab(t, b) {
   x.save(); x.globalAlpha = 1 - pergi; x.fillStyle = WARNA_BAB[b.id][0]; x.globalAlpha *= 0.86; x.fillRect(0, 0, L, T); x.restore();
   x.save(); x.globalAlpha = 1 - pergi;
   skala(L / 2, 400, pegas(maju(k, 0.18, 0.45)), () => { x.beginPath(); x.arc(0, 6, 106, 0, 7); x.fillStyle = alat.warna; x.fill(); x.beginPath(); x.arc(0, 0, 104, 0, 7); x.fillStyle = TINTA; x.fill(); tulis(x, String(n + 1), 0, 6, 132, '#ffffff'); });
-  skala(L / 2, 640, pegas(maju(k, 0.32, 0.45)), () => { tulis(x, b.judul, 0, 8, 170, 'rgba(255,255,255,.7)'); tulis(x, b.judul, 0, 0, 170, alat.warna); });
+  skala(L / 2, 640, pegas(maju(k, 0.32, 0.45)) * Math.min(1, 1720 / lebar(b.judul, 170)), () => { tulis(x, b.judul, 0, 8, 170, 'rgba(255,255,255,.7)'); tulis(x, b.judul, 0, 0, 170, alat.warna); });
   x.restore();
 }
 
