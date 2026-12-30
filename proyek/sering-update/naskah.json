@@ -1,0 +1,54 @@
+{
+  "judul": "Kenapa aplikasi harus sering di-update?",
+  "suara": { "sid": 5, "kecepatan": 1, "langkah": 12 },
+  "eja": {
+    "di-update": "di apdet", "update": "apdet", "Update": "Apdet", "HP-ku": "ha pe ku", "HP-mu": "ha pe mu", "HP-nya": "ha pe nya", "HP": "ha pe", "Server-nya": "Servernya", "WiFi": "wai fai", "browser": "brauser", "Google": "Gugel", "Microsoft": "Maikrosof", "Windows": "windos", "WannaCry": "Wana Krai", "Play Store": "Plei Stor", "Pop-up": "Pop ap", "bug": "bag", "di-cas": "dicas", "2017": "dua ribu tujuh belas", "200 ribu": "dua ratus ribu", "150": "seratus lima puluh", "12 persen": "dua belas persen"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "HP-ku minta update lagi. Perasaan, kemarin baru saja update!",
+      "Akhirnya aku pencet tombol favorit semua orang. Nanti saja.",
+      "Tapi, sebenarnya apa isi paket update itu? Dan apa yang terjadi kalau ditunda terus? Yuk, kita bongkar." ] },
+    { "id": "isi", "judul": "Apa isi sebuah update?", "kalimat": [
+      "Bayangkan aplikasi itu sebuah rumah. Update adalah paket kiriman dari tukangnya.",
+      "Isi pertama, fitur baru. Seperti jendela tambahan, atau cat yang lebih segar.",
+      "Isi kedua, perbaikan. Ibarat keran bocor yang dibetulkan.",
+      "Isi ketiga, yang paling penting. Tambalan untuk celah keamanan. Ibarat pintu yang kuncinya rusak." ] },
+    { "id": "sering", "judul": "Kok sering sekali?", "kalimat": [
+      "Kenapa tidak sekali saja, tapi langsung lengkap? Karena, dunia di sekitar aplikasi terus berubah.",
+      "Sistem HP-nya ganti versi. Server-nya ikut berubah. Celah baru juga terus ditemukan.",
+      "Update kecil juga lebih gampang diperiksa. Kalau ada yang salah, penyebabnya lebih cepat ketemu.",
+      "Unduhannya bisa lebih hemat. Play Store bisa mengirim bagian yang berubah saja, bukan seluruh rumahnya." ] },
+    { "id": "bocor", "judul": "Maling ikut membaca", "kalimat": [
+      "Nah, ini yang jarang disadari. Begitu tambalan dirilis, maling juga bisa mempelajarinya.",
+      "Dia membandingkan versi lama dengan versi baru. Bagian mana yang berubah?",
+      "Ketemu! Berarti, di situlah pintu yang rusak.",
+      "Rumah yang sudah di-update, pintunya terkunci. Rumah yang belum, sekarang titik lemahnya ketahuan." ] },
+    { "id": "balapan", "judul": "Balapan dengan waktu", "kalimat": [
+      "Sejak saat itu, mulailah balapan. Kamu yang memasang tambalan duluan, atau maling yang datang duluan?",
+      "Tim keamanan Google pernah meneliti celah yang baru diserang setelah tambalannya keluar.",
+      "Hasilnya, lebih dari separuh sudah diserang dalam waktu satu bulan.",
+      "Bahkan, 12 persen diserang dalam satu hari. Jadi, menunda sebulan itu lama sekali." ] },
+    { "id": "wannacry", "judul": "Kisah nyata: WannaCry", "kalimat": [
+      "Ini pernah terjadi sungguhan. Maret 2017, Microsoft merilis tambalan untuk Windows.",
+      "Dua bulan kemudian, muncul program jahat bernama WannaCry. Dia mengunci isi komputer, lalu minta tebusan.",
+      "Lebih dari 200 ribu komputer kena, di sekitar 150 negara.",
+      "Beberapa rumah sakit besar di Inggris, sampai harus membatalkan operasi.",
+      "Padahal, untuk banyak komputer itu, tambalannya sudah tersedia sejak dua bulan sebelumnya." ] },
+    { "id": "tunda", "judul": "Kapan boleh ditunda?", "kalimat": [
+      "Tapi, jujur saja. Update juga bisa bermasalah. Kadang, ada bug baru yang ikut masuk.",
+      "Kalau isinya cuma tampilan baru, menunggu beberapa hari masih wajar.",
+      "Tapi, kalau catatannya menyebut keamanan, jangan ditunda.",
+      "Dan sebelum update besar, cadangkan dulu datamu. Jadi, foto dan obrolanmu tetap aman." ] },
+    { "id": "cara", "judul": "Update tanpa repot", "kalimat": [
+      "Pertama, nyalakan update otomatis. Biar dia bekerja saat HP-mu di-cas dan tersambung WiFi.",
+      "Kedua, dahulukan yang penting. Sistem HP, browser, dan aplikasi bank.",
+      "Ketiga, update hanya dari toko resmi atau menu pengaturan. Pop-up update di situs web, bisa jadi jebakan.",
+      "Keempat, kalau HP-mu sudah tidak dapat update keamanan, jangan dipakai untuk urusan bank." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, update bukan cuma soal tampilan baru. Dia tukang yang datang membetulkan pintu.",
+      "Dan tombol nanti saja, artinya pintu itu dibiarkan rusak sedikit lebih lama.",
+      "Coba cek HP-mu sekarang. Ada berapa aplikasi yang menunggu update? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
