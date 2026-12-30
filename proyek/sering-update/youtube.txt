@@ -1,0 +1,29 @@
+JUDUL
+Kenapa Aplikasi Harus Sering Di-update? Jangan "Nanti Saja"
+
+DESKRIPSI
+HP minta update lagi, padahal kemarin baru update. Sebenarnya apa isi paket update itu? Di video ini kita bongkar isinya, kenapa update datang terus, kenapa maling justru belajar dari tambalan yang baru dirilis, dan kapan update masih boleh ditunda.
+
+0:00 Minta update lagi?
+0:20 1. Apa isi sebuah update?
+0:43 2. Kok sering sekali?
+1:12 3. Maling ikut membaca
+1:35 4. Balapan dengan waktu
+2:01 5. Kisah nyata: WannaCry
+2:33 6. Kapan boleh ditunda?
+2:56 7. Update tanpa repot
+3:23 Ringkasan
+
+Coba cek HP-mu sekarang. Ada berapa aplikasi yang menunggu update? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. Angka 12, 29, dan 56 persen berasal dari penelitian Mandiant (Google) atas celah tahun 2023 yang mulai diserang setelah tambalannya keluar, jadi bukan dari semua celah yang ada. Ada juga celah yang diserang sebelum tambalannya tersedia. Pada kasus WannaCry, Windows versi lama seperti XP baru mendapat tambalan setelah serangan terjadi. Narasi dibuat dengan suara AI.
+Sumber: Seberapa cepat celah diserang setelah tambalan keluar (Mandiant, Google) https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023
+WannaCry: tambalan Maret 2017, serangan Mei 2017 (Cloudflare) https://www.cloudflare.com/learning/security/ransomware/wannacry-ransomware/
+Rumah sakit di Inggris membatalkan operasi (CORDIS, Uni Eropa) https://cordis.europa.eu/article/id/122286-trending-science-cyber-attack-locks-up-more-than-200-000-computers-across-150-countries
+Membandingkan versi lama dan baru untuk menemukan celah (Hexnode) https://www.hexnode.com/blogs/explained/what-is-patch-diffing/
+Play Store mengirim bagian yang berubah saja (Android Developers) https://android-developers.googleblog.com/2016/12/saving-data-reducing-the-size-of-app-updates-by-65-percent.html
+Update otomatis, pop-up palsu, dan perangkat yang sudah tidak didukung (National Cybersecurity Alliance) https://staysafeonline.org/articles/software-updates/
+
+Dibuat oleh Pangestu Rahmat N
+
+#update #keamanandigital #belajarIT
