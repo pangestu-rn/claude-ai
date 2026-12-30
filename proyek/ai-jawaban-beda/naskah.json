@@ -1,0 +1,54 @@
+{
+  "judul": "Kenapa AI bisa menjawab beda untuk pertanyaan yang sama?",
+  "suara": { "sid": 5, "kecepatan": 1, "langkah": 12 },
+  "eja": {
+    "AI-nya": "ei ai nya", "AI": "ei ai", "API": "ei pi ai", "Mochi": "Moci", "temperature": "temperacer", "sampling": "sempling", "chat": "cet", "format": "format", "server": "server", "programmer": "programer", "sepotong demi sepotong": "sepotong demi sepotong"
+  },
+  "bab": [
+    { "id": "pembuka", "kalimat": [
+      "Aku minta AI memberi nama untuk kucingku. Jawabannya, Mochi.",
+      "Aku tanya lagi, persis sama. Sekarang jawabannya, Oyen. Lho, kok berubah?",
+      "AI-nya plin-plan? Bukan. Ada undian kecil di dalamnya. Yuk, kita intip." ] },
+    { "id": "calon", "judul": "Daftar calon kata", "kalimat": [
+      "AI menulis sepotong demi sepotong. Di setiap langkah, dia menghitung calon kata berikutnya.",
+      "Misalnya kalimat ini. Setiap pagi, aku minum. Calonnya ada kopi, teh, susu, dan jamu.",
+      "Tiap calon punya peluang. Di contoh ini, kopi paling besar, jamu paling kecil.",
+      "Kalau pertanyaannya sama persis, daftar peluangnya juga hampir sama. Lalu, apa yang berubah?" ] },
+    { "id": "roda", "judul": "Roda undian", "kalimat": [
+      "Yang berubah adalah hasil undiannya. Bayangkan sebuah roda. Makin besar peluangnya, makin lebar potongannya.",
+      "Roda diputar. Kopi. Putar lagi, kopi lagi. Putar sekali lagi, eh, teh!",
+      "Memilih dengan cara mengundi seperti ini namanya sampling.",
+      "Tapi, ini bukan asal acak. Kata yang tidak nyambung, seperti sandal, hampir tidak kebagian tempat." ] },
+    { "id": "jalan", "judul": "Beda satu kata", "kalimat": [
+      "Kata yang sudah terpilih ikut dibaca lagi, untuk menentukan kata sesudahnya.",
+      "Kalau yang keluar kopi, ceritanya bisa berlanjut ke warung, lalu begadang.",
+      "Kalau yang keluar teh, ceritanya bisa berbelok ke kebun, lalu sore yang santai.",
+      "Mirip persimpangan jalan. Beloknya cuma sedikit, tapi sampainya bisa jauh berbeda." ] },
+    { "id": "suhu", "judul": "Ada pengatur suhunya", "kalimat": [
+      "Tingkat keacakannya bisa diatur. Namanya temperature, atau suhu.",
+      "Suhu rendah, potongan terbesar jadi makin besar. Jawabannya cenderung itu-itu saja.",
+      "Suhu tinggi, potongan yang kecil ikut melebar. Jawabannya lebih beragam, tapi lebih gampang melantur.",
+      "Di aplikasi chat, pengatur ini biasanya tidak terlihat. Programmer bisa mengaturnya, di sebagian model." ] },
+    { "id": "nol", "judul": "Kalau suhunya nol?", "kalimat": [
+      "Kalau suhunya nol, AI selalu mengambil potongan terbesar. Harusnya, jawabannya selalu sama, kan?",
+      "Sebuah lab AI mengujinya. Satu permintaan yang sama, dikirim seribu kali.",
+      "Hasilnya, ada delapan puluh versi jawaban. Awalnya kembar semua, lalu mulai bercabang di tengah jalan.",
+      "Penyebab utamanya, server menghitung banyak permintaan sekaligus. Jumlahnya berubah-ubah, jadi hasil hitungannya bergeser sedikit sekali.",
+      "Kalau dua calon hampir seri, geseran sekecil itu cukup untuk mengubah pemenangnya." ] },
+    { "id": "sengaja", "judul": "Kenapa tetap diundi?", "kalimat": [
+      "Kenapa undiannya tidak dibuang saja? Karena, tulisannya bisa jadi aneh.",
+      "Peneliti menemukan, teks yang selalu mengejar kata paling mungkin, hasilnya hambar dan suka mengulang.",
+      "Beda jawaban juga ada gunanya. Untuk soal hitungan, AI bisa diminta menjawab beberapa kali.",
+      "Lalu, diambil jawaban yang paling sering muncul. Dalam sebuah penelitian, cara ini membuat hasilnya lebih tepat." ] },
+    { "id": "pakai", "judul": "Cara memanfaatkannya", "kalimat": [
+      "Pertama, untuk mencari ide, tanyakan beberapa kali. Lalu, pilih yang paling kamu suka.",
+      "Kedua, kalau mau hasil yang seragam, beri format dan contoh yang jelas. Pilihannya jadi lebih sempit.",
+      "Ketiga, untuk fakta, tanyakan ulang di obrolan baru. Kalau jawabannya berubah-ubah, itu tanda harus diperiksa.",
+      "Tapi ingat, jawaban yang selalu sama juga belum tentu benar." ] },
+    { "id": "penutup", "judul": "Selesai", "kalimat": [
+      "Jadi, AI bukan plin-plan. Dia mengundi, dari calon kata yang masuk akal.",
+      "Untuk ide, itu bonus. Untuk fakta, itu alarm.",
+      "Coba minta AI memberi nama untuk kucingmu. Dapat nama apa? Tulis di komentar, ya.",
+      "Sampai ketemu di episode berikutnya!" ] }
+  ]
+}
