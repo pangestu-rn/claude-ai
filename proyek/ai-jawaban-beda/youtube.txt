@@ -1,0 +1,28 @@
+JUDUL
+Kenapa Jawaban AI Beda-Beda Padahal Pertanyaannya Sama?
+
+DESKRIPSI
+Kamu tanya hal yang sama ke AI, tapi jawabannya berubah. Plin-plan? Bukan. Di video ini kita intip undian kecil di dalam AI: bagaimana dia memilih kata berikutnya, kenapa satu kata bisa mengubah seluruh cerita, apa itu temperature, dan kenapa jawabannya tetap bisa beda walau suhunya nol.
+
+0:00 Kok jawabannya berubah?
+0:19 1. Daftar calon kata
+0:45 2. Roda undian
+1:10 3. Beda satu kata
+1:34 4. Ada pengatur suhunya
+2:00 5. Kalau suhunya nol?
+2:36 6. Kenapa tetap diundi?
+3:03 7. Cara memanfaatkannya
+3:30 Ringkasan
+
+Kalau kamu minta AI memberi nama untuk kucingmu, dapat nama apa? Tulis di komentar, ya.
+
+Catatan: penjelasan ini disederhanakan. AI sebenarnya memilih potongan kata (token), bukan selalu kata utuh. Angka peluang di roda hanya contoh. Di aplikasi chat, jawaban juga bisa berubah karena riwayat obrolan, memori, hasil pencarian web, atau modelnya diperbarui. Percobaan seribu kali itu memakai satu model (Qwen3), jadi angkanya bisa berbeda di model lain. Narasi dibuat dengan suara AI.
+Sumber: Seribu jawaban dengan suhu nol, 80 versi, dan penyebabnya (Thinking Machines Lab, 2025) https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/
+Selalu memilih kata paling mungkin membuat teks hambar dan berulang (Holtzman dkk.) https://arxiv.org/abs/1904.09751
+Menjawab beberapa kali lalu mengambil yang paling sering (Wang dkk.) https://arxiv.org/abs/2203.11171
+Jawaban yang berubah-ubah sebagai tanda AI mengarang (Farquhar dkk., Nature 2024) https://www.ox.ac.uk/news/2024-06-20-major-research-hallucinating-generative-models-advances-reliability-artificial
+Model yang tidak menerima pengaturan temperature (Microsoft) https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/reasoning
+
+Dibuat oleh Pangestu Rahmat N
+
+#AI #ChatGPT #belajarIT
